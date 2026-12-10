@@ -30,7 +30,7 @@ Eerst het probleem en de mensen begrijpen. Dan een werkbare oplossing bouwen, co
 
 Bron: ccusage 20.1.2, beschikbare lokale codinglogs op één computer, over alle lokaal gevonden projecten en ondersteunde tools. Geregistreerde dagen: **2026-06-27 t/m 2026-12-10 (UTC)**. Dit is een cumulatieve geregistreerde stand, geen zeven-dagenrang of volledige meting van ChatGPT Business.
 
-Laatst geslaagde upload: **2026-12-10T18:51:45+00:00**. Dagelijkse update gepland rond 09:00 Europe/Amsterdam via Windows Taakplanner. De computer moet beschikbaar zijn en mijn Windows-gebruiker moet aangemeld zijn; ChatGPT/Codex hoeft niet open te staan. Een gemist tijdstip wordt bij de eerstvolgende geschikte gelegenheid ingehaald. Controleer de datum: na 48 uur zonder geslaagde update is deze stand verouderd. De Viberank-badge kan dan de oude score blijven tonen.
+Laatst geslaagde upload: **2026-12-10T18:51:45+00:00**. Windows Taakplanner controleert elk uur of Viberank bereikbaar is en uploadt gewijzigde gebruikscijfers. De computer moet beschikbaar zijn en mijn Windows-gebruiker moet aangemeld zijn. ChatGPT/Codex hoeft niet open te staan. Controleer de datum: na 48 uur zonder geslaagde update kan de badge een oudere stand tonen.
 
 GitHub-verificatie bevestigt mijn uploadidentiteit. De gegevens komen uit lokale logs, niet uit een onafhankelijke accountaudit. De Viberank-rank en tier zijn gebaseerd op geschatte API-equivalente kosten; dit zijn geen werkelijke abonnementsuitgaven en geen maat voor kwaliteit of impact. [Meetbron](https://github.com/ccusage/ccusage) · [Viberank](https://www.viberank.app/profile/OrlyVlotConsultancy)
 <!-- local-coding-usage:end -->
