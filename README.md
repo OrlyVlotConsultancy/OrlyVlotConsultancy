@@ -23,16 +23,14 @@ Eerst het probleem en de mensen begrijpen. Dan een werkbare oplossing bouwen, co
 [Website](https://orlyvlot.nl/) · [LinkedIn](https://www.linkedin.com/in/orlyvlot/) · [GitHub-organisatie](https://github.com/JourneyConsultancy)
 
 <!-- local-coding-usage:start -->
-**Automatische bijwerking niet afgerond op 2026-12-07T08:00:23+00:00. De badge kan een eerdere geregistreerde stand tonen.**
-
 ## AI-gebruik uit lokale codinglogs
 
-[![Geregistreerde codingtokens](https://www.viberank.app/api/badge/OrlyVlotConsultancy?metric=tokens&snapshot=202611190800270000)](https://www.viberank.app/profile/OrlyVlotConsultancy)
+[![Geregistreerde codingtokens](https://www.viberank.app/api/badge/OrlyVlotConsultancy?metric=tokens&snapshot=202612101851450000)](https://www.viberank.app/profile/OrlyVlotConsultancy)
 [![Viberank-rang](https://www.viberank.app/api/badge/OrlyVlotConsultancy)](https://www.viberank.app/profile/OrlyVlotConsultancy)
 
-Bron: ccusage 20.0.47, beschikbare lokale codinglogs op één computer, over alle lokaal gevonden projecten en ondersteunde tools. Geregistreerde dagen: **2026-06-27 t/m 2026-11-19 (UTC)**. Dit is een cumulatieve geregistreerde stand, geen zeven-dagenrang of volledige meting van ChatGPT Business.
+Bron: ccusage 20.1.2, beschikbare lokale codinglogs op één computer, over alle lokaal gevonden projecten en ondersteunde tools. Geregistreerde dagen: **2026-06-27 t/m 2026-12-10 (UTC)**. Dit is een cumulatieve geregistreerde stand, geen zeven-dagenrang of volledige meting van ChatGPT Business.
 
-Laatst geslaagde upload: **2026-11-19T08:00:27+00:00**. Dagelijkse update gepland rond 09:00 Europe/Amsterdam via Windows Taakplanner. De computer moet beschikbaar zijn en mijn Windows-gebruiker moet aangemeld zijn; ChatGPT/Codex hoeft niet open te staan. Een gemist tijdstip wordt bij de eerstvolgende geschikte gelegenheid ingehaald. Controleer de datum: na 48 uur zonder geslaagde update is deze stand verouderd. De Viberank-badge kan dan de oude score blijven tonen.
+Laatst geslaagde upload: **2026-12-10T18:51:45+00:00**. Dagelijkse update gepland rond 09:00 Europe/Amsterdam via Windows Taakplanner. De computer moet beschikbaar zijn en mijn Windows-gebruiker moet aangemeld zijn; ChatGPT/Codex hoeft niet open te staan. Een gemist tijdstip wordt bij de eerstvolgende geschikte gelegenheid ingehaald. Controleer de datum: na 48 uur zonder geslaagde update is deze stand verouderd. De Viberank-badge kan dan de oude score blijven tonen.
 
 GitHub-verificatie bevestigt mijn uploadidentiteit. De gegevens komen uit lokale logs, niet uit een onafhankelijke accountaudit. De Viberank-rank en tier zijn gebaseerd op geschatte API-equivalente kosten; dit zijn geen werkelijke abonnementsuitgaven en geen maat voor kwaliteit of impact. [Meetbron](https://github.com/ccusage/ccusage) · [Viberank](https://www.viberank.app/profile/OrlyVlotConsultancy)
 <!-- local-coding-usage:end -->
