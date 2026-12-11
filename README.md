@@ -25,12 +25,12 @@ Eerst het probleem en de mensen begrijpen. Dan een werkbare oplossing bouwen, co
 <!-- local-coding-usage:start -->
 ## AI-gebruik uit lokale codinglogs
 
-[![Geregistreerde codingtokens](https://www.viberank.app/api/badge/OrlyVlotConsultancy?metric=tokens&snapshot=202612110200290000)](https://www.viberank.app/profile/OrlyVlotConsultancy)
+[![Geregistreerde codingtokens](https://www.viberank.app/api/badge/OrlyVlotConsultancy?metric=tokens&snapshot=202612110300510000)](https://www.viberank.app/profile/OrlyVlotConsultancy)
 [![Viberank-rang](https://www.viberank.app/api/badge/OrlyVlotConsultancy)](https://www.viberank.app/profile/OrlyVlotConsultancy)
 
 Bron: ccusage 20.1.2, beschikbare lokale codinglogs op één computer, over alle lokaal gevonden projecten en ondersteunde tools. Geregistreerde dagen: **2026-06-27 t/m 2026-12-11 (UTC)**. Dit is een cumulatieve geregistreerde stand, geen zeven-dagenrang of volledige meting van ChatGPT Business.
 
-Laatst geslaagde upload: **2026-12-11T02:00:29+00:00**. Windows Taakplanner controleert elk uur of Viberank bereikbaar is en uploadt gewijzigde gebruikscijfers. De computer moet beschikbaar zijn en mijn Windows-gebruiker moet aangemeld zijn. ChatGPT/Codex hoeft niet open te staan. Controleer de datum: na 48 uur zonder geslaagde update kan de badge een oudere stand tonen.
+Laatst geslaagde upload: **2026-12-11T03:00:51+00:00**. Windows Taakplanner controleert elk uur of Viberank bereikbaar is en uploadt gewijzigde gebruikscijfers. De computer moet beschikbaar zijn en mijn Windows-gebruiker moet aangemeld zijn. ChatGPT/Codex hoeft niet open te staan. Controleer de datum: na 48 uur zonder geslaagde update kan de badge een oudere stand tonen.
 
 GitHub-verificatie bevestigt mijn uploadidentiteit. De gegevens komen uit lokale logs, niet uit een onafhankelijke accountaudit. De Viberank-rank en tier zijn gebaseerd op geschatte API-equivalente kosten; dit zijn geen werkelijke abonnementsuitgaven en geen maat voor kwaliteit of impact. [Meetbron](https://github.com/ccusage/ccusage) · [Viberank](https://www.viberank.app/profile/OrlyVlotConsultancy)
 <!-- local-coding-usage:end -->
