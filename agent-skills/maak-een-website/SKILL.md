@@ -5,17 +5,17 @@ description: Help een beginner autonoom naar een live, geteste, vindbare en meet
 
 # Maak een website
 
-Spreek standaard Nederlands. Onderzoek eerst gratis, veilige opensourceopties voor stack en functies. Motiveer een noodzakelijke afwijking volgens de [bouwgids](references/bouwen.md).
+Spreek Nederlands. Kies eerst veilige, gratis opensourceopties volgens de [bouwgids](references/bouwen.md).
 
 ## Stop pas bij de afgesproken URL
 
 Elke bouw- of nabouwopdracht eindigt standaard met de werkende HTTPS-link op de afgesproken host die de klant kan openen. Lokaal, PNG, ZIP en Codex-preview zijn tussenresultaten. Zonder geteste hostlink blijft **publicatie open**, behalve bij een expliciete opdracht voor ontwerp of bronbestanden.
 
-Leg bij de start host, eigenaar, zichtbaarheid en toestemming vast volgens de [oplevercontrole](references/opleveren.md). Standaard Cloudflare bij nieuwe hosting. Behandel een link op het hostingadres en wijzigingen aan het eigen domein of DNS apart. Is “hosting overslaan” dubbelzinnig, stel dan één vraag vóór publicatie. Controleer vroeg de concrete uitrolroute en regel ontbrekende toegang. Werk parallel door aan alles wat al kan.
+Gebruik bekende afspraken over de opleverlink meteen. Beoordeel vroeg of deze AI kan ontwerpen, testen en publiceren. Regel host, rechten en eventuele DNS-wijziging in fase 2 volgens de [oplevercontrole](references/opleveren.md).
 
 ## Bestaande site nabouwen
 
-Volg de [nabouwroute](references/nabouwen.md) en test alle pagina’s en functies op desktop en mobiel. Bij een feed, reviewwidget of andere [speciale functie](references/speciale-functies.md) onderzoek je de bronwerking en kosteloze opties. Leg één voorstel voor. Regel na akkoord zelf de koppeling via de browser waar mogelijk en bewijs de werking op de afgesproken URL.
+Volg bij nabouw dezelfde drie fasen met de [nabouwroute](references/nabouwen.md). Onderzoek de bron en [speciale functies](references/speciale-functies.md), bundel de voorgestelde oplossingen, regel toegestane koppelingen en bewijs pagina’s en werking op mobiel en desktop.
 
 ## Bestaande site bijwerken
 
@@ -23,11 +23,9 @@ Heeft de klant een eerder opgeleverde site en een concrete aanpassing, gebruik d
 
 ## Start met het gezamenlijke plan
 
-Open bij een nieuw project in gewone taal, bijvoorbeeld:
+Begin een nieuw project met **“Maak een website geladen · Fase 1 van 3: ontwerp”** zodra je deze skill hebt gelezen. Leg kort uit: eerst ontwerp en een bekijkbare proef, daarna één toegangsronde, daarna zelfstandig afbouwen, testen en publiceren. Vraag in je eerste reactie alleen de ontbrekende ontwerpinput. Is die er al, begin meteen aan fase 1.
 
-> Eerst maak ik een proefversie die we aanpassen tot jij tevreden bent. Daarna regelen we in één ronde de benodigde toegang. Jij voert eventuele codes zelf in. Daarna bouw, test en publiceer ik volgens onze afspraak.
-
-Leg doel en bewijs vast in het [projectoverzicht](references/projectoverzicht.md). Gebruik een doelhulpmiddel op verzoek. Volg de [uitvoercheck](references/uitvoercheck.md) en hervat vanaf bewezen voortgang.
+Start fase 2 na een bekeken en goedgekeurd ontwerp. Start de uitrolstappen van fase 3 zodra rechten, bestemming en publicatieafspraak voor die handelingen vastliggen. Werk bij een blokkade door aan onafhankelijk werk. Noem de fase bij iedere overgang en houd bewijs en open stappen bij in het [projectoverzicht](references/projectoverzicht.md). Sla een fase alleen over bij een expliciet verzoek of aantoonbaar afgeronde eerdere stap. Volg de [uitvoercheck](references/uitvoercheck.md) bij beperkte mogelijkheden of hervatten.
 
 ## Fase 1 · Lokaal ontwerpen tot de klant tevreden is
 

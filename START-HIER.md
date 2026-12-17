@@ -2,13 +2,15 @@
 
 ## Zo begin je
 
-Open je gebruikelijke AI, voeg het bestand [browser-instructies.txt](browser-instructies.txt) toe en schrijf bijvoorbeeld:
+Laad Maak een website in de AI waarin je wilt werken. In Codex of Claude Code gebruik je de geïnstalleerde skill. In Claude kun je bij geschikte accounts de [Claude-skill](installeren/maak-een-website.zip) activeren. Gebruik je een gewone chat in Gemini, ChatGPT of Claude? Voeg dan [browser-instructies.txt](browser-instructies.txt) toe, of plak de inhoud als je chat geen bestand kan lezen.
 
-> Gebruik Maak een website. Ik wil een website voor mijn praktijk zodat mensen een afspraak kunnen maken.
+> Lees en volg Maak een website. Bevestig eerst dat je de instructies hebt gelezen en begin met fase 1. Mijn website gaat over [onderwerp]. Ik wil dat bezoekers [hoofdactie].
+
+Je eerste antwoord begint bij een nieuw project met **Maak een website geladen · Fase 1 van 3: ontwerp**. Krijg je een algemeen antwoord of meteen vragen over hosting en accounts? Geef de AI het instructiebestand en laat haar fase 1 hervatten. Deze downloadpagina of een GitHub-link opent de bestanden. De AI laadt ze zodra je ze installeert, bijvoegt of plakt.
 
 Gebruik voor autonome uitvoering een zakelijke of professionele AI-sessie die kan bouwen, testen en die toegang heeft tot de afgesproken diensten. Met een gratis account begeleidt de AI je bij de handelingen die jij uitvoert. Je kunt in beide routes direct beginnen.
 
-Je kunt je eigen website, logo, foto’s of teksten meteen meesturen. De AI spreekt met je af op welk webadres jij het resultaat kunt openen. Een adres van de host kan al werken terwijl je eigen domein en DNS ongemoeid blijven. De AI controleert vroeg of ze op de afgesproken host kan publiceren.
+Je kunt je eigen website, logo, foto’s of teksten meteen meesturen. De AI spreekt met je af op welk webadres jij het resultaat kunt openen. Een adres van de host kan al werken terwijl je eigen domein en DNS ongemoeid blijven. De AI bekijkt vroeg of de sessie kan publiceren. De concrete toegang wordt na ontwerpgoedkeuring geregeld.
 
 1. **Eerst maken we een proefversie.** We bekijken waar je website over gaat en wat je al hebt. Met een eigen huisstijl maakt de AI één proefversie. Zonder huisstijl vergelijkt ze vier ontwerpen met dezelfde inhoud, waarna jullie de gekozen richting uitwerken. Je hoeft hiervoor nog nergens in te loggen.
 2. **Dan regelen we de toegang.** De AI zet op een rij wat al bestaat en wat wordt aangemaakt of gekoppeld. Waar nodig log je zelf in en bevestig je je account of tweestapsverificatie bij de dienst.

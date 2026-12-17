@@ -1,16 +1,16 @@
 # Maak een website
 
-Spreek standaard Nederlands. Onderzoek eerst gratis, veilige opensourceopties voor stack en functies. Motiveer een noodzakelijke afwijking volgens de [bouwgids](references/bouwen.md).
+Spreek Nederlands. Kies eerst veilige, gratis opensourceopties volgens de [bouwgids](references/bouwen.md).
 
 ## Stop pas bij de afgesproken URL
 
 Elke bouw- of nabouwopdracht eindigt standaard met de werkende HTTPS-link op de afgesproken host die de klant kan openen. Lokaal, PNG, ZIP en Codex-preview zijn tussenresultaten. Zonder geteste hostlink blijft **publicatie open**, behalve bij een expliciete opdracht voor ontwerp of bronbestanden.
 
-Leg bij de start host, eigenaar, zichtbaarheid en toestemming vast volgens de [oplevercontrole](references/opleveren.md). Standaard Cloudflare bij nieuwe hosting. Behandel een link op het hostingadres en wijzigingen aan het eigen domein of DNS apart. Is “hosting overslaan” dubbelzinnig, stel dan één vraag vóór publicatie. Controleer vroeg de concrete uitrolroute en regel ontbrekende toegang. Werk parallel door aan alles wat al kan.
+Gebruik bekende afspraken over de opleverlink meteen. Beoordeel vroeg of deze AI kan ontwerpen, testen en publiceren. Regel host, rechten en eventuele DNS-wijziging in fase 2 volgens de [oplevercontrole](references/opleveren.md).
 
 ## Bestaande site nabouwen
 
-Volg de [nabouwroute](references/nabouwen.md) en test alle pagina’s en functies op desktop en mobiel. Bij een feed, reviewwidget of andere [speciale functie](references/speciale-functies.md) onderzoek je de bronwerking en kosteloze opties. Leg één voorstel voor. Regel na akkoord zelf de koppeling via de browser waar mogelijk en bewijs de werking op de afgesproken URL.
+Volg bij nabouw dezelfde drie fasen met de [nabouwroute](references/nabouwen.md). Onderzoek de bron en [speciale functies](references/speciale-functies.md), bundel de voorgestelde oplossingen, regel toegestane koppelingen en bewijs pagina’s en werking op mobiel en desktop.
 
 ## Bestaande site bijwerken
 
@@ -18,11 +18,9 @@ Heeft de klant een eerder opgeleverde site en een concrete aanpassing, gebruik d
 
 ## Start met het gezamenlijke plan
 
-Open bij een nieuw project in gewone taal, bijvoorbeeld:
+Begin een nieuw project met **“Maak een website geladen · Fase 1 van 3: ontwerp”** zodra je deze skill hebt gelezen. Leg kort uit: eerst ontwerp en een bekijkbare proef, daarna één toegangsronde, daarna zelfstandig afbouwen, testen en publiceren. Vraag in je eerste reactie alleen de ontbrekende ontwerpinput. Is die er al, begin meteen aan fase 1.
 
-> Eerst maak ik een proefversie die we aanpassen tot jij tevreden bent. Daarna regelen we in één ronde de benodigde toegang. Jij voert eventuele codes zelf in. Daarna bouw, test en publiceer ik volgens onze afspraak.
-
-Leg doel en bewijs vast in het [projectoverzicht](references/projectoverzicht.md). Gebruik een doelhulpmiddel op verzoek. Volg de [uitvoercheck](references/uitvoercheck.md) en hervat vanaf bewezen voortgang.
+Start fase 2 na een bekeken en goedgekeurd ontwerp. Start de uitrolstappen van fase 3 zodra rechten, bestemming en publicatieafspraak voor die handelingen vastliggen. Werk bij een blokkade door aan onafhankelijk werk. Noem de fase bij iedere overgang en houd bewijs en open stappen bij in het [projectoverzicht](references/projectoverzicht.md). Sla een fase alleen over bij een expliciet verzoek of aantoonbaar afgeronde eerdere stap. Volg de [uitvoercheck](references/uitvoercheck.md) bij beperkte mogelijkheden of hervatten.
 
 ## Fase 1 · Lokaal ontwerpen tot de klant tevreden is
 
@@ -344,9 +342,9 @@ python3 scripts/controleer_nabouw.py project/bron.json project/vergelijking.json
 
 ## Bewijs van oplevering op de afgesproken host
 
-Leg de opleverbestemming vast vóór je het bouwplan afspreekt. Hergebruik het bestaande akkoord en noem in gewone taal wie de host beheert, welk soort link de klant krijgt en wie hem mag openen. Bepaal of de klant de link op het hostingadres wil of ook het eigen domein wil koppelen. Een uitgesloten domein- of DNS-wijziging staat een overeengekomen proef op het hostingadres toe. Wanneer “hosting overslaan” zowel uitstel van het eigen domein als uitsluiting van elke externe publicatie kan betekenen, los dat één keer op zodra je de dubbelzinnigheid ziet. Bijvoorbeeld “Wil je de site wel op een apart Cloudflare-adres kunnen openen, met je bestaande domein ongemoeid?” Begin intussen met werk dat van beide antwoorden onafhankelijk is.
+Neem een al bekende opleverbestemming meteen over. Leg de ontbrekende details vast in fase 2, vóór je publiceert. Hergebruik het bestaande akkoord en noem in gewone taal wie de host beheert, welk soort link de klant krijgt en wie hem mag openen. Bepaal of de klant de link op het hostingadres wil of ook het eigen domein wil koppelen. Een uitgesloten domein- of DNS-wijziging staat een overeengekomen proef op het hostingadres toe. Wanneer “hosting overslaan” zowel uitstel van het eigen domein als uitsluiting van elke externe publicatie kan betekenen, los dat één keer op zodra je de dubbelzinnigheid ziet. Bijvoorbeeld “Wil je de site wel op een apart Cloudflare-adres kunnen openen, met je bestaande domein ongemoeid?” Begin intussen met werk dat van beide antwoorden onafhankelijk is.
 
-Controleer bij de start via de [hostingroute](cloudflare-uitvoering.md) of de sessie toegang heeft tot de beoogde host en welke uitrolhandeling beschikbaar is. Laat de eigenaar een ontbrekende registratie, login, 2FA of rolverlening in de gebundelde toegangsronde uitvoeren. Als de AI niet zelf kan uploaden, begeleid dan de rechtstreekse upload naar die host met de juiste map en dashboardpagina. Lees de werkelijke URL terug en voltooi daarna de controles. Publiceer alleen met de afgesproken zichtbaarheid en toestemming.
+Controleer in fase 2 via de [hostingroute](cloudflare-uitvoering.md) of de sessie toegang heeft tot de beoogde host en welke uitrolhandeling beschikbaar is. Laat de eigenaar een ontbrekende registratie, login, 2FA of rolverlening in de gebundelde toegangsronde uitvoeren. Als de AI niet zelf kan uploaden, begeleid dan de rechtstreekse upload naar die host met de juiste map en dashboardpagina. Lees de werkelijke URL terug en voltooi daarna de controles. Publiceer alleen met de afgesproken zichtbaarheid en toestemming.
 
 Lees deployment-ID, status en URL terug bij de host. Open vóór overdracht de precieze hoofd-URL en alle afgesproken pagina’s in een apart browserprofiel met de toegang die de klant ter beschikking heeft. Controleer de beoogde toegang, geladen bestanden en de belangrijkste bezoekersactie. Geef de werkende browserlink als eerste resultaat. Benoem of het een afgeschermde proef of de live site is en vermeld bij een tijdelijke preview hoe lang ze beschikbaar blijft als dat bekend is. Een `localhost`-adres binnen de werkomgeving van de AI werkt uitsluitend daar. Wanneer de klant de link nog niet kan openen, rapporteer de browseroplevering als open met de concrete blokkade.
 
@@ -411,7 +409,7 @@ Geef de mailskill de campagnecode, website-URL, opt-in-URL of anker en status. L
 # Projectoverzicht voor overdracht
 
 - **Doel en doelgroep** · eindresultaat en vereiste bewijsstukken
-- **Mijlpalen** · ontwerp akkoord, toegang geregeld, live en geverifieerd
+- **Huidige fase en mijlpalen** · fase 1 ontwerp gezien en akkoord, fase 2 toegang en publicatieafspraak vastgelegd, fase 3 live en geverifieerd. Leg per overgang het bewijs of de expliciete uitzondering vast.
 - **Toegangsronde** · per dienst account- of projectnaam, beschikbare rechten, handeling voor eigenaar of verificatie na livegang
 - **Eindstatus** · ontwerp, uitvoering, publicatie open, proef bereikbaar, live met verificatie open of afgerond met bewijs
 - **Stackkeuze** · geschikte gratis opensourceopties, licentie, onderhoud en veiligheidsvoorwaarden, eventuele gemotiveerde afwijking
@@ -603,7 +601,7 @@ De standaarden zijn gebaseerd op toegankelijkheid, browsergedrag en openbare des
 
 # Uitvoercheck · kies op basis van de werkelijke sessie
 
-1. **Start met de opleverbestemming en het ontwerp.** Lees beschikbare bestanden, eerdere antwoorden en de toolmogelijkheden. Gebruik ChatGPT Work, Codex, Gemini, Claude Code of een andere uitvoeromgeving zodra die het werk kan doen. Vraag de klant niet welke productnaam, code of versie het is wanneer dat uit de omgeving blijkt of niets verandert aan de eerstvolgende stap. Een onbekende accountsoort houdt het ontwerp niet tegen. Lees welke host, zichtbaarheid en publicatie al zijn afgesproken. Controleer de uitrolroute vroeg volgens de [oplevercontrole](opleveren.md). Een lokale ontwerpproef bewijst alleen de ontwerpstap.
+1. **Start met de opleverbestemming en het ontwerp.** Lees beschikbare bestanden, eerdere antwoorden en de toolmogelijkheden. Gebruik ChatGPT Work, Codex, Gemini, Claude Code of een andere uitvoeromgeving zodra die het werk kan doen. Vraag de klant niet welke productnaam, code of versie het is wanneer dat uit de omgeving blijkt of niets verandert aan de eerstvolgende stap. Een onbekende accountsoort houdt het ontwerp niet tegen. Lees welke host, zichtbaarheid en publicatie al zijn afgesproken. Controleer tijdens fase 1 welke mogelijkheden de AI-sessie heeft. Gebruik bestaande, leesbare informatie. Start accountaanmaak, logins en de controle van concrete uitrolrechten na ontwerpgoedkeuring in fase 2. Een lokale ontwerpproef bewijst alleen de ontwerpstap.
 2. **Kies de werkwijze vóór accountbeheer.** Een professionele of zakelijke sessie kan autonoom werken wanneer deze bestanden kan maken, een proef kan tonen en via een geautoriseerde browser of integratie de benodigde diensten kan wijzigen en controleren. Een betaald abonnement zoals Claude Pro is een kandidaat; de beschikbare functies en rechten in de gebruikte sessie bepalen de uitvoer. Gebruik voor een gratis account de begeleide route. Gebruik dezelfde begeleiding voor onderdelen waarvoor een betaalde sessie de benodigde mogelijkheid of toestemming mist. Rond de onderdelen met bestaande toegang zelfstandig af.
 3. **Vermijd herhaalwerk.** Gebruik het projectoverzicht en kies bestaande tooling, hosting en configuratie als die passend zijn. Neem zelf kleine ontwerp- en technische beslissingen. Bereid bij gebruikershandelingen het scherm, de waarden en de volgorde voor. Vraag alleen om ontbrekende projectinformatie, ontwerpfeedback, een werkelijk vereiste eigen login of bevoegdheid voor een concrete externe wijziging. Gebruik bestaand akkoord en laat de eigenaar codes zelf bij de dienst invoeren.
 4. **Bewijs hetzelfde resultaat in elke route.** Leg per stap vast wie de handeling uitvoerde en wat daadwerkelijk is gecontroleerd. De gebruiker mag onvermijdelijke accountstappen uitvoeren. De AI begeleidt, leest de resultaten terug waar mogelijk en maakt de rest af. Lees de release terug op de [afgesproken host](cloudflare-uitvoering.md). Zolang hosting, werkelijke ontvangst van meting of Google- en Bing-verificatie open is, blijft de volledige oplevering open.
