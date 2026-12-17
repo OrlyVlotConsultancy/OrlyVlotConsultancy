@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Overdracht tussen Maak een website en de mailskill",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contractVersion", "campaignId", "siteOrigin", "state"],
+  "properties": {
+    "contractVersion": { "const": 1 },
+    "campaignId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$" },
+    "siteOrigin": { "type": "string", "pattern": "^https://[a-z0-9.-]+$" },
+    "state": { "enum": ["draft", "ready", "live", "paused"] },
+    "offerTitle": { "type": "string", "minLength": 1, "maxLength": 100 },
+    "deliveryText": { "type": "string", "minLength": 1, "maxLength": 240 },
+    "submitLabel": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "privacyPath": { "type": "string", "pattern": "^/(?!/)[a-zA-Z0-9/_-]+(?:[.]html)?$" },
+    "submitPath": { "type": "string", "pattern": "^/(?!/)[a-zA-Z0-9/_-]+$" },
+    "testEvidenceRef": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "publishEvidenceRef": { "type": "string", "minLength": 1, "maxLength": 120 }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "state": { "enum": ["ready", "live"] } } },
+      "then": { "required": ["offerTitle", "deliveryText", "submitLabel", "privacyPath", "submitPath", "testEvidenceRef"] }
+    },
+    {
+      "if": { "properties": { "state": { "const": "live" } } },
+      "then": { "required": ["publishEvidenceRef"] }
+    }
+  ]
+}

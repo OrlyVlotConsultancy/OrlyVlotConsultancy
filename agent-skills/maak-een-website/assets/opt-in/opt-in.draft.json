@@ -1,0 +1,10 @@
+{
+  "contractVersion": 1,
+  "campaignId": "voorbeeld-checklist",
+  "siteOrigin": "https://voorbeeld.example",
+  "state": "draft",
+  "offerTitle": "Een checklist voor je eerste website",
+  "deliveryText": "Je ontvangt de checklist op het e-mailadres dat je invult.",
+  "submitLabel": "Stuur mij de checklist",
+  "privacyPath": "/privacy.html"
+}

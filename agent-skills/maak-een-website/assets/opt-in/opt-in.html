@@ -1,0 +1,15 @@
+<!-- Template: render only with the checked live handoff, outside the example-site upload. -->
+<section class="lead-optin" aria-labelledby="lead-optin-title">
+  <h2 id="lead-optin-title">{{offerTitle}}</h2>
+  <p id="lead-optin-delivery">{{deliveryText}}</p>
+  <form action="{{submitPath}}" method="post">
+    <input type="hidden" name="campaign_id" value="{{campaignId}}">
+    <label for="lead-optin-email">E-mailadres</label>
+    <div class="lead-optin-fields">
+      <input id="lead-optin-email" name="email" type="email" autocomplete="email"
+             aria-describedby="lead-optin-delivery" required maxlength="254">
+      <button type="submit">{{submitLabel}}</button>
+    </div>
+    <p class="lead-optin-privacy">Lees hoe we je gegevens gebruiken in de <a href="{{privacyPath}}">privacyverklaring</a>.</p>
+  </form>
+</section>

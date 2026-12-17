@@ -1,0 +1,5 @@
+# Voorbeeldsite aanpassen
+
+Open `assets/voorbeeldsite/index.html` in je browser. Deze fictieve site is een bouwvoorbeeld met een homepage, privacyvoorbeeld en een toestemmingsmodule. Meting staat in de meegeleverde bestanden uit. De bestaande `robots.txt` hoort bij het lokale concept. De meegeleverde sitemap demonstreert het formaat met voorbeeld-URL’s.
+
+Voor een echte site vervang je teksten en bestemmingen. Maak de privacy-informatie locatie- en organisatie-specifiek. Als de echte productieversie mag worden geïndexeerd, verwijder je de concept-noindex, genereer je de sitemap met definitieve gecontroleerde pagina’s en pas je `robots.txt` aan, inclusief de absolute sitemaplink. Na inrichting en akkoord voor meting vul je op iedere relevante HTML-pagina `data-production-origin` met de exacte HTTPS-origin zonder afsluitende slash en `data-gtm-id` en `data-ga-id` met de eigen container en stream. Bewaar verificatiebestanden in de openbare map zolang Google of Bing ze gebruikt. Volg [meting en vindbaarheid](meting-en-vindbaarheid.md) en test vóór gebruik met de eigen GTM-container.

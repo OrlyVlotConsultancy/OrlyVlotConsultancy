@@ -1,0 +1,30 @@
+.journey-vermelding[data-journey-vermelding] {
+  display: flex;
+  width: fit-content;
+  margin: .25rem auto 1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 44px;
+  max-width: 100%;
+  gap: .15rem;
+  padding: .25rem .4rem;
+  color: #3f3f46;
+  background: #fff;
+  border-radius: .2rem;
+  font: .75rem/1.35 system-ui, sans-serif;
+  text-decoration: none;
+}
+.journey-vermelding[data-journey-vermelding] img {
+  display: block;
+  width: 108px;
+  max-width: 100%;
+  height: auto;
+}
+.journey-vermelding[data-journey-vermelding]:hover {
+  text-decoration: underline;
+}
+.journey-vermelding[data-journey-vermelding]:focus-visible {
+  outline: 2px solid #3f3f46;
+  outline-offset: -2px;
+}
