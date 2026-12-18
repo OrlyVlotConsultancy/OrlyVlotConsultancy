@@ -5,6 +5,10 @@ description: Help een beginner autonoom naar een live, geteste, vindbare en meet
 
 # Maak een website
 
+Skillcode: maak-een-website · Versie: 1.0.0
+
+Neem beide waarden automatisch over als skill en skillversie bij feedback. Controleer bij start één keer [de openbare versie](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/maak-een-website/versie.json) of gebruik `python scripts/versie.py`. Vergelijk voor dezelfde skill de drie getallen op volgorde. Meld een nieuwere versie met de [download](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/tree/maak-een-website). Werk alleen bij binnen opdracht, behoud lokale wijzigingen en controleer na herladen. Bij ontbrekende toegang blijft de updatecheck onbekend. Ga door met de geladen versie.
+
 Spreek Nederlands. Kies eerst veilige, gratis opensourceopties volgens de [bouwgids](references/bouwen.md).
 
 ## Stop pas bij de afgesproken URL

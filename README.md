@@ -59,3 +59,9 @@ Kopieer de hele uitgepakte map `agent-skills/maak-een-website` naar de aangegeve
 | Gemini CLI | `.agents/skills/maak-een-website/` of `.gemini/skills/maak-een-website/`. [Gemini CLI Agent Skills](https://geminicli.com/docs/cli/skills/) |
 
 Open de AI vanuit dat project en vraag om ‘Maak een website’ te gebruiken. De mogelijkheden hangen af van je sessie, abonnement en accounttoegang. Zie `TESTSTATUS.md` voor de gemeten uitkomsten van deze versie.
+
+## Versie en updates
+
+Bij een praktijktest voegt de AI de skillcode en de geladen versie toe aan het rapport. Een updatecontrole raadpleegt alleen het openbare [versiebestand](versie.json). Hierbij gaan geen rapportvelden of klantgegevens mee. Voer vanuit de skillmap `python scripts/versie.py` uit om zelf te vergelijken, of gebruik `--lokaal` zonder internet. Bij een update laad je de nieuwe skill of vervang je de instructies en kennisbestanden samen. Bij eerder gedownloade exemplaren zonder deze controle is eerst eenmalig de nieuwe versie nodig.
+
+Wijzig bij een release de versie in SKILL.md, het feedbackvoorbeeld, de instructies en de eventuele pluginmanifesten samen. Bouw de ZIP opnieuw, bereken de SHA-256 van de uiteindelijke ZIP en publiceer die in versie.json in dezelfde commit.

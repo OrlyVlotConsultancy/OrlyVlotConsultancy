@@ -1,8 +1,14 @@
 # Feedback over de skill tijdens een praktijktest
 
+## Identiteit van de test
+
+Vul bij de eerste registratie de velden `skill` en `skillversie` automatisch met de skillcode en versie uit de bovenste regel onder de hoofdtitel in de geladen instructies. Gebruik die waarden ook in lokale rapporten en vervolgversies. Vraag ze niet aan de tester. De revisie telt rapportwijzigingen. De beschikbare online versie is alleen vergelijkingsmateriaal. Wijzigt de skill tijdens de test, rond de oorspronkelijke registratie af en begin voor de nieuwe versie een afzonderlijke test. Gebruik per skill een eigen uitnodiging, ook als beide samenwerken. Verander bestaande rapporten niet achteraf.
+
+Vanuit de skillmap toont `python scripts/versie.py --lokaal` beide velden. Met `--rapport` leest het script een JSON-object via standaardinvoer en schrijft het dat object met beide velden naar standaarduitvoer. Gebruik het alleen bij een gelijk geladen versie. Beide opties werken offline en versturen niets. Houd alle andere velden en toestemming aan volgens deze gids. Zonder script vul je de velden zelf in. De inbox ondersteunt revisies 1 t/m 20 en maximaal 12 bevindingen per rapport.
+
 Zet feedbackregistratie aan bij een testuitnodiging of wanneer de gebruiker zegt dat dit een praktijktest van Maak een website is. Leg bevindingen tijdens het werk vast zodra ze ontstaan, ook als je het probleem zelf oplost. Hervat met het bestaande overzicht. Houd per probleem één item bij en werk de status daarvan bij. Noteer bugs, onduidelijke of ontbrekende instructies, onverwacht handwerk en afwijkingen van het beloofde resultaat. Leg vast of het gaat om de skill, de uitvoering door de AI, het AI-platform of een externe dienst. Benoem onzekerheid over de oorzaak.
 
-- **Per test:** AI-platform en gebruikte modus, skillversie als die bekend is, soort opdracht en de laatst afgeronde fase.
+- **Per test:** AI-platform en gebruikte modus, skillcode en geladen skillversie, soort opdracht en de laatst afgeronde fase.
 - **Per bevinding:** fase en taak, verwachte en werkelijke uitkomst, kortste stappen om het opnieuw te zien, impact voor de tester (blokkerend, hindert of klein), status (hersteld of open) en één concrete verbetersuggestie. Vermeld welke handeling de tester zelf moest doen als dat relevant is.
 - Sla het overzicht op als `skill-feedback.md` in een privéwerkmap buiten de publicatiebestanden en versiebeheer. Plaats bij oplevering, pauze of blokkade een kopieerbaar feedbackblok onder het normale resultaat. Dit werkt ook in sessies zonder bestandstoegang. Meld bij een test zonder bevindingen welke onderdelen zijn getest.
 - Deel alleen de minimale technische context. Laat privé-URL’s, accountgegevens, wachtwoorden, codes, klantinhoud, persoonsgegevens en ongefilterde logs of screenshots weg. Een vrijwillige naam van de tester mag alleen naar de privé-inbox als diegene daar zelf voor kiest.
@@ -22,7 +28,7 @@ Gebruik `toestemming: true` wanneer de tester met de gemelde feedbackafspraak st
 ```json
 {
   "skill": "maak-een-website",
-  "skillversie": "onbekend",
+  "skillversie": "1.0.0",
   "platform": "Claude Code",
   "fase": "publicatie",
   "uitkomst": "afgerond",
