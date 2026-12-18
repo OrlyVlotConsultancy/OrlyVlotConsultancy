@@ -1,5 +1,11 @@
 # Praktijktest en verbeteren
 
+## Identiteit van de test
+
+Vul bij de eerste registratie de velden `skill` en `skillversie` automatisch met de skillcode en versie uit de bovenste regel onder de hoofdtitel in de geladen instructies. Gebruik die waarden ook in lokale rapporten en vervolgversies. Vraag ze niet aan de tester. De revisie telt rapportwijzigingen. De beschikbare online versie is alleen vergelijkingsmateriaal. Wijzigt de skill tijdens de test, rond de oorspronkelijke registratie af en begin voor de nieuwe versie een afzonderlijke test. Gebruik per skill een eigen uitnodiging, ook als beide samenwerken. Verander bestaande rapporten niet achteraf.
+
+Vanuit de skillmap toont `python scripts/versie.py --lokaal` beide velden. Met `--rapport` leest het script een JSON-object via standaardinvoer en schrijft het dat object met beide velden naar standaarduitvoer. Gebruik het alleen bij een gelijk geladen versie. Beide opties werken offline en versturen niets. Houd alle andere velden en toestemming aan volgens deze gids. Zonder script vul je de velden zelf in. De inbox ondersteunt revisies 1 t/m 20 en maximaal 12 bevindingen per rapport.
+
 Gebruik dezelfde besloten technische feedbackroute als Maak een website, met eigen skillcode `email-setup`. Geen feedbackverzending bij gewoon gebruik. Houd bij een praktijktest vanaf de start één overzicht bij in de privésessie of in een besloten werkmap buiten klantbron, versiebeheer en upload. Werk dezelfde bevinding bij, ook na herstel. Registreer platform, versie, soort klus, fase, resultaat, herzieningen na het eerste ontwerp en de eerste bouw, en noodzakelijke handelingen van de ondernemer. Houd aannames over de oorzaak herkenbaar.
 
 Geef bij pauze, blokkade of oplevering een kopieerbaar technisch rapport. Noem ook bij nul bevindingen wat is getest. Geen klantnamen, domeinen, e-mailadressen, campagneteksten, aantallen van echte lijsten, order- of scaninformatie, privélinks, accountgegevens, credentials, screenshots of ruwe logs. Gebruik een algemene projectomschrijving en synthetische reproductiestappen. Respecteer overslaan of intrekken meteen.
@@ -19,7 +25,7 @@ Begin met revisie 1, in-uitvoering en echte tellingen. Wijzig bij nieuwe inhoud 
 ```json
 {
   "skill": "email-setup",
-  "skillversie": "1.1.0",
+  "skillversie": "1.2.0",
   "platform": "Codex",
   "fase": "proef",
   "uitkomst": "afgerond",
@@ -44,4 +50,4 @@ Begin met revisie 1, in-uitvoering en echte tellingen. Wijzig bij nieuwe inhoud 
 
 ## Verwerken door de beheerder
 
-Groepeer ontvangen lessen op versie, fase en oorzaak. Geef voorrang aan verkeerde ontvangers, verlies van afmeldingen en dubbele verzending. Reproduceer met fictieve gegevens. Onderscheid incident, ontbrekende instructie en platformbeperking. Maak bij een aantoonbaar terugkerend probleem of ernstig risico een gerichte wijziging met een proef die eerst faalt en daarna slaagt. Verhoog bij release de versie in de skill en het voorbeeldrapport. Verander klantomgevingen nooit vanuit een feedbackrapport.
+Groepeer ontvangen lessen op versie, fase en oorzaak. Geef voorrang aan verkeerde ontvangers, verlies van afmeldingen en dubbele verzending. Reproduceer met fictieve gegevens. Onderscheid incident, ontbrekende instructie en platformbeperking. Maak bij een aantoonbaar terugkerend probleem of ernstig risico een gerichte wijziging met een proef die eerst faalt en daarna slaagt. Verander klantomgevingen nooit vanuit een feedbackrapport.

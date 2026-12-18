@@ -2,7 +2,7 @@
 
 Een AI-skill van Journey Consultancy voor kleine ondernemers. Breng je mailkosten in kaart, regel wat iemand krijgt na een aankoop of aanvraag en bekijk welke mails bijdragen aan verkoop. De skill helpt je bestaande diensten te koppelen en je verzendprogramma te vereenvoudigen of te vervangen. Voor automatische verzending blijven een uitvoerder, opslag en een geschikte verzenddienst nodig.
 
-**Versie 1.1.0** · [Download de skill](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/installeren/email-setup.zip) · [Instructies voor een gewone chat](browser-instructies.txt) · [Voorbeelddashboard downloaden](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/voorbeeld-dashboard.html)
+**Versie 1.2.0** · [Download de skill](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/installeren/email-setup.zip) · [Instructies voor een gewone chat](browser-instructies.txt) · [Voorbeelddashboard downloaden](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/voorbeeld-dashboard.html)
 
 ## Begin met één klantactie
 
@@ -40,3 +40,9 @@ python -B scripts/dashboard.py assets/voorbeeld.json rapport.html
 ```
 
 Deze controles gebruiken fictieve gegevens. Echte aflevering, koppelingen en activering moeten per ondernemer worden getest.
+
+## Versie en updates
+
+Bij een praktijktest voegt de AI de skillcode en de geladen versie toe aan het rapport. Een updatecontrole raadpleegt alleen het openbare [versiebestand](versie.json). Hierbij gaan geen rapportvelden of klantgegevens mee. Voer vanuit de skillmap `python scripts/versie.py` uit om zelf te vergelijken, of gebruik `--lokaal` zonder internet. Bij een update laad je de nieuwe skill of vervang je de instructies en kennisbestanden samen. Bij eerder gedownloade exemplaren zonder deze controle is eerst eenmalig de nieuwe versie nodig.
+
+Wijzig bij een release de versie in SKILL.md, het feedbackvoorbeeld, de instructies en de eventuele pluginmanifesten samen. Bouw de ZIP opnieuw, bereken de SHA-256 van de uiteindelijke ZIP en publiceer die in versie.json in dezelfde commit.
