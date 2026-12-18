@@ -5,13 +5,13 @@ description: "Richt betaalbare e-mail voor kleine ondernemers in of vervang hun 
 
 # E-mail inrichten
 
-Skillcode: email-setup · Versie: 1.2.0
+Skillcode: email-setup · Versie: 1.3.0
 
-Neem beide waarden automatisch over als skill en skillversie bij feedback. Controleer bij start één keer [de openbare versie](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/versie.json) of gebruik `python scripts/versie.py`. Vergelijk voor dezelfde skill de drie getallen op volgorde. Meld een nieuwere versie met de [download](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/tree/email-setup). Werk alleen bij binnen opdracht, behoud lokale wijzigingen en controleer na herladen. Bij ontbrekende toegang blijft de updatecheck onbekend. Ga door met de geladen versie.
+Neem beide waarden automatisch over als skill en skillversie bij feedback. Controleer bij start één keer [de openbare versie](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/versie.json) of gebruik `python scripts/versie.py`. Vergelijk voor dezelfde skill de drie getallen op volgorde. Meld een nieuwere versie met de [download](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/tree/email-setup). Werk alleen bij binnen opdracht, behoud lokale wijzigingen en controleer na herladen. Zonder toegang blijft de check onbekend. Werk dan lokaal door.
 
 Nederlands tenzij de gebruiker anders kiest.
 
-Maak het voor de ondernemer mogelijk om zelf één nieuwsbrief te versturen, een contact terug te vinden en de opvolging veilig stil te zetten. Werk bij een deelvraag rechtstreeks aan dat onderdeel. Bij een praktijktest of feedbackverzoek start je ook de [feedbackroute](references/feedback.md). Gewoon gebruik verstuurt geen rapport.
+Maak het voor de ondernemer mogelijk om zelf één nieuwsbrief te versturen, een contact terug te vinden en de opvolging veilig stil te zetten. Werk bij een deelvraag rechtstreeks aan dat onderdeel. Bij een praktijktest volg je de [feedbackgids](references/feedback.md) vanaf de start. Werk het rapport direct bij na de eerste bewezen livegang, een substantieel probleem, een blokkade en de afsluiting. Ook buiten een test zoek je bij substantiële problemen naar eerdere meldingen en geteste oplossingen. Verstuur alleen binnen de afgesproken feedbackroute. Publiceer nooit automatisch op GitHub. Gewoon gebruik verstuurt geen rapport.
 
 ## Direct bedienen en rapporteren
 

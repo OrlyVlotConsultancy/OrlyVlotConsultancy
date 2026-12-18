@@ -2,7 +2,7 @@
 
 Een AI-skill van Journey Consultancy voor kleine ondernemers. Breng je mailkosten in kaart, regel wat iemand krijgt na een aankoop of aanvraag en bekijk welke mails bijdragen aan verkoop. De skill helpt je bestaande diensten te koppelen en je verzendprogramma te vereenvoudigen of te vervangen. Voor automatische verzending blijven een uitvoerder, opslag en een geschikte verzenddienst nodig.
 
-**Versie 1.2.0** · [Download de skill](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/installeren/email-setup.zip) · [Instructies voor een gewone chat](browser-instructies.txt) · [Voorbeelddashboard downloaden](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/voorbeeld-dashboard.html)
+**Versie 1.3.0** · [Download de skill](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/installeren/email-setup.zip) · [Instructies voor een gewone chat](browser-instructies.txt) · [Voorbeelddashboard downloaden](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/voorbeeld-dashboard.html)
 
 ## Begin met één klantactie
 
@@ -46,3 +46,11 @@ Deze controles gebruiken fictieve gegevens. Echte aflevering, koppelingen en act
 Bij een praktijktest voegt de AI de skillcode en de geladen versie toe aan het rapport. Een updatecontrole raadpleegt alleen het openbare [versiebestand](versie.json). Hierbij gaan geen rapportvelden of klantgegevens mee. Voer vanuit de skillmap `python scripts/versie.py` uit om zelf te vergelijken, of gebruik `--lokaal` zonder internet. Bij een update laad je de nieuwe skill of vervang je de instructies en kennisbestanden samen. Bij eerder gedownloade exemplaren zonder deze controle is eerst eenmalig de nieuwe versie nodig.
 
 Wijzig bij een release de versie in SKILL.md, het feedbackvoorbeeld, de instructies en de eventuele pluginmanifesten samen. Bouw de ZIP opnieuw, bereken de SHA-256 van de uiteindelijke ZIP en publiceer die in versie.json in dezelfde commit.
+
+## Is je probleem al opgelost?
+
+[Zoek in open en gesloten meldingen](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues?q=is%3Aissue+%22email-setup%22). Bekijk ook de reacties. Zie je hetzelfde probleem, reageer dan bij de bestaande melding met je versie en wat je al hebt geprobeerd. Een beheerder kan daar de oplossing plaatsen. Volg de melding op GitHub om reacties te ontvangen.
+
+[Nieuwe openbare melding voorbereiden](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bemail-setup%5D+&body=Skill%3A+email-setup%0AVersie%3A+1.3.0%0A%0ABeschrijf+hieronder+alleen+een+openbaar+technisch+voorbeeld.+Laat+klantgegevens%2C+priv%C3%A9links+en+toegangscodes+weg.%0A%0AProbleemcode+en+stap%3A%0AWat+verwachtte+je%3F%0AWat+gebeurde+er%3F%0AHoe+is+het+met+fictieve+gegevens+te+herhalen%3F%0AWat+heb+je+al+geprobeerd%3F). Controleer je tekst vóór je die plaatst. Deel alleen een algemeen voorbeeld. Iedereen kan dit lezen. Houd privérapporten, codes, klantgegevens en interne links buiten GitHub.
+
+Tijdens een afgesproken praktijktest houdt de AI één rapport bij. Bij de start, eerste gecontroleerde livegang, een substantieel probleem, blokkade en afsluiting werkt ze de stand bij. Rechtstreeks verzenden naar de privé-inbox gebeurt alleen met een passende afspraak en eigen uitnodiging. Ook een gemeld privéprobleem verschijnt nooit automatisch op GitHub.
