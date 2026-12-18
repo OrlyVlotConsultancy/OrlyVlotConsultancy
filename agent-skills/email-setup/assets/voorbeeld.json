@@ -1,0 +1,183 @@
+{
+  "brand": "Studio Mokka",
+  "primary": "#174c43",
+  "accent": "#cd572e",
+  "demo": true,
+  "as_of": "18 dec 2026",
+  "source": "Fictieve mail-, website- en bestelgegevens",
+  "reports": [
+    {
+      "title": "Van koffieboon tot kop",
+      "type": "Automation",
+      "period": "1 t/m 30 november 2026",
+      "window": "7 dagen per mail",
+      "campaign": "thuisbarista-v1",
+      "steps": [
+        {
+          "title": "De zetgids",
+          "test": "Onderwerpregel",
+          "goal": "opens",
+          "minimum": 356,
+          "advice": "Laat de test doorlopen tot beide groepen 356 meetbare ontvangers hebben. Controleer daarna ook de kliks en afmeldingen.",
+          "variants": [
+            {
+              "name": "Je gids voor betere koffie",
+              "sent": 263,
+              "delivered": 260,
+              "open_n": 260,
+              "opens": 102,
+              "click_n": 260,
+              "clicks": 40,
+              "visits": 36,
+              "buyer_n": 260,
+              "buyers": 3,
+              "revenue": 117,
+              "unsubs": 1
+            },
+            {
+              "name": "Waarom smaakt je koffie bitter?",
+              "sent": 262,
+              "delivered": 258,
+              "open_n": 258,
+              "opens": 123,
+              "click_n": 258,
+              "clicks": 43,
+              "visits": 39,
+              "buyer_n": 258,
+              "buyers": 4,
+              "revenue": 156,
+              "unsubs": 2
+            }
+          ]
+        },
+        {
+          "title": "De maalgraad",
+          "test": "Vervolgmail met gelijke inhoud",
+          "goal": "clicks",
+          "minimum": null,
+          "advice": "De groepen komen uit de eerdere onderwerpregeltest. Test de knoptekst in een nieuwe ronde met één vaste onderwerpregel.",
+          "variants": [
+            {
+              "name": "Dezelfde uitleg voor groep A",
+              "sent": 242,
+              "delivered": 240,
+              "open_n": 240,
+              "opens": 94,
+              "click_n": 240,
+              "clicks": 27,
+              "visits": 25,
+              "buyer_n": 240,
+              "buyers": 4,
+              "revenue": 156,
+              "unsubs": 2
+            },
+            {
+              "name": "Dezelfde uitleg voor groep B",
+              "sent": 239,
+              "delivered": 236,
+              "open_n": 236,
+              "opens": 96,
+              "click_n": 236,
+              "clicks": 32,
+              "visits": 28,
+              "buyer_n": 236,
+              "buyers": 5,
+              "revenue": 195,
+              "unsubs": 1
+            }
+          ]
+        },
+        {
+          "title": "De workshop",
+          "test": "Aanbod met gelijke inhoud",
+          "goal": "buyers",
+          "minimum": null,
+          "advice": "Volg de reeks tot en met de betaalde boeking. Controleer met de websitebouwer waar bezoekers de inschrijving verlaten.",
+          "variants": [
+            {
+              "name": "Workshop voor groep A",
+              "sent": 221,
+              "delivered": 220,
+              "open_n": 220,
+              "opens": 89,
+              "click_n": 220,
+              "clicks": 29,
+              "visits": 25,
+              "buyer_n": 220,
+              "buyers": 7,
+              "revenue": 273,
+              "unsubs": 1
+            },
+            {
+              "name": "Workshop voor groep B",
+              "sent": 217,
+              "delivered": 216,
+              "open_n": 216,
+              "opens": 91,
+              "click_n": 216,
+              "clicks": 30,
+              "visits": 26,
+              "buyer_n": 216,
+              "buyers": 8,
+              "revenue": 312,
+              "unsubs": 2
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "people": 525,
+        "buyers": 28,
+        "revenue": 1092,
+        "window": "14 dagen per starter"
+      }
+    },
+    {
+      "title": "Proefpakket voor de feestdagen",
+      "type": "Campagne",
+      "period": "5 december 2026",
+      "window": "7 dagen na verzending",
+      "campaign": "feestdagen-2026",
+      "steps": [
+        {
+          "title": "Nieuwsbrief",
+          "test": "Tekst van de knop",
+          "goal": "clicks",
+          "minimum": 589,
+          "advice": "Test dezelfde knop bij nieuwe, vergelijkbare ontvangers. Controleer op de verkooppagina ook hoeveel bezoekers daadwerkelijk bestellen.",
+          "variants": [
+            {
+              "name": "Bekijk het proefpakket",
+              "sent": 204,
+              "delivered": 200,
+              "open_n": 200,
+              "opens": 94,
+              "click_n": 200,
+              "clicks": 18,
+              "visits": 16,
+              "buyer_n": 200,
+              "buyers": 3,
+              "revenue": 87,
+              "unsubs": 1
+            },
+            {
+              "name": "Kies je favoriete koffie",
+              "sent": 202,
+              "delivered": 198,
+              "open_n": 198,
+              "opens": 92,
+              "click_n": 198,
+              "clicks": 26,
+              "visits": 22,
+              "buyer_n": 198,
+              "buyers": 4,
+              "revenue": 116,
+              "unsubs": 1
+            }
+          ]
+        }
+      ],
+      "summary": null
+    }
+  ]
+}

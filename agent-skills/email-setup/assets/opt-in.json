@@ -1,0 +1,11 @@
+{
+  "contractVersion": 1,
+  "campaignId": "fiets-checklist",
+  "siteOrigin": "https://winkel.example",
+  "state": "draft",
+  "offerTitle": "Checklist voor je eerste fietstocht",
+  "deliveryText": "Je ontvangt de checklist per e-mail na je aanvraag.",
+  "submitLabel": "Stuur mij de checklist",
+  "privacyPath": "/privacy",
+  "submitPath": "/aanvragen/fiets-checklist"
+}

@@ -1,36 +1,42 @@
-# Orly Vlot
+# E-mail inrichten
 
-**Journey consultant · gezondheid · digitalisering · praktische AI**
+Een AI-skill van Journey Consultancy voor kleine ondernemers. Breng je mailkosten in kaart, regel wat iemand krijgt na een aankoop of aanvraag en bekijk welke mails bijdragen aan verkoop. De skill helpt je bestaande diensten te koppelen en je verzendprogramma te vereenvoudigen of te vervangen. Voor automatische verzending blijven een uitvoerder, opslag en een geschikte verzenddienst nodig.
 
-Ik help organisaties hun dienstverlening te verbeteren vanuit de reis van de klant, cliënt of patiënt. Ik verbind journeydenken met gezondheid, digitalisering en automatisering: van inzicht in wat mensen nodig hebben naar praktische verbeteringen in hun dagelijks leven en werk.
+**Versie 1.1.0** · [Download de skill](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/installeren/email-setup.zip) · [Instructies voor een gewone chat](browser-instructies.txt) · [Voorbeelddashboard downloaden](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/voorbeeld-dashboard.html)
 
-Vanuit [Journey Consultancy](https://journeyconsultancy.nl/) werk ik aan consultancy, kennisplatforms en praktijknetwerken. Op GitHub laat ik zien wat ik bouw en deel ik de openbare onderdelen daarvan.
+## Begin met één klantactie
 
-## Wat ik bouw
+Laad de skill met de route hieronder en geef de AI bijvoorbeeld deze opdracht.
 
-| Platform | Waar het over gaat |
+> Gebruik E-mail inrichten. Ik heb een kleine onderneming. Mensen vragen via mijn website een checklist aan en kunnen daarna een workshop kopen. De kassa verstuurt al een factuur. Bekijk wat ik kan behouden, laat zien wat de klant ontvangt en maak een proef met verzonnen gegevens.
+
+| Waar werk je? | Zo start je |
 | --- | --- |
-| [Journey Consultancy](https://journeyconsultancy.nl/) | Klant-, cliënt- en patiëntreizen en betere dienstverlening. |
-| [Praktijknetwerk](https://praktijknetwerk.nl/) | Praktijken en ondersteuning vinden die bij je passen. |
-| [Je Praktijk Runnen](https://jepraktijkrunnen.nl/) | Kennis en hulpmiddelen voor het organiseren van een eigen praktijk. |
-| [Toegepaste AI](https://toegepaste-ai.nl/) | AI begrijpen en praktisch toepassen. |
-| [Leefstijl in de Praktijk](https://leefstijlindepraktijk.nl/) | Begrijpelijke kennis over leefstijl en gezondheid. |
+| ChatGPT | Upload de ZIP bij Skills als je werkruimte dat ondersteunt. Je kunt ook [browser-instructies.txt](browser-instructies.txt) bij een gesprek voegen. |
+| Eigen GPT | Plak [de GPT-instructies](web-gpt-instructies.txt) in Instructions en voeg [browser-instructies.txt](browser-instructies.txt) toe aan Knowledge. Voor lokale analyses en een downloadbaar dashboard is uitvoering van code nodig. |
+| Codex | Pak de ZIP uit en zet de map `email-setup` in `~/.codex/skills/` of in de projectmap `.agents/skills/`. Gebruik `$email-setup` in een nieuwe chat. |
+| Andere AI | Gebruik de chatinstructies of installeer de [skillmap](agent-skills/email-setup) in een omgeving die Agent Skills ondersteunt. |
 
-## Hoe ik werk
+Een GitHub-link alleen activeert de skill niet. Een gewone chat kan helpen plannen en een voorstel schrijven. Voor bouwen, meten en activeren zijn passende toegang en een concrete opdracht nodig. Gebruik eigen accounts en geef geen wachtwoorden of privéklantenlijsten mee in een openbare chat.
 
-Eerst het probleem en de mensen begrijpen. Dan een werkbare oplossing bouwen, controleren en verbeteren. AI helpt bij onderzoek, ontwikkeling en automatisering; resultaten vragen om inhoudelijke toetsing en controle in de praktijk.
+## Wat je daarna kunt doen
 
-[Website](https://orlyvlot.nl/) · [LinkedIn](https://www.linkedin.com/in/orlyvlot/) · [GitHub-organisatie](https://github.com/JourneyConsultancy)
+- Vergelijk een bestaande verzenddienst, een besloten Google Sheet en een eigen database in Cloudflare D1.
+- Koppel een leadmagnet aan [Maak een website](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/tree/maak-een-website) via het [opt-in-contract](agent-skills/email-setup/references/website.md). Houd levering, marketing en persoonlijke meting apart.
+- Beheer aankoopmail, opvolging, nieuwsbrieven, afmeldingen, bezorging en Google Postmaster Tools.
+- Laat de AI campagnelinks voorzien van UTM-tags, A/B-tests voorstellen vanaf 200 ontvangers en een [dashboard in je huisstijl](agent-skills/email-setup/references/optimalisatie.md) maken. Open het gedownloade HTML-voorbeeld lokaal in een browser. Het bevat fictieve cijfers.
 
-<!-- local-coding-usage:start -->
-## AI-gebruik uit lokale codinglogs
+## Praktijktest en feedback
 
-[![Geregistreerde codingtokens](https://www.viberank.app/api/badge/OrlyVlotConsultancy?metric=tokens&snapshot=202612181400490000)](https://www.viberank.app/profile/OrlyVlotConsultancy)
-[![Viberank-rang](https://www.viberank.app/api/badge/OrlyVlotConsultancy)](https://www.viberank.app/profile/OrlyVlotConsultancy)
+Vraag de AI tijdens een praktijktest om een kort technisch rapport met problemen, herstel, handmatige stappen en verbeteringen. Gewoon gebruik verstuurt geen rapport. Met een eigen uitnodiging voor E-mail inrichten en jouw expliciete opdracht kan de AI het rapport bij Journey Consultancy indienen. Je kunt ook het [besloten feedbackformulier](https://journey-skill-feedback.orly-vlot-consultancy.workers.dev/) gebruiken. Deel geen persoonsgegevens, codes of klantgegevens in het rapport of in GitHub-issues. Een uitnodiging hoort bij één test. Zie de [feedbackinstructies](agent-skills/email-setup/references/feedback.md).
 
-Bron: ccusage 20.1.2, beschikbare lokale codinglogs op één computer, over alle lokaal gevonden projecten en ondersteunde tools. Geregistreerde dagen: **2026-06-27 t/m 2026-12-18 (UTC)**. Dit is een cumulatieve geregistreerde stand, geen zeven-dagenrang of volledige meting van ChatGPT Business.
+## Lokale controle
 
-Laatst geslaagde upload: **2026-12-18T14:00:49+00:00**. Windows Taakplanner controleert elk uur of Viberank bereikbaar is en uploadt gewijzigde gebruikscijfers. De computer moet beschikbaar zijn en mijn Windows-gebruiker moet aangemeld zijn. ChatGPT/Codex hoeft niet open te staan. Controleer de datum: na 48 uur zonder geslaagde update kan de badge een oudere stand tonen.
+Voer vanuit de uitgepakte skillmap met Python 3.9 of hoger de volgende opdrachten uit.
 
-GitHub-verificatie bevestigt mijn uploadidentiteit. De gegevens komen uit lokale logs, niet uit een onafhankelijke accountaudit. De Viberank-rank en tier zijn gebaseerd op geschatte API-equivalente kosten; dit zijn geen werkelijke abonnementsuitgaven en geen maat voor kwaliteit of impact. [Meetbron](https://github.com/ccusage/ccusage) · [Viberank](https://www.viberank.app/profile/OrlyVlotConsultancy)
-<!-- local-coding-usage:end -->
+```sh
+python -B scripts/proef.py
+python -B scripts/dashboard.py assets/voorbeeld.json rapport.html
+```
+
+Deze controles gebruiken fictieve gegevens. Echte aflevering, koppelingen en activering moeten per ondernemer worden getest.

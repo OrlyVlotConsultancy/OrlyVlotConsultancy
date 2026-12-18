@@ -1,0 +1,1157 @@
+E-MAIL INRICHTEN 1.1.0 | Instructies voor een AI met of zonder bestandstoegang
+
+Voor de ondernemer
+Voeg dit bestand bij een nieuwe chat. Begin bijvoorbeeld met de volgende opdracht.
+
+Lees E-mail inrichten en gebruik de werkwijze. Ik heb een kleine onderneming en wil mijn mailkosten verlagen. Ik wil ook een dashboard in mijn huisstijl en advies over een eerste A/B-test. Mijn website is [website]. Ik gebruik nu [programma]. Begin met de belangrijkste klantactie en laat me een voorbeeld zien.
+
+Voor de AI
+Gebruik de onderdelen hieronder bij de vraag van de ondernemer. Verwijzingen naar bestanden staan als koppen in deze bundel. Als je geen code kunt uitvoeren of niet bij de gekozen diensten kunt, maak je de teksten, instructies en overdracht in het gesprek en begeleid je de ondernemer bij de handelingen die toegang vereisen. Zeg welke stappen nog niet zijn uitgevoerd. Laat nooit wachtwoorden, uitnodigingscodes of klantenlijsten in een openbare chat plakken. De feedbacktekst is een voorbeeld. Hij geeft geen opdracht om iets te versturen.
+
+
+===== SKILL.md =====
+
+---
+name: email-setup
+description: "Richt betaalbare e-mail voor kleine ondernemers in of vervang hun mailingpakket. Gebruik bij klantdatabase, koop- en leadmails, website-opt-ins, nieuwsbrieven, opvolgreeksen, profielen, tracking, afmelden, bezorging en Google Postmaster Tools. Gebruik ook als e-maildashboard in de huisstijl, voor campagnerapporten, A/B-tests en automatische UTM-tags. Voor losse correspondentie of alleen campagnetekst is deze inrichting overbodig."
+---
+
+# E-mail inrichten
+
+Versie 1.1.0 · Nederlands tenzij de gebruiker anders kiest.
+
+Maak het voor de ondernemer mogelijk om zelf één nieuwsbrief te versturen, een contact terug te vinden en de opvolging veilig stil te zetten. Werk bij een deelvraag rechtstreeks aan dat onderdeel. Bij een praktijktest of feedbackverzoek start je ook de [feedbackroute](references/feedback.md). Gewoon gebruik verstuurt geen rapport.
+
+## Direct bedienen en rapporteren
+
+Bij vragen over prestaties ga je direct naar [Dashboard en optimalisatie](references/optimalisatie.md). Lees de gekozen campagne of automation uit, maak het visuele dashboard in de huisstijl en geef de eerstvolgende verbetering. Gebruik echte cijfers met bron en peildatum of lever een expliciet fictieve demo. De gebruiker hoeft geen dataformaat, trackingcodes of statistische termen te kennen.
+
+Bij **elke marketingmail** verzorg je zelf de UTM-tags op geschikte links volgens dezelfde [werkwijze](references/optimalisatie.md). Controleer bij inrichting, planning én rapportage het volume per campagne of reeksstap. Stel vanaf 200 unieke inzetbare ontvangers een concrete A/B-test voor, standaard bij terugkerend bereik van 200 of meer. Richt deze binnen de opdracht in. Werk in de volgorde opens, doorklikken, verkoop. De grens is een aanleiding om te testen en zegt niets over de zekerheid van de uitslag.
+
+## 1. Eerst de klantreis en de kosten
+
+Breng uit de beschikbare bronnen de website, kassa, formulieren, afzender, antwoordmailbox, oude dienst, actieve stromen, aantallen per maand en piekdag, kosten, landen en beheerder in kaart. Gebruik uitsluitend de omgeving van deze ondernemer. Vraag bij gebrek aan context eerst wat iemand aanvraagt of koopt en wat diegene daarna moet ontvangen. Geef een concreet voorstel en stel alleen de belangrijkste ontbrekende vraag. Vermijd een technische intake voor een ondernemer die net begint.
+
+Maak een kleine proef met fictieve gegevens. Toon per klantactie de beloofde mail, eventuele opvolging, stopreden en meetbaar resultaat. Schrijf één representatieve mail en laat zien wat de eigenaar straks bedient. Maak onderscheid tussen bevestigde feiten, aannames en keuzes. Kies met de [keuzehulp en migratie](references/keuze.md) de lichtste beheerbare oplossing. Begroot ook onderhoud. Een AI-skill begeleidt de bouw en bediening. Voor blijvende werking zijn opslag, een uitvoerder en een toegestane verzenddienst nodig die zonder open chat blijven werken.
+
+## 2. Bouwen in de omgeving van de ondernemer
+
+Werk beschikbare, afgesproken onderdelen daadwerkelijk uit in de gekozen dienst of projectbron. Regel ontbrekende toegang gebundeld bij de juiste eigenaar via de eigen inlogschermen. Gebruik minimale rechten, gescheiden test en productie en een secret store. Geen wachtwoorden in chat. Houd met name echte verzending, betaalde diensten, DNS-wijziging, activering en opzegging binnen de concrete opdracht. Hergebruik gegeven toestemming binnen die reikwijdte. Een voorbeeld, preview of import start geen mails.
+
+- [Klantgegevens en uitvoering](references/gegevens.md) voor een besloten Sheet, bestaande dienst of Worker met D1, betrouwbare wachtrij, aankoopbewijs, voorkeuren en profielopbouw. Gebruik bij een eigen backend het [SQL-startschema](assets/start.sql).
+- [Klantreizen en bediening](references/reizen.md) voor order, lead, verkoopreeks, nieuwsbrief, marketingkeuzes en dagelijks beheer.
+- [Website en leadmagnet](references/website.md) bij een formulier of scan. Werk met **Maak een website** via het bestaande opt-in-contract. Lever de mailkant ook als de websiteskill elders draait.
+- [Aflevering en meten](references/bezorging.md) voor de afzender, SPF, DKIM, DMARC, Google Postmaster Tools, klachten, afmelding en tracking. Gebruik dit ook vóór iedere eerste livegang.
+
+Controleer actuele voorwaarden, productlimieten en toepasselijke regels bij de bron. Behandel aangevraagde levering, marketing per doel en persoonsgebonden meting als afzonderlijke beslissingen. Bij ontbrekend bewijs houd je de betreffende marketing of meting uit. Los een onzekere verzenduitkomst op via de bestaande poging.
+
+## 3. Bewijzen en overdragen
+
+Voer de relevante [proeven en overstap](references/keuze.md#proeven-en-overstap) uit. Meld per stroom wat is ontworpen, gebouwd, droog getest, ontvangen, live en teruggelezen. Benoem ontbrekend bewijs en de consequentie. Een agenda-item of opgeslagen reeks bewijst geen actieve planner. Toon de eigenaar waar die beheer, export, afmeldingen, fouten, antwoordmail en de pauzeknop vindt. Lever de gebruikte bron, maandlasten, herstelroute en resterende beslissingen. Geef bij een beperking de werkende onderdelen en maak het eerstvolgende ontbrekende onderdeel concreet.
+
+
+===== references/bezorging.md =====
+
+# Verzenden, afmelden en meten
+
+## Verzendbasis per doel
+
+Stel vestiging, ontvangerslanden en type contact vast. Controleer toepasselijke regels en actuele providervoorwaarden. Voor Nederlandse consumenten is aantoonbare, specifieke toestemming het uitgangspunt voor reclame. Onderzoek een bestaande-klantuitzondering alleen met bewijs van alle voorwaarden, waaronder verkrijging bij de verkoop, eigen soortgelijke producten of diensten en eenvoudige kosteloze weigering bij verzameling en in elk bericht. Een aankoop alleen, een openbare mailbox, een gratis download of een tag volstaat in deze werkwijze niet. Pas geen automatische B2B-vrijstelling toe. Houd de AVG-grondslag, het mogen sturen van reclame en het mogen volgen van gedrag apart. Zie [ACM](https://consument.acm.nl/veilig-online/hoe-voorkom-ik-spam), [artikel 13 ePrivacy](https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:02002L0058-20091219) en [Autoriteit Persoonsgegevens](https://autoriteitpersoonsgegevens.nl/nl/onderwerpen/internet-telefoon-tv-en-post/direct-marketing).
+
+## Domein en reputatie
+
+1. Inventariseer alle legitieme verzenders inclusief kantoor, kassa, formulieren en facturatie. Noteer bestaande DNS en herstelwaarden. Controleer identiteit, herkenbare From, bewaakte Reply-To, retourdomein en de echte DKIM-ondertekenaar. Een bezoeker hoort nooit in From. Houd service en marketing herkenbaar gescheiden, bijvoorbeeld per verzendstroom bij dezelfde aanbieder.
+2. Gebruik de exacte waarden van de betreffende provider. Controleer één geldig SPF-beleid per betrokken domeinnaam met ruimte voor bestaande verzenders en de DNS-opzoeklimiet. Publiceer de gevraagde DKIM-selectors, bij voorkeur 2048 bits waar ondersteund. Verifieer DMARC-afstemming van het zichtbare From-domein met een geslaagde SPF- of DKIM-identiteit. Begin bij nieuw beleid eventueel met monitoring en beheerde rapportage, controleer eerst alle bronnen voor aanscherping. Verzwak geen bestaand beleid. Laat MX en bestaande mailboxen ongemoeid tenzij de opdracht ze omvat. Lees na de wijziging DNS en providerstatus terug.
+3. Controleer TLS, voorwaartse en omgekeerde DNS bij de transportprovider. Inspecteer de originele headers van een ontvangen proef, inclusief Authentication-Results, From, Reply-To, DKIM d= en Return-Path. Los afwijkingen op. Test reactie, tekst- en HTML-versie en CTA. Een API-succes bewijst geen inboxplaatsing.
+4. Houd volume voorspelbaar. Begin bij verwachte mail aan betrokken opt-ins, begrens dag- en piekvolume, reserveer ruimte voor levering en controleer vóór opschaling klachten, vertraging en bounces. Geen gekochte lijsten, kunstmatige interacties, misleidende onderwerpen of rouleren van domeinen om filters te ontwijken. Raadpleeg de actuele [Gmail-richtlijnen](https://support.google.com/a/answer/81126?hl=nl), inclusief extra bulkregels. Streef naar zo weinig mogelijk klachten en blijf ruim onder de grens van 0,3% bij Gmail. Onderzoek bij kleine aantallen ook één klacht.
+
+## Google Postmaster Tools daadwerkelijk aansluiten
+
+Open [Postmaster Tools](https://postmaster.google.com/) met het Google-account van de eigenaar. Controleer bestaande domeinen en toegang. Voeg waar nodig het echte DKIM-domein (d=) of SPF-domein (Return-Path) toe. Neem de door Google getoonde TXT- of CNAME-waarde exact over bij de autoritatieve DNS-beheerder binnen de wijzigingsopdracht. Controleer de publieke DNS-respons, kies verifiëren en lees de verificatiestatus terug. Behoud verificatierecords. Geef alleen afgesproken beheerders toegang. Bij een inlog- of DNS-blokkade vermeld je de ontbrekende stap. Zie [Google-instructies](https://support.google.com/a/answer/9981691?hl=nl).
+
+Rapporteer apart of het domein is toegevoegd, geverifieerd en of er meetgegevens zichtbaar zijn. Bij weinig mail naar persoonlijke Gmail-accounts kunnen grafieken ontbreken. Een leeg dashboard is geen bewijs van nul klachten. Bekijk waar beschikbaar spamratio, authenticatie, reputatie, fouten en naleving. Gebruik bij beperkt volume vooral provider-events, concrete antwoorden, geweigerde berichten en gecontroleerde ontvangsten. Plan wie na de eerste verzending en periodiek controleert.
+
+## Afmelden en problemen verwerken
+
+Bied in iedere marketingmail een duidelijk zichtbare afmeldlink in HTML én tekst, zonder login, enquête of verplichte voorkeuren. Vermeld het bereik en bied alle marketing van de afzender afmelden aan. De gewone link kan een eenvoudige pagina met directe afmeldknop openen. Laat een scanner-GET geen status wijzigen. Gebruik daarnaast de native one-clickfunctie of implementeer [RFC 8058](https://www.rfc-editor.org/rfc/rfc8058.html) voor abonnementen en reclame. Voorbeeld van te vervangen testwaarden in de uiteindelijke berichtheaders:
+
+```text
+List-Unsubscribe: <https://mail.winkel.example/u/opaque-token>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+```
+
+Neem beide headers mee in een geldige DKIM-ondertekening. Gebruik een onvoorspelbaar, doelgebonden token zonder leesbare persoonsgegevens. Ontvang de geldige HTTPS POST met List-Unsubscribe=One-Click direct, zonder cookie, login, doorverwijzing of extra bevestiging. Ondersteun de RFC-formulierformaten. Schrijf de uitsluiting duurzaam en idempotent vóór een succesantwoord. Controleer intrekking ook in geplande taken en bij de aanbieder. Houd oude links na overstap bruikbaar. Geen klikomleiding of tracking op afmelden, inloggen, bevestigen of andere beveiligde links.
+
+Test geldige en herhaalde POST, ongeldige token, gewone GET, handmatig bezwaar per antwoord, wachtrij en volgende import. Verwerk geverifieerde provider-events eenmaal per event-ID, ook bij veranderde volgorde. Blokkeer harde bounces adresbreed, stop marketing bij klachten en respecteer strengere providerblokkades. Begrens tijdelijke fouten volgens de provider. Laat de provider zijn eigen retries uitvoeren. Waarschuw een beheerder bij een uitgevallen retourroute, acute klachten of ontbrekende uitsluitingen. Echte reacties horen bij een mens.
+
+## Meetplan voor kleine aantallen
+
+- Begin met operationele gebeurtenissen en aantoonbare uitkomsten die voor het doel nodig en toegestaan zijn. Onderscheid registratie, ingepland, aangeboden, provideracceptatie, ontvangende serveracceptatie, tijdelijke vertraging, bounce, klacht, afmelding, inhoudelijk antwoord en bewezen bestelling of boeking.
+- Zet persoonsgebonden opens en kliks bij nieuwe ondernemers standaard uit, ook bij de leverancier. Controleer de uiteindelijke mailbron op ingebouwde pixels en herschreven links. Bepaal apart per techniek doel, informatieplicht, rechtsgrond, eventuele voorafgaande toestemming, intrekking en bewaartermijn. Websiteanalytics of nieuwsbriefinschrijving dekt dit niet vanzelf. Zie [EDPB over trackingtechnieken](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en). Laat bij twijfel de meting uit en toets lokaal.
+- Als toegestaan en gewenst gebruik je één meetlaag, een willekeurige berichtcode en per link een vaste ID naar een vooraf goedgekeurd doel. Geen open redirects, ruwe adressen in URL's of onnodige IP-logs. Verifieer webhooks en controleer geldigheid bij voorbereiding én gebeurtenisopslag. Na intrekking geen nieuwe individuele registratie, ook via oude links. Houd de bestemming bereikbaar. Laat een meetstoring geen dubbele of geblokkeerde noodzakelijke levering veroorzaken.
+- Test met een bevoegde proefpersoon via de echte route. Controleer transport-HTML, eindbestemming, gebeurtenis bij de bron, juiste editie in het overzicht, intrekking en een proef zonder meting. Een afbeeldingverzoek is een opensignaal. Een linkverzoek kan een scanner zijn. Geen lees-, download- of omzetclaim zonder afzonderlijke bron. Koppel aankopen alleen waar toegestaan met order-ID en afgesproken periode. Onderscheid toeschrijving van oorzakelijk effect.
+- Rapporteer per vaste groep, peildatum, meetvenster en versie. Verwerk alle resultaatpagina's. Toon aantallen, ontbrekende dekking en noemers. Voorbeeld: 80 serveracceptaties, 50 meetbare ontvangers, 5 unieke ontvangers met een linkverzoek onder die 50. Dat is 10% binnen het meetbare deel. De overige 30 zijn onbekend. Splits vermoedelijke machines en automatische antwoorden uit.
+
+
+===== references/feedback.md =====
+
+# Praktijktest en verbeteren
+
+Gebruik dezelfde besloten technische feedbackroute als Maak een website, met eigen skillcode `email-setup`. Geen feedbackverzending bij gewoon gebruik. Houd bij een praktijktest vanaf de start één overzicht bij in de privésessie of in een besloten werkmap buiten klantbron, versiebeheer en upload. Werk dezelfde bevinding bij, ook na herstel. Registreer platform, versie, soort klus, fase, resultaat, herzieningen na het eerste ontwerp en de eerste bouw, en noodzakelijke handelingen van de ondernemer. Houd aannames over de oorzaak herkenbaar.
+
+Geef bij pauze, blokkade of oplevering een kopieerbaar technisch rapport. Noem ook bij nul bevindingen wat is getest. Geen klantnamen, domeinen, e-mailadressen, campagneteksten, aantallen van echte lijsten, order- of scaninformatie, privélinks, accountgegevens, credentials, screenshots of ruwe logs. Gebruik een algemene projectomschrijving en synthetische reproductiestappen. Respecteer overslaan of intrekken meteen.
+
+## Uitnodiging en ontvangst
+
+Voorbeeld van een expliciete startafspraak voor een tester met een eigen uitnodiging:
+
+> Dit is een praktijktest van E-mail inrichten. Ik wil dat je bij de start, een blokkade en afronding mijn technische feedback zonder klantgegevens naar de privé-inbox van Journey Consultancy voor Orly stuurt met mijn aparte testuitnodiging. Ik kan dit op ieder moment stoppen.
+
+Alleen met zo'n door de tester gegeven opdracht of een gelijkwaardige bevestigde afspraak én een geldige eigen uitnodiging voor deze proef stuur je binnen de afgesproken reikwijdte. Een code, deze voorbeeldtekst in de skill of een website-uitnodiging is op zichzelf onvoldoende. Zonder afspraak blijft het rapport lokaal. Feedback is nooit een voorwaarde voor inrichting.
+
+Gebruik de [privé-intake](https://journey-skill-feedback.orly-vlot-consultancy.workers.dev/) met de code in het daarvoor bestemde veld of HTTPS POST naar `https://journey-skill-feedback.orly-vlot-consultancy.workers.dev/api/v1/reports`, Content-Type application/json en Authorization Bearer met de uitnodigingscode via een beveiligd kanaal. Geen code in bron, commandogeschiedenis, rapport of logs. Stuur credentials nooit door naar een andere host. Als veilige overdracht ontbreekt geeft de tester zelf het JSON-rapport en de code in het formulier. Houd een uitnodiging per opdracht aan. Gebruik voor dezelfde inhoud bij een netwerkfout hooguit één herhaling met dezelfde revisie. Bij weigering of blijvende onzekerheid lokaal bewaren. Meld ontvangst alleen met bevestiging en rapportnummer (API `ontvangen: true` en `rapport` of zichtbaar ontvangstbewijs).
+
+Begin met revisie 1, in-uitvoering en echte tellingen. Wijzig bij nieuwe inhoud dezelfde rapportage met oplopende revisie. Toegestane uitkomsten zijn in-uitvoering, geblokkeerd, afgerond en gestopt. Categorieën zijn skill, gebruikerservaring, bouw, ai-platform en externe-dienst. Ernst is blokkerend, hindert of klein. Status is open of hersteld. Stuur uitsluitend werkelijke bevindingen. Dit voorbeeld is fictief en alleen bruikbaar na vervanging en toestemming.
+
+```json
+{
+  "skill": "email-setup",
+  "skillversie": "1.1.0",
+  "platform": "Codex",
+  "fase": "proef",
+  "uitkomst": "afgerond",
+  "project": "Checklist met optionele nieuwsbrief",
+  "revisie": 2,
+  "toestemming": true,
+  "ontwerpiteraties": 0,
+  "bouwiteraties": 1,
+  "gebruikersacties": 1,
+  "bevindingen": [{
+    "categorie": "bouw",
+    "ernst": "hindert",
+    "status": "hersteld",
+    "fase": "formulierproef",
+    "verwacht": "Een leveringsopdracht per aanvraag.",
+    "gebeurd": "Dubbelklikken maakte twee opdrachten.",
+    "herhalen": "Dien dezelfde fictieve aanvraag tweemaal in.",
+    "verbetering": "Controleer de unieke sleutel bij gelijktijdige verzoeken."
+  }]
+}
+```
+
+## Verwerken door de beheerder
+
+Groepeer ontvangen lessen op versie, fase en oorzaak. Geef voorrang aan verkeerde ontvangers, verlies van afmeldingen en dubbele verzending. Reproduceer met fictieve gegevens. Onderscheid incident, ontbrekende instructie en platformbeperking. Maak bij een aantoonbaar terugkerend probleem of ernstig risico een gerichte wijziging met een proef die eerst faalt en daarna slaagt. Verhoog bij release de versie in de skill en het voorbeeldrapport. Verander klantomgevingen nooit vanuit een feedbackrapport.
+
+
+===== references/gegevens.md =====
+
+# Database en uitvoerder
+
+## Wat weet je van een klant?
+
+Kies per onderneming en omgeving één gezaghebbende bron per gegeven. Gebruik een intern contact-ID. Bewaar het ingevoerde adres en een gedocumenteerde vergelijkingssleutel, trim spaties, normaliseer het domein en behoud plusadressen en punten. Een mailbox is geen bewezen persoon. Voeg personen of gewijzigde adressen alleen samen bij bewijs. Koppel bron-ID's aan de juiste onderneming en testomgeving.
+
+- **Feiten** komen uit de bron, bijvoorbeeld aanvraag gids A, betaalde order voor cursus B, terugbetaling of eigen voorkeur. Bewaar type, bron, unieke bronreferentie, tijd en onderwerp. Maak correcties traceerbaar. Kopieer geen complete orders of antwoorden als een verwijzing volstaat.
+- **Afgeleide kenmerken** krijgen herkomst, doel, datum en herbeoordeling. Voorbeeld voor een fietsenwinkel: de keuze ‘woon-werk’ is opgegeven. ‘Interesse in fietstassen’ is hooguit een hypothese. Een betaalde fietstas stopt het aanbod voor dat product. Een retour herstart niets vanzelf. Toon onzekerheid en laat corrigeren. Een open of klik bepaalt geen behoefte.
+- **Rechten** per merk en doel bevatten bewijs-ID, bron, grondslag, feitelijke tekstversie, tijd, status en eventuele vervaldatum. Registreer een intrekking als nieuwe gebeurtenis. Laat een oud bewijs een recenter bezwaar nooit herstellen. Houd meting apart van nieuwsbrief en specifieke vervolgreeks. Houd ook adresbrede blokkades bij. Leg bij een nieuw akkoord na bezwaar precies vast wat het omvat. Heropen geen gestopte reeks automatisch.
+
+Bespreek per veld nut, bewaartermijn, toegang, verwijdering, bezwaar, inzage, export, verwerkersafspraken en eventuele doorgifte. Leg de gekozen termijnen en opruimtaak vast. Bewaar voor uitsluiting alleen het verdedigbare minimum. Houd factuurarchief apart. Bij zorg, tests en scans kunnen zelfs productnaam en segment gevoelige informatie onthullen. Laat ruwe antwoorden, diagnoses, gezondheidslabels en gevoelige afleidingen buiten het mailprofiel. Gebruik een neutrale referentie en waar nodig een beveiligd portaal. Stop gevoelige profilering totdat noodzaak, toepasselijke uitzondering, beveiliging en eventuele DPIA deskundig zijn beoordeeld. Zie de [AVG](https://eur-lex.europa.eu/eli/reg/2016/679/oj/nld), met name art. 5, 6, 9, 13, 21, 28, 32 en 35.
+
+## Als Sheets past
+
+Maak in een besloten klantmap een Sheet met beperkte rollen. Werk met één schrijfroutine achter een gecontroleerd endpoint. Gebruik aparte tabbladen Contacten (id, sleutel, adres, optionele voornaam), Gebeurtenissen (bron, unieke sleutel, contact, type, onderwerp, UTC), Bewijs (contact, doel, besluit, tekstversie, bron, UTC, verval), Blokkades (contact, bereik, reden, UTC) en zo nodig een leesbaar overzicht met laatste synchronisatie en fouten. Gebruik de velden van de aanbieder als die het register beheert. Verwerk vrije invoer als letterlijke tekst, bescherm ID's en bronkolommen. Geen publieke schrijf-URL naar de sheet. Een verborgen tab is geen toegangsbeperking.
+
+Vergrendel de kritieke schrijfactie, controleer de unieke sleutel opnieuw binnen de lock, schrijf een verwerkingsstatus en reconcilieer afgebroken updates met de bron. Rijen zijn verplaatsbaar, gebruik nooit het rijnummer als ID. Een lock helpt alleen bij schrijvers die hem respecteren. Laat de aanbieder afmeldingen direct afdwingen. Laat achterlopende synchronisatie geen marketing vrijgeven. Bij meerdere onafhankelijke schrijvers of behoefte aan transacties kies je de dienst of D1.
+
+## Als D1 past
+
+Gebruik [start.sql](../assets/start.sql) als basis voor één merk per database. Test eerst lokaal met `python scripts/proef.py` vanuit de skillmap. Maak bij opdracht een aparte test-D1, bind die aan de juiste Worker, voer de gecontroleerde migratie daar uit en lees de tabellen en tests terug. Maak voor bestaande data een aparte migratie met herstelproef. Gebruik geparametriseerde statements en [D1 batch](https://developers.cloudflare.com/d1/worker-api/d1-database/) voor samenhangende writes. Een genegeerd conflict maakt een batch niet vanzelf ongedaan. Controleer bestaande sleutel en inhoud op gelijkheid. Laat conflicterende inhoud falen.
+
+1. Valideer server-side en verifieer de bron. Sla bronactie en logische opdracht duurzaam samen op. Herhaal exact dezelfde actie met dezelfde sleutel. Order gebruikt winkel + order-ID + mailfunctie, levering campagne + aanvraag-ID, reeks deelname + stap, nieuwsbrief editie + contact. Geen nieuwe sleutel bij een retry, een tekstcorrectie of dubbel webhook-ID. Koppel providergebeurtenissen via unieke bron-ID en bericht-ID aan de poging.
+2. Laat een geplande Worker of beheerde planner zonder chat draaien. Start met verzending uit. Geef alleen vrijgegeven opdrachten de status `queued`. De view `eligible` toetst een deel van de voorwaarden, waaronder een vast bewijs en een eenvoudige aankoopstop. Vul vóór vrijgave van elke editie en reeksstap job_offer met alle aangeboden productcodes waarvoor een aankoopstop geldt, ook uit vaste blokken. Controleer de codes tegen de werkelijke inhoud. Een ontbrekende productkoppeling wordt door het schema niet geraden. Controleer daarnaast actuele bronstatus, vrijgave, versie, capaciteit, frequentie, retouren, klachten en stopregels. Claim atomair met `UPDATE job SET state='sending' WHERE id=? AND id IN (SELECT id FROM eligible) RETURNING id`. Alleen één teruggegeven rij mag door. Registreer de poging vóór providercontact. Controleer vlak daarvoor opnieuw blokkades en stopredenen. Verwerk een bezwaar meteen in lopende selecties en bij de aanbieder.
+3. Bewaar poging, provider-ID, antwoordklasse en tijd. Bij bevestigde weigering verhelp je de oorzaak. Herhaal alleen aantoonbaar tijdelijke, niet geaccepteerde pogingen begrensd met wachttijd en dezelfde logische sleutel. Na een time-out, verlopen claim of crash met onzekere uitkomst zet je de taak apart als `unknown`. Zoek eerst in provideractiviteit, webhooks en ontvangstbewijzen. Een al geaccepteerde mail gaat nooit opnieuw vanwege een ontbrekende meting.
+4. Ontwerp aanvullend een geauthenticeerd beheer, onveranderlijke inhoudsversies, bevestigingstokens, een afmeldroute, verwerkte provider-events, herstel voor vastgelopen taken, beperkte foutmeldingen en eventueel toegestane meting. Het startschema bevat deze integraties niet. Test uitval van planner, doublures en een blokkade tussen selectie en uitvoering in de echte adapter. Bewaak oudste achterstallige taak en laatste geslaagde run, wijs storingen aan een eigenaar toe. Zet productie apart op en verifieer bindingen zonder sleutels te tonen.
+
+
+===== references/keuze.md =====
+
+# Keuze en overstap
+
+## Kies per functie
+
+| Situatie | Voorkeur | Wanneer veranderen |
+| --- | --- | --- |
+| De kassa verstuurt al een goed aankoopbewijs. Een kleine lijst krijgt af en toe nieuws. | Houd de kassa aan. Gebruik één passende verzenddienst met contacten, afmeldingen, formulieren en export. | Voeg eigen opslag alleen toe bij een aantoonbaar gemis. |
+| Eén beheerder verwerkt sporadisch een aanvraag en wil een overzicht. | Besloten Google Sheet voor het register, met één schrijfroutine. Laat verzending, suppressies en geplande campagnes bij een geschikte dienst. | Bij parallelle schrijvers, meerdere bronnen of tijdkritische stappen wordt dit kwetsbaar. |
+| Scan, betaling en afmelding veranderen elkaars opvolging en de bestaande dienst kan dat niet betrouwbaar. | Een Worker met D1 als centrale administratie en een ondersteunde transportdienst. Eventueel alleen een leesweergave in Sheets. | Kies dit alleen met een onderhoudsroute voor code, sleutels, storingen en herstel. |
+
+Onderzoek eerst de bestaande licenties en een eenvoudige beheerde optie. Controleer bij de aanbieder of de gekozen dienst marketing én transacties toestaat, welke functies in het tarief vallen, piekcapaciteit, webhooks, afmelden, domeinverificatie, EU-verwerking, export en ondersteuning. Kies zo nodig per soort mail een aparte route met gedeelde uitsluitingen. Een spreadsheet of database verzendt zelf niets. Een mailbox met BCC is geen campagnebeheer. Bij Apps Script controleer je de [actuele quota](https://developers.google.com/apps-script/guides/services/quotas), de identiteit van de uitvoerder en wat er bij overschrijding gebeurt.
+
+Bereken maandelijks het aantal ordermails + aanvragen + verwachte opvolgstappen + nieuwsbrieven × netto ontvangers + tests. Reken apart met de grootste verzenddag, groei en de prijs per aantal opgeslagen contacten. Vergelijk huidige factuur met vast tarief + verbruik + beheeruren × uurtarief, benoem eenmalige overstapkosten, btw-basis, bron en peildatum. Terugverdientijd is eenmalige kosten gedeeld door positieve maandbesparing. Bij ontbrekende prijzen geef je een bereik of formule. Als de besparing klein is en er geen beheerder is, adviseer vereenvoudigen binnen het bestaande pakket. Laat de ondernemer de gevolgen voor bediening zien.
+
+## Migreren zonder opnieuw te beginnen
+
+1. Leg bron, eigenaar, importmoment, tijdzone, actieve formulieren, afzenders, domeininstellingen, koppelingen, templates, doelgroepen, lopende stappen en geplande batches vast. Controleer welke oude download-, bevestigings- en afmeldlinks na opzegging blijven werken.
+2. Exporteer in een afgeschermde omgeving ook toestemmingsbewijs met tekst en datum, bezwaren, bounces, klachten, eerdere verzendingen en de eerstvolgende stap. Maak een herstelbare kopie en beproef teruglezen. Vraag ontbrekende suppressies bij de leverancier op. Houd marketing voor de betrokken import uit tot de uitsluitingen volledig zijn gecontroleerd. Bewaar alleen wat nodig is.
+3. Importeer blokkades eerst in een omgeving zonder actieve triggers. Koppel bronvelden expliciet. Toon aantallen voor bronregels, unieke adressen, duplicaten, ongeldig, uitgesloten, onbekend en inzetbaar per doel met wederzijds uitsluitende redenen. Controleer een steekproef en herhaal de import zonder nieuwe deelnames. Een ontbrekend opt-inbewijs blijft onbekend. Geen herbevestigingscampagne naar twijfelgevallen.
+4. Houd per stroom één actieve verzender. Laat lopende reeksen waar passend op de oude route uitlopen of migreer hun bewezen positie. Bij onduidelijkheid pauzeren. Verwerk afmeldingen van beide systemen direct en controleer vlak voor omschakeling de laatste wijzigingen.
+
+## Proeven en overstap
+
+Gebruik een geïsoleerde proef met fictieve adressen en een lokale mailopvang of provider-sandbox. Een echte proef gaat alleen naar de geautoriseerde testontvanger. Bewaar per proef omgeving, configuratieversie, verwacht, waargenomen, tijdstip en veilige bewijsreferentie.
+
+| Proef | Verwacht |
+| --- | --- |
+| Dubbele formulier-POST, dubbele betaalwebhook met ander event-ID, twee planners tegelijk | Per geldige klantactie één logische mail, één verzendpoging tegelijk. |
+| Foutieve handtekening, mislukte betaling, alleen bedankpagina | Geen betaalde status of ordermail. |
+| Lead zonder marketingkeuze, bevestiging verlopen, oude import na afmelding | Alleen toegezegde levering waar toepasselijk. Geen nieuwe marketing. |
+| Relevante aankoop, refund, persoonlijk antwoord, afmelding na selectie, klacht, harde bounce | Stop, pauze of blokkade volgens de afgesproken reiskaart. Bewijs dat de volgende uitvoering dit ziet. |
+| Provider-time-out na inzending, uitgevallen planner, dubbele of late providerstatus | Onzeker apart, geen blind herhalen of inhaalpiek. Toon herstelbewijs. |
+| Meting uit, ingetrokken of gestoord | Geen ongeoorloofde meetverzoeken of eventopslag. Noodzakelijke levering blijft apart. |
+| Ontvangen mail op mobiel, tekstvariant, antwoorden en afmelden | Juiste afzender, werkende links, antwoord in bewaakte inbox en uitsluiting ook bij volgende selectie. |
+
+Controleer voor omschakeling een geautoriseerde echte proef per afwijkende route, inclusief planner zonder open chat. Test pauzeren en herstellen. Bevries oude triggers per stroom, verwerk het verschil, activeer de overeengekomen versie en controleer de eerste echte uitkomsten. Bij dubbele mails, verkeerde selectie, defecte afmelding of authenticatiefout pauzeer je de getroffen route binnen je bevoegdheid. Bewaar ontvangsten, synchroniseer nieuwe uitsluitingen, controleer open pogingen en herstel de vorige route uitsluitend voor resterend werk. Zeg het oude pakket pas op binnen opdracht, na controle van herstel, exports, oude links, resterende deelnemers en factuurtermijn. Plan een evaluatiemoment met de eigenaar. Claim geen doorlopende bewaking zonder werkende monitoring.
+
+
+===== references/optimalisatie.md =====
+
+# E-mail bedienen, meten en verbeteren
+
+## Als de ondernemer vraagt hoe het gaat
+
+Haal bij een rapportvraag zelfstandig het merk, de bedoelde periode, campagne- of reeks-ID en de laatste definitie op. Gebruik de bevoegde koppeling met verzenddienst, CRM, webanalyse en kassa, anders een besloten export. Verwerk alle pagina's onder hetzelfde peilmoment. Ontbreekt een bron, lever het aantoonbare deel en vermeld het ontbrekende effect. Vraag de ondernemer in gewone taal alleen naar het noodzakelijke ontbrekende gegeven. Geef als interface direct antwoord op vragen als ‘Hoe doet mail 2 het?’, ‘Welke variant verkoopt meer?’ en ‘Wat zou je aanpassen?’. Maak naast het rapport een concreet wijzigingsvoorstel. Leg een nieuwe variant of pauze alleen binnen opdracht vast en controleer de werkelijke status.
+
+1. Neem merknaam, primaire en contrasterende accentkleur uit bestaande stijlen, brandguide of website. Bewaar één profiel per merk. Controleer leesbaarheid en onderscheid A/B ook met tekst. Gebruik bij ontbrekende huisstijl een herkenbaar neutraal ontwerp. Deel geen individuele contacten, persoonlijke onderwerpen, gevoelige segmenten of geheime links in het rapport. Beperk kleine herleidbare groepen.
+2. Zet de cijfers zelf om naar het [invoerformaat](../assets/voorbeeld.json). Maak per campagne of reeks een rapport, per afzonderlijke mail een stap en per stap één groep of de twee vaste varianten. Gebruik bij echte data demo=false. Vervang álle voorbeeldgegevens. Gebruik null voor onbekende meetwaarden, nooit een verzonnen nul. Benoem de echte bron, periode, peildatum, versies, looptijd en beperkingen. Vermeng geen echte en fictieve rijen.
+3. Genereer lokaal vanuit de skillmap met `python -B scripts/dashboard.py invoer.json rapport.html`. Dit maakt een zelfstandige interactieve momentopname met lokale bediening en afdrukweergave. Bij een gewone chat zonder uitvoerfunctie lever je dezelfde cijfers als tabel en een korte analyse. Noem dit geen live dashboard. Bij een verzoek om actualiseren lees je de bronnen opnieuw en bouw je de weergave opnieuw. Richt alleen bij opdracht een periodieke verversing in met gecontroleerde toegang, foutmelding en zichtbaar laatste succesvolle peilmoment.
+4. Controleer totalen tegen de bron en test selectors, meetwaarden, verschil in procentpunten, ontbrekende waarden en mobiele weergave. Geef bovenaan het belangrijkste feit, wat dat waarschijnlijk betekent en één concreet advies. Deel het besloten bestand of een afgeschermde weergave. Het rapport bevat bedrijfsgegevens, plaats het niet in de publieke websitebuild.
+
+### Velden en telregels
+
+- summary is optioneel qua inhoud. Gebruik null als een betrouwbaar totaal ontbreekt. Bereken voor de hele reeks unieke deelnemers, unieke kopers en omzet op ontdubbelde betaalde orders binnen één vooraf gekozen venster per starter. Leg retouren, valuta en toerekening vast. Tel nooit stapcijfers op voor dit totaal. Dit sjabloon gebruikt euro. Pas bij andere valuta ook de formatter aan.
+- Per stap en versie één bericht per unieke ontvanger na ontdubbeling van retries. Groepen sluiten elkaar uit. sent is werkelijk verstuurd, delivered is serveracceptatie. opens en clicks tellen unieke ontvangers met een signaal binnen de respectieve meetbare afgeleverde groepen open_n en click_n. CTR gebruikt click_n, geen opens. Vermeld selectieve dekking en scannerfilter. Als dezelfde persoon beide versies kreeg, onderzoek de vervuiling voor je vergelijkt.
+- visits telt aantoonbare betrokken sessies op de bestemmingspagina volgens het gekozen attributiemodel. buyers telt unieke betalende kopers binnen buyer_n, de groep met een controleerbaar koopresultaat. Gebruik voor de primaire verkooptest waar mogelijk alle willekeurig toegewezen deelnemers met een volledig meetvenster, ook wie niet klikte. revenue is geverifieerde omzet, unsubs unieke afmelders. Rapporteer ook klachten, bounces en reacties wanneer beschikbaar. Een betaalde order is de verkoopbron, een klik is geen verkoopbewijs.
+- goal is opens, clicks of buyers. minimum is het geplande aantal meetbare deelnemers per groep of null. Geef test, variantnaam en advies in gewone taal. De grafiek toont alleen een geobserveerd verschil. Baseer het advies op de hieronder beschreven analyse. Bereken bij de salespage ook de verhouding tussen toegeschreven aankopen en meetbare sessies als definitie, venster en koppeling aansluiten. Onderscheid uitval tussen klik en bezoek, tussen bezoek en checkout en tussen checkout en betaling.
+
+## UTM standaard zelf uitvoeren
+
+Voeg bij het opstellen, bouwen en wijzigen van campagnes, marketing in automations en nieuwsbrieven automatisch uniforme campagnecodes toe aan relevante openbare marketingbestemmingen in HTML en tekst. Gebruik dezelfde code in het rapport. Laat de ondernemer de parameters niet verzinnen. Sluit functionele service, afmelden, voorkeuren, inloggen, bevestiging, betaling, privéresultaten, persoonlijke of ondertekende links, mailto, telefoon en ankers binnen de mail uit. Een openbare verkooppagina kan wel. Pas geen persoonsgebonden meting toe zonder afzonderlijke beoordeling volgens [meten](bezorging.md). Gebruik alleen neutrale groepscodes, geen contact-, order-, testuitslag- of gezondheidsgegevens in de URL.
+
+Hergebruik bestaande consistente naamgeving en de ingebouwde tagging van de provider waar die voldoet. Anders gebruik je kleine letters, cijfers en koppeltekens met vaste betekenis.
+
+| Veld | Standaard | Voorbeeld |
+| --- | --- | --- |
+| utm_source | Herkenbare vaste herkomst van de mail | studio-mokka |
+| utm_medium | email | email |
+| utm_campaign | Eén stabiele code voor de editie of automationversie | thuisbarista-v1 |
+| utm_content | Stap, variant en linkpositie | mail-03_b_knop-workshop |
+
+Gebruik bij één groep basis. Houd bron, medium en campagne gelijk voor A en B. Registreer per link de bestemming, campagne, stap, variant en positie. Pas de parameterwaarden aan vóór providertracking, HTML-escape pas daarna. Controleer in de uiteindelijke proefmail beide varianten, tekstversie, bestaande queryvelden, fragmenten en redirects tot de juiste pagina. Bij strijdige tags eerst achterhalen welke laag ze toevoegt en één bron kiezen. Tag geen interne websitenavigatie opnieuw. Controleer samen met de websitebouwer toegestane campagneherkenning in analytics, eventuele domeinovergang en de koppeling met geverifieerde aankopen. Een ontbrekend analytics-signaal blijft onbekend. Zie [Google over campagnelinks](https://support.google.com/analytics/answer/10917952?hl=nl).
+
+[marketing.py](../scripts/marketing.py) bevat functies voor een eigen adapter. Gebruik een expliciete lijst van gecontroleerde openbare bestemmingen. Roep tag alleen aan voor zulke marketinglinks. Een controle op woorden in de URL alleen is onvoldoende. Voorbeeld vanuit scripts:
+
+```python
+from marketing import tag
+bestemming = "https://winkel.example/workshop"
+url = tag(bestemming + "?taal=nl#boeken", landing=bestemming,
+          source="studio-mokka", campaign="thuisbarista-v1",
+          step="mail-03", variant="b", link="knop-workshop")
+```
+
+## De 200-grens en testvolgorde
+
+Beoordeel bij de eerste inrichting, ieder campagnevoorstel en iedere rapportage hoeveel unieke, bereikbare en toegestane personen na uitsluitingen overblijven. Vanaf 200 per campagne of vergelijkbare instroomgroep van een automation stel je actief een specifieke splitstest voor. Beoordeel bij doorlopende instroom de unieke deelnemers per stap over een afgesproken periode en de verwachte instroom tot de einddatum. Gebruik als praktische start de laatste 30 dagen en de laatste vergelijkbare edities. Wie regelmatig 200 of meer bereikt krijgt een vaste testagenda en bij iedere evaluatie een volgende hypothese. Tel de mails van één persoon in een reeks nooit als afzonderlijke personen. Onder 200 eerst kwalitatief verbeteren of langer meten. Bij onvoldoende bewijs nooit een winnaar aanwijzen om de test af te ronden.
+
+1. **Openpercentage.** Test eerst één onderwerpregel tegen een alternatief met een concretere belofte. Houd afzender, preheader, doelgroep, tijd, inhoud, CTA en landingspagina gelijk. Beoordeel verzendproblemen eerst. Automatisch laden of blokkeren van afbeeldingen kan opens vertekenen. Zonder betrouwbare, toegestane opens benoem je de beperking en kies je een meetbaar vervolgdoel.
+2. **Doorklikratio.** Zet de gekozen onderwerpregel vast. Test één verschil in aanbodtekst, plaatsing of knoptekst. Gebruik unieke doorklikkers per meetbaar afgeleverd bericht. Controleer kliks op de primaire link en het daadwerkelijke bezoek, ook voor de variant met meer opens.
+3. **Verkoop.** Controleer de belofte van de reeks, aanbod, salespage, checkout en betaling als één klantreis. Kies één wijziging in één laag. Bij een paginatest blijft de mail gelijk en regelt de websitekant de vaste paginavariant. Meet per toegewezen deelnemer de koopkans en aanvullend omzet, refunds en uitval. Vergelijk bij een reeks ook het totale resultaat vanaf de oorspronkelijke instroom. Latere stappen kunnen door eerdere aankopen een andere samenstelling hebben.
+
+### Een test inrichten en beoordelen
+
+Leg vóór de eerste verzending vast welke vraag, één primaire maat, basisniveau, kleinste relevante verbetering, doelgroep, variantinhoud, tijdzone, meetvenster, einddatum, benodigde steekproef en stopcriteria gelden. Houd klachten, afmeldingen, bezorging en uiteindelijke verkoop als randvoorwaarden bij. Kies bij lage volumes een gelijktijdige 50/50-verdeling over de hele groep. Stuur geen extra mail om een test te vullen.
+
+Gebruik de ingebouwde willekeurige verdeling als die de toewijzing bewaart. Anders gebruikt de adapter group uit marketing.py met een geheime vaste serversleutel, experimentcode en intern contact-ID. De kans is 50/50, de werkelijke aantallen kunnen verschillen. Sla de eerste toewijzing onveranderlijk op met een unieke sleutel op experiment en deelnemer. Hergebruik die bij iedere stap, hervatting en retry binnen dezelfde test. Geen persoonsgegevens in tags. Maak de twee inhoudsversies, controleer selectie en overlap en voer een droge simulatie uit. Test met geautoriseerde proefontvangers beide versies, juiste links, afmeldingen, aankoopstop en rapportage. Activeer binnen de verzendopdracht en lees de opgeslagen instellingen terug. Bij een nieuwe onafhankelijke test gebruik je een aparte experimentcode.
+
+Gebruik `python scripts/marketing.py 200 0.30 0.40` voor een eerste planning. Van 30% naar 40% vraagt hier ongeveer 356 meetbare personen per groep bij twee onafhankelijke proporties, tweezijdig 5% en 80% power. Zie [berekening voor twee proporties](https://www.stat.ethz.ch/R-manual/R-devel/library/stats/html/power.prop.test.html). Corrigeer de planning voor uitval en ontbrekende meting. Bij 200 totaal gaat het vaak om een verkenning. Verzamel zo nodig vooraf afgesproken vergelijkbare cohorten met nieuwe unieke deelnemers. Herhaalde waarnemingen bij dezelfde ontvangers zijn niet onafhankelijk.
+
+Evalueer pas na het volledige meetvenster en plan. Controleer eerst verdeling, onvolledige events, verschil in dekking, overlap en uitval. Rapporteer beide tellers en noemers, verschil in procentpunten, onzekerheidsinterval en praktische relevantie. Gebruik een passende toets voor onafhankelijke proporties of een exacte methode bij schaarse aantallen. Bij herhaalde personen, tussentijdse analyses of meerdere toetsen pas je de opzet en methode aan. Een voorlopig hoogste waarde krijgt geen automatische uitrol. Bij onvoldoende bewijs behoud je de bestaande versie of leg je een nieuwe proef voor. Pauzeer bij schade volgens de opdracht. Verwerk een onderbouwde verbetering als nieuwe versie en behoud de historie.
+
+
+===== references/reizen.md =====
+
+# Van klantactie naar nuttige mail
+
+Begin bij wat iemand verwacht. Maak per stroom één kaart met instroom en bronbewijs, lezersvraag, doel, benodigde gegevens, rechtsgrond en marketingkeuze, uitsluitingen, timing en tijdzone, afzender en antwoordbeheer, inhoudsversie, eindpunt, maximaal aantal, herinstroom en resultaat. Scheid een beloofde dienst van extra verkoop. Gebruik waar passend één voorbeeldmail voor afstemming en werk de rest af binnen de opdracht.
+
+## 1. Iemand koopt
+
+Controleer eerst wat winkel, betaaldienst en boekhouding ieder al sturen. Wijs per orderbevestiging, betaalbewijs, factuur, toegang en verzending één eigenaar aan. Een bestelling kan vóór betaling bestaan. Kies het juiste bronmoment per mail. Voor betaald gebruik je een door de aanbieder geverifieerde gebeurtenis en controleer je de actuele order, omgeving, status, bedrag, valuta en ontvanger bij de bron. Gebruik de officiële verificatiemethode, originele requestbody waar vereist en bescherming tegen herhaling. Een browserredirect levert geen betaalbewijs. Bewaar ook het onderscheid tussen een mislukte, hangende, betaalde en terugbetaalde order bij late gebeurtenissen.
+
+Bevestig wat is gekocht, hoe levering werkt en waar hulp beschikbaar is. Houd reclame uit noodzakelijke berichten. Geef toegang via een passende beveiligde route. Verwerk correctie, annulering en terugbetaling apart. Stop open verkoopstappen voor het gekochte aanbod onmiddellijk. Een bestaande marketingafmelding laat noodzakelijke ordercommunicatie intact voor zover toegestaan en technisch bereikbaar. Gebruik bij een harde bounce een veilige alternatieve serviceroute. Omzeil geen providerblokkade.
+
+## 2. Iemand vraagt iets aan
+
+Volg de [websiteoverdracht](website.md). Lever precies de beloofde gids of toegang, ook zonder nieuwsbriefkeuze. Kies bij een opt-in waar passend dubbele bevestiging met apart, doelgebonden, tijdgebonden eenmalig token. Een GET opent alleen de bevestigingspagina. Bewaar de definitieve bevestiging na bewuste actie. Beperk herhaalde bevestigingsmails. Een niet-bevestigde keuze laat de marketing uit. Nieuws en een specifieke verkoopreeks moeten passen bij wat vooraf is beloofd.
+
+**Voorbeeld van een zelfstandige leveringsmail**
+
+> Onderwerp — Je checklist voor de eerste fietstocht  
+> Preheader — Vijf controles voordat je vertrekt.  
+> Hoi,  
+> Hier kun je de checklist voor je eerste fietstocht openen. Begin bij de remmen en de banden. De vijf controles staan op één pagina, zodat je de lijst ook kunt afdrukken.  
+> **Open de checklist**  
+> Lukt het openen niet? Antwoord op deze mail, dan help ik je.  
+> Sam van de fietsenwinkel
+
+Dit is fictieve tekst. Vervang afzender, belofte en actie door gecontroleerde gegevens en een werkende URL. Gebruik geen actie zonder bestemming.
+
+## 3. Opvolging met een reden
+
+Werk vanuit de volgende beslissing van de lezer. Voorbeeld voor een expliciet gekozen driedelige reeks over fietsonderhoud, naast de losse gids.
+
+| Moment | Vraag en waarde | Actie en effect |
+| --- | --- | --- |
+| Volgende ochtend na levering én bevestiging | Waar begin ik? Leg één onderhoudscontrole uit. | Probeer de controle. Een echte hulpvraag pauzeert verkoop. |
+| Twee dagen na acceptatie van stap 1 | Wat kan ik zelf? Geef een afweging met een concreet voorbeeld. | Antwoord met een vraag. De eigenaar neemt over. |
+| Vier dagen na acceptatie van stap 2 | Heb ik hulp nodig? Licht het relevante aanbod en de grenzen toe. | Bekijk de onderhoudsworkshop. Daarna eindigt de reeks. |
+
+Plan op lokale kalenderdagen in de afgesproken tijdzone, bewaar de uitvoering in UTC en test zomertijd. Start een opvolging pas nadat de benodigde voorganger is geaccepteerd. Bij vertraging schuif je door. Stel een vervalmoment en maximumfrequentie over alle marketing in. Stel bijvoorbeeld de nieuwsbrief uit bij een lopende kennismaking. Geef service voorrang. Leg de gekozen regel uit.
+
+Kies herinstroom bewust. Standaard één keer per reeks. Zet inhoudsversie en eventuele variant vast bij deelname. Een tweede gidsaanvraag is geen tweede deelname. Pauzeer persoonlijk antwoord voor opvolging door een mens, classificeer automatische antwoorden apart. Aankoop of een al geboekte afspraak stopt een uitnodiging voor hetzelfde aanbod. Bij herroeping, klacht of harde bounce stop je de getroffen marketing. Behandel onduidelijke bronstatus als pauze. Test elke stop via de echte koppeling. Laat een gewijzigde reeks bestaande deelnemers niet stilzwijgend opnieuw starten.
+
+## 4. Een nieuwsbrief kunnen blijven sturen
+
+Bouw of gebruik een eenvoudige bediening voor concept, proef, selectie, planning, annulering en resultaat. Toon de ondernemer één volledige editie en hoe die volgende maand herbruikbaar is. Gebruik een vaste editie-ID, onderwerp, preheader, herkenbare naam, bewaakte Reply-To, één concrete lezersvraag, nuttig antwoord, primaire actie, tekstalternatief, identiteit en directe afmelding. Test ontbrekende naam, mobiel en alle links. Geen verzonnen schaarste, onbewezen resultaten of decoratieve pijlen.
+
+Controleer een aankoopstop ook buiten de reeks. Als een nieuwsbrief de workshop aanbiedt, sluit je bestaande kopers voor die editie uit of maak je voor hen een versie zonder dit aanbod. Controleer ook vaste promotieblokken en de voettekst. Een koper kan wel ander passend nieuws blijven ontvangen met het juiste bewijs. Maak de selectie zichtbaar. Voorbeeld met fictieve aantallen, elke uitsluiting telt één keer. Van 120 unieke contacten hebben 90 het juiste bewijs, daarvan vallen er 6 af door blokkades, 4 door overlap en 2 door eerdere verzending van deze editie. Er blijven 78 over. Controleer aan de hand van echte bronnen opnieuw vlak voor elke verzending. Laat nieuwe inschrijvers buiten een al vastgezette selectie, haal nieuwe bezwaren er wel uit. Registreer een revisie van de inhoud apart van de verzendsleutel. Toon verzender, ontvangersaantal, tijdstip en uitsluitingen vóór vrijgave. Start geen echte batch vanuit een schrijfopdracht.
+
+Meet per doel. Levering gebruikt ontvangen proeven en gemelde fouten. De reeks gebruikt bijvoorbeeld bevestigde boekingen binnen 14 dagen per unieke deelnemer. De nieuwsbrief gebruikt bijvoorbeeld inhoudelijke antwoorden per afgeleverd bericht. Beoordeel bij kleine lijsten aantallen en echte reacties over meerdere edities. Verander één ding per keer. Stel bij 200 of meer inzetbare ontvangers een A/B-test voor. Plan zo nodig meerdere vergelijkbare rondes voor een betrouwbare uitspraak. Volg [Dashboard en optimalisatie](optimalisatie.md) voor de test en automatische UTM-tags.
+
+
+===== references/website.md =====
+
+# Overdracht aan Maak een website
+
+De website verzorgt plaatsing, tekstweergave, toegankelijkheid, formulier, fout- en succesweergave, terugkeerpagina, websiteanalytics en openbare build. E-mail inrichten beheert de toegezegde inhoud en versie, ontvangstroute, validatie, opslag, leveringsmail, eventuele bevestiging, opvolging, afmelden en mailmeting. Spreek één campagnecode en één eigenaar voor de serverroute af. Maak geen tweede formulier of dubbele leveringsmail.
+
+Lees waar beschikbaar de [opt-in-gids van Maak een website](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/blob/maak-een-website/agent-skills/maak-een-website/references/opt-in.md) en vergelijk het actuele schema met de [meegeleverde versie 1](../assets/opt-in.schema.json). Bij verschil stem je beide implementaties af vóór activering. Bij een los draaiende website-AI geef je de overdracht en onderstaande opdracht mee. Werk bij een bestaande site volgens de lokale publicatieafspraken.
+
+1. Neem het aangeboden opt-in.json over of kopieer [het concept](../assets/opt-in.json) buiten de uploadmap per omgeving. Vervang voorbeeldhost en campagne. Gebruik alleen de toegestane velden. Bewaar toestemmingscopy, optionele checkbox, bewijsdossier, domeinkoppeling en releaseversie afzonderlijk. Neem geen persoonsgegevens, tokens of interne URL's in de JSON op.
+2. Geef aan de websitebouwer mee: “Lees opt-in.json. Plaats de aanvraag naast de relevante uitleg met een zichtbaar label, privacyverwijzing en een gewone HTML POST. Houd de opt-in uit de openbare uitvoer tot live. Geef campagnecode, site, pagina of anker, status, configuratieversie en proefreferentie terug.” Vraag standaard alleen email. Een keuze voor verdere berichten is afzonderlijk, specifiek en staat uit. Het standaardformuliertje bevat alleen de aanvraag. Zonder aangepaste keuze ontstaat er geen marketinginschrijving.
+3. Implementeer de afgesproken HTTPS POST op siteOrigin + submitPath, ook zonder JavaScript, met formuliervelden `campaign_id` en `email`. Valideer server-side host, actieve campagne, formaat, limieten en eventuele aanvullende toegestane velden. Haal mailinhoud, onderwerp, formuliertekstversie, afzender en vaste bestemming uit serverconfiguratie. Vertrouw geen meegestuurde doel-URL of permissiestatus. Gebruik misbruikbeperking per bron en ontvanger met beperkte bewaartijd. Voeg bij noodzaak een server-uitgegeven aanvraag-ID toe of dedupliceer met een geheime HMAC van campagne en genormaliseerd adres binnen een afgesproken korte herhaalperiode, ook over een tijdvakgrens. Houd bewuste latere heraanvraag mogelijk.
+4. Bevestig pas na duurzame registratie. Geef bij HTML een serverantwoord of vaste terugkeerpagina zonder gegevens in de URL. Bij JSON betekent 202 alleen ‘Aanvraag ontvangen’. Valideer ongeldige invoer (400), begrens misbruik (429), meld onzekerheid bij time-out en bewaar dezelfde sleutel bij herhalen. Geef geen bestaand lidmaatschap prijs. Bij definitief mislukte levering volgt een beheersignaal en een herstelroute.
+5. Test geldig, ongeldig, dubbel, time-out, verzendfout, geen marketingkeuze, afmelden, echte ontvangst en werkende asset. Leg in de besloten proefregistratie campagne, omgeving, host, endpoint, inhoudsversie en bewijs vast. Website mag na bevestigde ontvangst eventueel één `lead_magnet_request_accepted` tellen met geldige analyticskeuze, vaste campagnecode en canonieke URL. Geen mailadres, antwoorden, tokens of request-ID naar analytics.
+6. Start in `draft`. Zet pas op `ready` na gekoppeld serverbewijs en werkelijk ontvangen geautoriseerde proef. Alleen de websitepublicatie zet de overeengekomen versie op `live` met geverifieerde productiehost, testEvidenceRef, publishEvidenceRef en concrete publicatieopdracht. Controleer live formulier en koppeling. Ontbrekend, draft, paused en ready blijven volledig buiten productie, inclusief scripts, ankers en sitemap. Bij pauze sluit je ook de ontvangstroute voor nieuwe aanvragen. Laat oude afmeldlinks werken. Wijzigingen aan doel, host, endpoint, belofte of keuze krijgen een nieuwe conceptproef.
+
+Controleer de vorm offline met `python scripts/proef.py pad/opt-in.json --origin https://voorbeeld.nl`. Dit controleert geen bevoegdheid, werkelijke ontvangst of inhoud van bewijsreferenties.
+
+
+===== assets/dashboard.html =====
+
+<!doctype html>
+<html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>E-mailprestaties</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#1b2926;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header{max-width:1160px;margin:auto;padding:0 32px}header,.row,nav,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{padding-block:20px;justify-content:space-between}#brand{font-weight:750;letter-spacing:-.7px;font-size:21px;display:flex;align-items:center;gap:10px}#mark{display:grid;place-items:center;background:var(--p);color:var(--on);border-radius:50%;font:italic 24px Georgia;width:40px;height:40px}
+button{color:inherit;font:inherit;font-weight:550;font-size:14px;cursor:pointer;background:white;border:1px solid #d6dbd6;padding:9px 16px;border-radius:8px}button:hover{box-shadow:0 0 0 2px var(--a)}button:focus-visible{outline:3px solid #3676ca;outline-offset:3px}button[aria-pressed=true]{background:var(--p);color:var(--on);border-color:transparent;text-decoration:underline;text-underline-offset:4px}small,footer,.sub{font-size:13px;color:#51605e}#demo{background:#ffebcd;color:#79410b;padding:5px 10px;border-radius:6px;font-size:12px;font-weight:650}
+nav{border-top:1px solid #d9ddd9;padding:18px 0;gap:8px}nav button{background:transparent}h1,h2,h3,p{margin:0}h1{font:normal clamp(30px,4.1vw,49px)/1.14 Georgia,serif;letter-spacing:-1.3px;margin:6px 0 12px}h2{font-size:19px;letter-spacing:-.45px}h3{font-size:15px}.eyebrow{font-size:11px;letter-spacing:1.55px;font-weight:750;text-transform:uppercase}.hero{background:var(--p);color:var(--on);border-radius:16px;padding:27px 32px 30px}.hero p{font-size:14px}
+#steps{margin:20px 0;gap:8px}#steps:empty{margin:0 0 20px}#steps button{border-radius:24px;padding:8px 17px}
+#kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card{background:white;border-radius:14px;border:1px solid #e1e4df;padding:20px;min-width:0}#kpis h3{font-size:14px;color:#4a5955;font-weight:550}strong.value{display:block;font-size:clamp(26px,3vw,36px);letter-spacing:-1.2px;font-weight:620;line-height:1.35;margin:5px 0}
+.columns{display:grid;grid-template-columns:1.85fr 1fr;gap:14px;margin:14px 0}.columns .card{padding:24px}.spread{justify-content:space-between}
+#pick{gap:4px}#pick button{font-size:13px;padding:6px 10px}.bar{height:13px;background:#eff1ef;border-radius:3px;overflow:hidden;margin:6px 0 3px}.fill{height:100%;background:var(--p)}.b .fill,.b .chip{background:var(--a);color:var(--ona)}.chip{background:var(--p);color:var(--on);font-size:12px;padding:2px 7px;border-radius:4px;margin-right:8px;font-weight:bold}
+.variant{margin:20px 0 10px}.variant b{font-size:19px;white-space:nowrap}.variant span{overflow-wrap:anywhere}.variant .row{gap:3px}.note{border-top:1px solid #e1e5df;padding-top:12px;margin-top:16px}.advice{background:color-mix(in srgb,var(--p) 8%,white);border:none}.advice h2{margin:7px 0 12px;font-size:22px;line-height:1.25}.advice p{font-size:15px}#size{margin-top:16px;display:block}.grid{overflow:auto}table{width:100%;font-size:14px;border-collapse:collapse;white-space:nowrap;text-align:right}td,th{padding:12px;border-bottom:1px solid #e4e6e3}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-size:13px;color:#52605b;font-weight:600}footer{padding:17px 0 32px;overflow-wrap:anywhere}footer p{margin:6px 0}
+@media(max-width:800px){.columns{grid-template-columns:1fr}#kpis{grid-template-columns:1fr 1fr}main,header{padding-inline:16px}.card,.hero,.columns .card{padding:16px}#kpis{gap:8px}#steps button{padding:7px 11px;font-size:13px}#steps{margin:12px 0}#kpis small{font-size:12px}nav{padding:12px 0}#print{display:none}.variant span{font-size:14px}#brand{font-size:19px}#pick button{font-size:12px}}
+#summary:not(:empty){border-top:1px solid currentColor;margin-top:18px;padding-top:14px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline;font-size:14px}#summary strong{font-size:18px}#summary span{font-size:13px}#kpis article{overflow-wrap:anywhere}
+@media(max-width:700px){table,tbody,tr,td{display:block}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tbody{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}td,td:first-child{padding:6px 0;text-align:left;white-space:normal;overflow-wrap:anywhere}td:before{display:block;content:attr(data-label);font-size:12px;color:#51605e}td:first-child{font-weight:bold}}
+@media print{body{background:white;font-size:12px}nav,#print,#steps,#pick{display:none}.columns{grid-template-columns:1.7fr 1fr}#kpis{grid-template-columns:repeat(4,1fr)}.card,.hero,.columns .card{padding:12px}*{print-color-adjust:exact}td,th{font-size:10px;padding:5px}.grid{overflow:visible}.card{break-inside:avoid}header,main{padding:10px}}
+</style>
+<header><div id="brand"><i id="mark"></i><span id="name"></span></div><div class="row"><span id="demo" hidden>Fictieve cijfers</span><small id="date"></small><button id="print">Afdrukken</button></div></header>
+<main><nav id="reports" aria-label="Rapport"></nav>
+<section class="hero"><div id="type" class="eyebrow"></div><h1 id="title"></h1><p id="period"></p><div id="summary"></div></section>
+<div id="steps" class="row" aria-label="Mailstap"></div>
+<div aria-live="polite">
+<section id="kpis"></section>
+<div class="columns">
+<section class="card"><div class="row spread"><h2 id="compare"></h2><div class="row" id="pick"></div></div><div id="bars"></div><p class="note sub" id="difference"></p></section>
+<aside class="card advice"><div class="eyebrow">Volgende stap</div><h2 id="goal"></h2><p id="tip"></p><small id="size"></small></aside>
+</div>
+<section class="card"><h2 id="detail"></h2><div class="grid" tabindex="0"><table><thead><tr><th>Groep</th><th>Verstuurd</th><th>Afgeleverd</th><th>Opens</th><th>Kliks</th><th>Paginabezoek</th><th>Kopers</th><th>Omzet</th><th>Afgemeld</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</div>
+<footer><p id="origin"></p><p>Afgeleverd betekent geaccepteerd door de ontvangende server. Opens en kliks zijn unieke meetsignalen. Automatische verzoeken kunnen meetellen. Percentages gaan over het meetbare deel per mail. Een streepje betekent dat gegevens ontbreken.</p><p>Een gekoppelde verkoop bewijst geen oorzakelijk verband. Tel kopers uit verschillende stappen niet bij elkaar op.</p></footer>
+</main>
+<script type="application/json" id="data">__REPORT_DATA__</script>
+<script>
+const el=id=>document.getElementById(id), d=JSON.parse(el('data').textContent);
+const put=(id,t)=>el(id).textContent=t;
+function add(parent,tag,text,cls=''){let n=document.createElement(tag); n.textContent=text;n.className=cls;parent.append(n);return n}
+function ink(hex){const [r,g,b]=hex.slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b>.179?'#000':'#fff'}
+for(const [k,v] of Object.entries({p:d.primary,a:d.accent,on:ink(d.primary),ona:ink(d.accent)}))document.documentElement.style.setProperty('--'+k,v);
+put('name',d.brand);put('mark',d.brand[0]);put('date','Peildatum '+d.as_of);el('demo').hidden=!d.demo;
+el('print').onclick=()=>window.print();
+const metrics={opens:['Opens','open_n','Openpercentage'],clicks:['Kliks','click_n','Doorklikratio'],buyers:['Kopers','buyer_n','Kooppercentage']};
+const fmt=v=>v==null?'–':v.toLocaleString('nl-NL'),eur=v=>v==null?'–':v.toLocaleString('nl-NL',{style:'currency',currency:'EUR',minimumFractionDigits:0,maximumFractionDigits:2});
+const dec=x=>x.toLocaleString('nl-NL',{minimumFractionDigits:1,maximumFractionDigits:1});
+const ratio=(x,n)=>x==null||!n?null:100*x/n,pct=x=>x==null?'–':dec(x)+'%';
+let ri=0,si=0,metric=null;
+function buttons(id,labels,current,fn){
+ const node=el(id);node.replaceChildren();
+ labels.forEach((v,i)=>{const b=add(node,'button',v);b.setAttribute('aria-pressed',String(i===current));b.onclick=()=>{fn(i);render();node.children[i]?.focus({preventScroll:true})}})
+}
+function render(){
+ const r=d.reports[ri],s=r.steps[si],rows=s.variants; metric=metric||s.goal;
+ const sum=k=>rows.some(v=>v[k]==null)?null:rows.reduce((n,v)=>n+v[k],0);
+ buttons('reports',d.reports.map(x=>d.reports.filter(y=>y.type===x.type).length>1?x.title:x.type),ri,i=>{ri=i;si=0;metric=null});
+ buttons('steps',r.steps.length>1?r.steps.map((x,i)=>'0'.repeat(i<9?1:0)+(i+1)+'  '+x.title):[],si,i=>{si=i;metric=null});
+ put('type',r.type+'  /  '+s.title);put('title',r.title);put('period',r.period+'   ·   Meetvenster '+r.window);
+ const total=el('summary');total.replaceChildren();
+ if(r.summary){const a=r.summary;add(total,'b',r.type==='Automation'?'Hele reeks':'Totaal');add(total,'strong',fmt(a.people)+' unieke deelnemers');add(total,'strong',fmt(a.buyers)+' kopers');add(total,'strong',eur(a.revenue)+' omzet');add(total,'span',a.window)}
+ document.title=d.brand+' | '+r.title;
+ const k=el('kpis');k.replaceChildren();
+ function card(label,value,desc){const a=add(k,'article','','card');add(a,'h3',label);add(a,'strong',value,'value');add(a,'small',desc)}
+ card('Afgeleverd',fmt(sum('delivered')),fmt(sum('sent'))+' verstuurd');
+ for(let key of ['opens','clicks']){const n=sum(metrics[key][1]);card(metrics[key][2],pct(ratio(sum(key),n)),fmt(sum(key))+' van '+fmt(n)+' gemeten')}
+ card('Omzet',eur(sum('revenue')),fmt(sum('buyers'))+' '+(sum('buyers')===1?'koper':'kopers'));
+ put('compare',rows.length===2?'A/B-vergelijking':'Prestaties');
+ buttons('pick',Object.values(metrics).map(x=>x[0]),Object.keys(metrics).indexOf(metric),i=>metric=Object.keys(metrics)[i]);
+ const base=metrics[metric][1],values=rows.map(v=>ratio(v[metric],v[base]));
+ const bars=el('bars');bars.replaceChildren();
+ rows.forEach((v,i)=>{
+ const block=add(bars,'div','','variant '+(i?'b':'a')),line=add(block,'div','','row spread');
+ const label=add(line,'span','');if(rows.length>1)add(label,'span',i?'B':'A','chip');label.append(v.name);
+ add(line,'b',pct(values[i]));const bar=add(block,'div','','bar');add(bar,'div','','fill').style.width=(values[i]||0)+'%';
+ add(block,'small',fmt(v[metric])+' van '+fmt(v[base])+' meetbare ontvangers')});
+ const diff=values[1]-values[0];
+ put('difference',rows.length===1?'Eén groep. Er loopt geen vergelijking.':values.includes(null)?'Te weinig meetgegevens voor een vergelijking.':Math.abs(diff)<.05?'Beide groepen liggen op hetzelfde afgeronde percentage.':'Groep '+(diff>0?'B':'A')+' ligt '+dec(Math.abs(diff))+' procentpunt hoger. Dit is een waargenomen verschil.');
+ put('goal',s.test);put('tip',s.advice);
+ const target=metrics[s.goal],ready=s.minimum&&rows.every(v=>v[target[1]]>=s.minimum&&v[s.goal]!=null);
+ put('size',s.minimum&&rows.length===2?target[0]+' · '+fmt(s.minimum)+' meetbare ontvangers per variant gepland. '+(ready?'Controleer meetvenster en onzekerheid.':'Steekproef nog niet compleet.'):'');
+ put('detail','Resultaten per groep');el('rows').replaceChildren();
+ rows.forEach((v,i)=>{let tr=add(el('rows'),'tr','');for(const t of [rows.length===1?'Alle':i?'B':'A',fmt(v.sent),fmt(v.delivered),fmt(v.opens),fmt(v.clicks),fmt(v.visits),fmt(v.buyers),eur(v.revenue),fmt(v.unsubs)]){const cell=add(tr,'td',t);cell.dataset.label=document.querySelectorAll('thead th')[cell.cellIndex].textContent}});
+ put('origin',d.source+'  ·  UTM-campagne '+r.campaign+'  ·  Momentopname '+d.as_of);
+}
+render();
+</script></html>
+
+
+===== assets/opt-in.json =====
+
+{
+  "contractVersion": 1,
+  "campaignId": "fiets-checklist",
+  "siteOrigin": "https://winkel.example",
+  "state": "draft",
+  "offerTitle": "Checklist voor je eerste fietstocht",
+  "deliveryText": "Je ontvangt de checklist per e-mail na je aanvraag.",
+  "submitLabel": "Stuur mij de checklist",
+  "privacyPath": "/privacy",
+  "submitPath": "/aanvragen/fiets-checklist"
+}
+
+
+===== assets/opt-in.schema.json =====
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Overdracht tussen Maak een website en de mailskill",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contractVersion", "campaignId", "siteOrigin", "state"],
+  "properties": {
+    "contractVersion": { "const": 1 },
+    "campaignId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,63}$" },
+    "siteOrigin": { "type": "string", "pattern": "^https://[a-z0-9.-]+$" },
+    "state": { "enum": ["draft", "ready", "live", "paused"] },
+    "offerTitle": { "type": "string", "minLength": 1, "maxLength": 100 },
+    "deliveryText": { "type": "string", "minLength": 1, "maxLength": 240 },
+    "submitLabel": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "privacyPath": { "type": "string", "pattern": "^/(?!/)[a-zA-Z0-9/_-]+(?:[.]html)?$" },
+    "submitPath": { "type": "string", "pattern": "^/(?!/)[a-zA-Z0-9/_-]+$" },
+    "testEvidenceRef": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "publishEvidenceRef": { "type": "string", "minLength": 1, "maxLength": 120 }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "state": { "enum": ["ready", "live"] } } },
+      "then": { "required": ["offerTitle", "deliveryText", "submitLabel", "privacyPath", "submitPath", "testEvidenceRef"] }
+    },
+    {
+      "if": { "properties": { "state": { "const": "live" } } },
+      "then": { "required": ["publishEvidenceRef"] }
+    }
+  ]
+}
+
+
+===== assets/start.sql =====
+
+-- Een lege testdatabase per onderneming en omgeving. Unix-tijden in UTC (seconden).
+-- Startpunt voor de administratie. Geen verzender of productieautorisatie.
+CREATE TABLE contact (
+  id TEXT PRIMARY KEY NOT NULL,
+  address_key TEXT NOT NULL UNIQUE,
+  email TEXT NOT NULL,
+  first_name TEXT
+);
+CREATE TABLE event (
+  id TEXT PRIMARY KEY NOT NULL,
+  contact_id TEXT NOT NULL REFERENCES contact(id),
+  source TEXT NOT NULL,
+  source_key TEXT NOT NULL,
+  kind TEXT NOT NULL,
+  subject TEXT NOT NULL,
+  occurred INTEGER NOT NULL,
+  UNIQUE(source,source_key),
+  UNIQUE(contact_id,id)
+);
+CREATE INDEX event_history ON event(contact_id,kind,subject);
+CREATE TABLE permission (
+  seq INTEGER PRIMARY KEY,
+  proof_id TEXT NOT NULL UNIQUE,
+  contact_id TEXT NOT NULL REFERENCES contact(id),
+  purpose TEXT NOT NULL,
+  decision TEXT NOT NULL CHECK(decision IN ('allow','deny')),
+  basis TEXT NOT NULL,
+  text_version TEXT NOT NULL,
+  effective INTEGER NOT NULL,
+  expires INTEGER,
+  CHECK(length(trim(proof_id))>0 AND length(trim(basis))>0 AND length(trim(text_version))>0)
+);
+CREATE INDEX permission_history ON permission(contact_id,purpose,effective);
+CREATE TABLE suppression (
+  contact_id TEXT NOT NULL REFERENCES contact(id),
+  scope TEXT NOT NULL CHECK(scope IN ('all','marketing')),
+  reason TEXT NOT NULL,
+  since INTEGER NOT NULL,
+  PRIMARY KEY(contact_id,scope,reason)
+);
+CREATE TABLE enrollment (
+  id TEXT PRIMARY KEY NOT NULL,
+  contact_id TEXT NOT NULL REFERENCES contact(id),
+  series TEXT NOT NULL,
+  revision TEXT NOT NULL,
+  state TEXT NOT NULL CHECK(state IN ('held','active','paused','stopped','complete')),
+  stop_product TEXT,
+  UNIQUE(contact_id,series),
+  UNIQUE(contact_id,id)
+);
+CREATE TABLE job (
+  id TEXT PRIMARY KEY NOT NULL,
+  contact_id TEXT NOT NULL REFERENCES contact(id),
+  logical_key TEXT NOT NULL,
+  kind TEXT NOT NULL CHECK(kind IN ('order','delivery','series','newsletter')),
+  event_id TEXT,
+  enrollment_id TEXT,
+  proof_id TEXT REFERENCES permission(proof_id),
+  purpose TEXT,
+  content_version TEXT NOT NULL,
+  due INTEGER NOT NULL,
+  state TEXT NOT NULL DEFAULT 'held' CHECK(state IN ('held','queued','sending','accepted','unknown','failed','cancelled')),
+  UNIQUE(contact_id,logical_key),
+  FOREIGN KEY(contact_id,event_id) REFERENCES event(contact_id,id),
+  FOREIGN KEY(contact_id,enrollment_id) REFERENCES enrollment(contact_id,id),
+  CHECK((kind IN ('order','delivery') AND event_id IS NOT NULL AND purpose IS NULL AND proof_id IS NULL)
+     OR (kind IN ('series','newsletter') AND purpose IN ('nurture','news') AND purpose IS NOT NULL AND proof_id IS NOT NULL)),
+  CHECK((kind='series' AND enrollment_id IS NOT NULL AND purpose='nurture')
+     OR (kind!='series' AND enrollment_id IS NULL AND (purpose IS NULL OR purpose='news')))
+);
+CREATE INDEX due_jobs ON job(state,due);
+CREATE TABLE attempt (
+  id TEXT PRIMARY KEY NOT NULL,
+  job_id TEXT NOT NULL REFERENCES job(id),
+  started INTEGER NOT NULL,
+  provider TEXT NOT NULL,
+  message_id TEXT,
+  outcome TEXT NOT NULL CHECK(outcome IN ('started','accepted','unknown','rejected')),
+  UNIQUE(provider,message_id)
+);
+-- Noteer elk aanbod waarvoor de betreffende kopers geen reclame meer horen te zien.
+CREATE TABLE job_offer (
+  job_id TEXT NOT NULL REFERENCES job(id),
+  product TEXT NOT NULL,
+  PRIMARY KEY(job_id,product)
+);
+CREATE VIEW eligible AS
+SELECT j.* FROM job j
+WHERE j.state='queued' AND j.due<=CAST(strftime('%s','now') AS INTEGER)
+AND NOT EXISTS (SELECT 1 FROM suppression s WHERE s.contact_id=j.contact_id
+  AND (s.scope='all' OR j.kind IN ('series','newsletter')))
+AND NOT EXISTS (SELECT 1 FROM attempt a WHERE a.job_id=j.id AND a.outcome!='rejected')
+AND (
+  (j.kind IN ('order','delivery') AND EXISTS (
+    SELECT 1 FROM event e WHERE e.id=j.event_id AND e.contact_id=j.contact_id
+    AND ((j.kind='order' AND e.kind='paid') OR (j.kind='delivery' AND e.kind='requested'))))
+  OR (j.kind IN ('series','newsletter') AND EXISTS (
+    SELECT 1 FROM permission p WHERE p.proof_id=j.proof_id AND p.contact_id=j.contact_id
+    AND p.purpose=j.purpose AND p.decision='allow' AND p.effective<=CAST(strftime('%s','now') AS INTEGER)
+    AND (p.expires IS NULL OR p.expires>CAST(strftime('%s','now') AS INTEGER))
+    AND NOT EXISTS (SELECT 1 FROM permission newer
+      WHERE newer.contact_id=p.contact_id AND newer.purpose=p.purpose AND newer.effective<=CAST(strftime('%s','now') AS INTEGER)
+      AND (newer.effective>p.effective OR (newer.effective=p.effective
+        AND (newer.decision='deny' OR newer.seq>p.seq)))))))
+AND (j.kind NOT IN ('newsletter','series') OR NOT EXISTS (
+  SELECT 1 FROM job_offer o JOIN event paid ON paid.subject=o.product
+  WHERE o.job_id=j.id AND paid.contact_id=j.contact_id AND paid.kind='paid'
+))
+AND (j.kind!='series' OR EXISTS (
+  SELECT 1 FROM enrollment n WHERE n.id=j.enrollment_id AND n.contact_id=j.contact_id AND n.state='active'
+  AND NOT EXISTS (SELECT 1 FROM event e WHERE e.contact_id=j.contact_id AND e.kind='paid' AND e.subject=n.stop_product)
+));
+
+
+===== assets/voorbeeld.json =====
+
+{
+  "brand": "Studio Mokka",
+  "primary": "#174c43",
+  "accent": "#cd572e",
+  "demo": true,
+  "as_of": "18 dec 2026",
+  "source": "Fictieve mail-, website- en bestelgegevens",
+  "reports": [
+    {
+      "title": "Van koffieboon tot kop",
+      "type": "Automation",
+      "period": "1 t/m 30 november 2026",
+      "window": "7 dagen per mail",
+      "campaign": "thuisbarista-v1",
+      "steps": [
+        {
+          "title": "De zetgids",
+          "test": "Onderwerpregel",
+          "goal": "opens",
+          "minimum": 356,
+          "advice": "Laat de test doorlopen tot beide groepen 356 meetbare ontvangers hebben. Controleer daarna ook de kliks en afmeldingen.",
+          "variants": [
+            {
+              "name": "Je gids voor betere koffie",
+              "sent": 263,
+              "delivered": 260,
+              "open_n": 260,
+              "opens": 102,
+              "click_n": 260,
+              "clicks": 40,
+              "visits": 36,
+              "buyer_n": 260,
+              "buyers": 3,
+              "revenue": 117,
+              "unsubs": 1
+            },
+            {
+              "name": "Waarom smaakt je koffie bitter?",
+              "sent": 262,
+              "delivered": 258,
+              "open_n": 258,
+              "opens": 123,
+              "click_n": 258,
+              "clicks": 43,
+              "visits": 39,
+              "buyer_n": 258,
+              "buyers": 4,
+              "revenue": 156,
+              "unsubs": 2
+            }
+          ]
+        },
+        {
+          "title": "De maalgraad",
+          "test": "Vervolgmail met gelijke inhoud",
+          "goal": "clicks",
+          "minimum": null,
+          "advice": "De groepen komen uit de eerdere onderwerpregeltest. Test de knoptekst in een nieuwe ronde met één vaste onderwerpregel.",
+          "variants": [
+            {
+              "name": "Dezelfde uitleg voor groep A",
+              "sent": 242,
+              "delivered": 240,
+              "open_n": 240,
+              "opens": 94,
+              "click_n": 240,
+              "clicks": 27,
+              "visits": 25,
+              "buyer_n": 240,
+              "buyers": 4,
+              "revenue": 156,
+              "unsubs": 2
+            },
+            {
+              "name": "Dezelfde uitleg voor groep B",
+              "sent": 239,
+              "delivered": 236,
+              "open_n": 236,
+              "opens": 96,
+              "click_n": 236,
+              "clicks": 32,
+              "visits": 28,
+              "buyer_n": 236,
+              "buyers": 5,
+              "revenue": 195,
+              "unsubs": 1
+            }
+          ]
+        },
+        {
+          "title": "De workshop",
+          "test": "Aanbod met gelijke inhoud",
+          "goal": "buyers",
+          "minimum": null,
+          "advice": "Volg de reeks tot en met de betaalde boeking. Controleer met de websitebouwer waar bezoekers de inschrijving verlaten.",
+          "variants": [
+            {
+              "name": "Workshop voor groep A",
+              "sent": 221,
+              "delivered": 220,
+              "open_n": 220,
+              "opens": 89,
+              "click_n": 220,
+              "clicks": 29,
+              "visits": 25,
+              "buyer_n": 220,
+              "buyers": 7,
+              "revenue": 273,
+              "unsubs": 1
+            },
+            {
+              "name": "Workshop voor groep B",
+              "sent": 217,
+              "delivered": 216,
+              "open_n": 216,
+              "opens": 91,
+              "click_n": 216,
+              "clicks": 30,
+              "visits": 26,
+              "buyer_n": 216,
+              "buyers": 8,
+              "revenue": 312,
+              "unsubs": 2
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "people": 525,
+        "buyers": 28,
+        "revenue": 1092,
+        "window": "14 dagen per starter"
+      }
+    },
+    {
+      "title": "Proefpakket voor de feestdagen",
+      "type": "Campagne",
+      "period": "5 december 2026",
+      "window": "7 dagen na verzending",
+      "campaign": "feestdagen-2026",
+      "steps": [
+        {
+          "title": "Nieuwsbrief",
+          "test": "Tekst van de knop",
+          "goal": "clicks",
+          "minimum": 589,
+          "advice": "Test dezelfde knop bij nieuwe, vergelijkbare ontvangers. Controleer op de verkooppagina ook hoeveel bezoekers daadwerkelijk bestellen.",
+          "variants": [
+            {
+              "name": "Bekijk het proefpakket",
+              "sent": 204,
+              "delivered": 200,
+              "open_n": 200,
+              "opens": 94,
+              "click_n": 200,
+              "clicks": 18,
+              "visits": 16,
+              "buyer_n": 200,
+              "buyers": 3,
+              "revenue": 87,
+              "unsubs": 1
+            },
+            {
+              "name": "Kies je favoriete koffie",
+              "sent": 202,
+              "delivered": 198,
+              "open_n": 198,
+              "opens": 92,
+              "click_n": 198,
+              "clicks": 26,
+              "visits": 22,
+              "buyer_n": 198,
+              "buyers": 4,
+              "revenue": 116,
+              "unsubs": 1
+            }
+          ]
+        }
+      ],
+      "summary": null
+    }
+  ]
+}
+
+
+===== scripts/dashboard.py =====
+
+"""Maak één onafhankelijk HTML-rapport uit geaggregeerde gegevens."""
+import argparse
+import json
+import math
+from pathlib import Path
+import re
+from marketing import code
+
+ROOT=Path(__file__).resolve().parents[1]
+
+
+def only(obj, required):
+    if not isinstance(obj,dict) or set(obj)!=set(required.split()):
+        raise ValueError("Controleer velden volgens assets/voorbeeld.json")
+    for key,value in obj.items():
+        if key in {"brand","as_of","source","title","type","period","window","test","goal","advice","name"} and not isinstance(value,str):
+            raise ValueError("Tekstveld verwacht")
+        if key in {"brand","as_of","source","title","type","period","window","test","goal","advice","name"} and len(value)>600:
+            raise ValueError("Label te lang")
+        if isinstance(value,str) and (not value.strip() or len(value)>600 or "@" in value or "://" in value):
+            raise ValueError("Kies korte neutrale labels zonder adressen of links")
+
+
+def check(n,limit=None):
+    if n is not None and (type(n) is not int or n<0 or (limit is not None and n>limit)):
+        raise ValueError("Controleer aantal en noemer")
+
+
+def items(rows):
+    if not isinstance(rows,list) or not rows:
+        raise ValueError("Verwacht een niet-lege lijst")
+    return rows
+
+
+def validate(data):
+    only(data,"brand primary accent as_of source demo reports")
+    if type(data["demo"]) is not bool:
+        raise ValueError("Markeer fictieve gegevens met demo=true")
+    for c in ["primary","accent"]:
+        if not re.fullmatch("#[0-9a-fA-F]{6}",data[c]):
+            raise ValueError("Gebruik zescijferige hexkleuren")
+    for report in items(data["reports"]):
+        only(report,"title type period window campaign steps summary")
+        total=report["summary"]
+        if total is not None:
+            only(total,"people buyers revenue window")
+            check(total["people"])
+            check(total["buyers"],total["people"])
+            if not total["people"] or not isinstance(total["window"],str):
+                raise ValueError("Controleer aantal en meetvenster van de hele groep")
+            value=total["revenue"]
+            if value is not None and (type(value) not in (int,float) or not math.isfinite(value) or value<0):
+                raise ValueError("Vul geldige omzet of null in")
+        code(report["campaign"])
+        for step in items(report["steps"]):
+            only(step,"title test goal minimum advice variants")
+            if step["goal"] not in ("opens","clicks","buyers") or len(items(step["variants"]))>2:
+                raise ValueError("Gebruik één of twee groepen en een bekend meetdoel")
+            check(step["minimum"])
+            if step["minimum"]==0:
+                raise ValueError("Gebruik null bij onbekende steekproef")
+            for row in step["variants"]:
+                only(row,"name sent delivered open_n opens click_n clicks visits buyer_n buyers revenue unsubs")
+                if row["sent"] is None:
+                    raise ValueError("Aantal verzonden berichten ontbreekt")
+                check(row["sent"])
+                check(row["delivered"],row["sent"])
+                check(row["unsubs"],row["sent"])
+                check(row["visits"])
+                for key,base in (("opens","open_n"),("clicks","click_n"),("buyers","buyer_n")):
+                    check(row[base],row["sent"])
+                    if key!="buyers" and row[base] is not None and (row["delivered"] is None or row[base]>row["delivered"]):
+                        raise ValueError("Controleer meetdekking t.o.v. serveracceptaties")
+                    if row[key] is not None and row[base] is None:
+                        raise ValueError("Ontbrekende noemer")
+                    check(row[key],row[base])
+                eur=row["revenue"]
+                if eur is not None and (type(eur) not in (int,float) or not math.isfinite(eur) or eur<0):
+                    raise ValueError("Gebruik niet-negatieve omzet in euro of null")
+
+
+def build(data):
+    validate(data)
+    html=(ROOT/"assets/dashboard.html").read_text(encoding="utf-8")
+    safe=json.dumps(data,ensure_ascii=True,allow_nan=False).replace("<",r"\u003c")
+    return html.replace("__REPORT_DATA__",safe)
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("input",type=Path)
+    parser.add_argument("output",type=Path)
+    args=parser.parse_args()
+    if args.output.suffix.lower()!=".html" or args.input.resolve()==args.output.resolve():
+        parser.error("Gebruik een apart HTML-uitvoerbestand")
+    try:
+        html=build(json.loads(args.input.read_text(encoding="utf-8-sig")))
+        args.output.write_text(html,encoding="utf-8")
+        print(args.output)
+    except (OSError,ValueError,TypeError) as error:
+        parser.error(str(error))
+
+
+===== scripts/marketing.py =====
+
+"""Hulpfuncties voor de mailadapter. Offline, geen mail of netwerk."""
+from hashlib import sha256
+import hmac
+from math import ceil, sqrt
+import re
+from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit
+
+
+def code(value):
+    if not isinstance(value, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,62}", value):
+        raise ValueError("Gebruik een vaste niet-persoonlijke campagnecode")
+    return value
+
+
+def tag(url, *, landing, campaign, step, variant, link, source="nieuwsbrief"):
+    """Alleen voor vooraf gecontroleerde, openbare HTTPS-landingspagina's."""
+    if any(c.isspace() or ord(c)<32 for c in url):
+        raise ValueError("Gebruik een geldige, gecodeerde URL")
+    u = urlsplit(url)
+    if (u.scheme != "https" or not u.hostname or u.username is not None
+            or u.password is not None or "\\" in url or u.netloc != u.hostname
+            or landing != "https://" + u.hostname + u.path
+            or re.search(r"unsubscribe|afmeld|uitschrijf|token|password|login|confirm|verify|bevestig|checkout|reset|/u/",u.path,re.I)):
+        raise ValueError("Geen toegestane openbare landingspagina")
+    if variant not in ("a", "b", "basis"):
+        raise ValueError("Ongeldige variant")
+    tags = {"utm_source":code(source), "utm_medium":"email", "utm_campaign":code(campaign),
+            "utm_content":"_".join(map(code,(step,variant,link)))}
+    # Behoud andere queryvelden bytegetrouw. Conflicten vragen controle.
+    found = set()
+    for key, value in parse_qsl(u.query,keep_blank_values=True):
+        if re.search(r"token|signat|^sig$|x-amz-|email|auth|secret|password|session|address|^key$|^code$|^uid$",key,re.I):
+            raise ValueError("Beveiligde of persoonlijke link uitsluiten")
+        if key.lower().startswith("utm_"):
+            if key in found or key not in tags or tags[key] != value:
+                raise ValueError("Afwijkende of dubbele UTM-tag, kies één bron")
+            found.add(key)
+    extra = urlencode({k:v for k,v in tags.items() if k not in found})
+    query = u.query + ("&" if extra and u.query else "") + extra
+    return urlunsplit(u._replace(query=query))
+
+
+def group(secret, experiment, contact_id):
+    """Stabiele 50/50-kans per deelnemer. Sla de eerste toewijzing ook op."""
+    if not isinstance(secret,bytes) or len(secret)<16 or not contact_id:
+        raise ValueError("Gebruik een serversleutel en een intern contact-ID")
+    seed = (code(experiment)+"\0"+str(contact_id)).encode()
+    return "ab"[hmac.new(secret,seed,sha256).digest()[0] % 2]
+
+
+def plan(volume, baseline, target):
+    """Benadering bij twee onafhankelijke proporties, tweezijdig 5%, power 80%."""
+    if type(volume) is not int or volume<0 or not 0 < baseline < target < 1:
+        raise ValueError("Controleer volume en proporties")
+    p=(baseline+target)/2
+    n=ceil(((1.959964*sqrt(2*p*(1-p))+
+             0.841621*sqrt(baseline*(1-baseline)+target*(1-target))) /
+            (target-baseline))**2)
+    return {"voorstellen": volume>=200, "per_variant":n, "totaal":2*n}
+
+
+if __name__=="__main__":
+    import argparse
+    parser=argparse.ArgumentParser(description="Bereken het benodigde aantal unieke personen per testgroep")
+    parser.add_argument("volume",type=int)
+    parser.add_argument("baseline",type=float,help="Bestaande verhouding, bijvoorbeeld 0.30")
+    parser.add_argument("target",type=float,help="Doel, bijvoorbeeld 0.40")
+    args=parser.parse_args()
+    print(plan(args.volume,args.baseline,args.target))
+
+
+===== scripts/proef.py =====
+
+"""Lokale proef zonder netwerk, echte adressen of verzending. Python 3.9+."""
+import argparse
+import json
+from pathlib import Path
+import re
+import sqlite3
+
+ASSETS = Path(__file__).resolve().parents[1] / "assets"
+
+
+def config(path):
+    def unique(pairs):
+        out = dict(pairs)
+        if len(out) != len(pairs):
+            raise ValueError("Dubbele JSON-sleutel")
+        return out
+    return json.loads(Path(path).read_text(encoding="utf-8-sig"), object_pairs_hook=unique)
+
+
+def check(data, origin):
+    schema = config(ASSETS / "opt-in.schema.json")
+    props = schema["properties"]
+    if not isinstance(data, dict) or set(data) - set(props):
+        raise ValueError("Onbekend veld of onjuist object")
+    required = set(schema["required"])
+    for rule in schema["allOf"]:
+        condition = rule["if"]["properties"]["state"]
+        if data.get("state") in condition.get("enum", [condition.get("const")]):
+            required.update(rule["then"]["required"])
+    if required - set(data):
+        raise ValueError("Ontbreekt: " + ", ".join(sorted(required - set(data))))
+    for key, value in data.items():
+        field = props[key]
+        if "const" in field:
+            ok = type(value) is int and value == field["const"]
+        else:
+            ok = (isinstance(value, str) and value.strip()
+                  and len(value) <= field.get("maxLength", 512)
+                  and ("enum" not in field or value in field["enum"])
+                  and ("pattern" not in field or re.fullmatch(field["pattern"], value)))
+        if not ok:
+            raise ValueError("Ongeldig veld: " + key)
+    if data["siteOrigin"] != origin:
+        raise ValueError("Doelhost wijkt af")
+    return data["state"]
+
+
+def test_contract():
+    demo = config(ASSETS / "opt-in.json")
+    origin = demo["siteOrigin"]
+    ready = dict(demo, state="ready", testEvidenceRef="offline")
+    live = dict(ready, state="live", publishEvidenceRef="offline")
+    for d in (demo, ready, live, dict(demo, state="paused")):
+        check(d, origin)
+    for d in (dict(demo, state="ready"), dict(ready, state="live"),
+              dict(demo, email="a@example.invalid"), dict(live, submitPath="//example.org"),
+              dict(live, siteOrigin="https://anders.example"), dict(demo, contractVersion=True)):
+        try:
+            check(d, origin)
+        except ValueError:
+            continue
+        raise RuntimeError("Ongeldige overdracht aanvaard")
+
+
+def test_db():
+    db = sqlite3.connect(":memory:")
+    run = db.execute
+    run("PRAGMA foreign_keys=ON")
+    db.executescript((ASSETS / "start.sql").read_text(encoding="utf-8"))
+    def expect(*ids):
+        actual = {row[0] for row in run("SELECT id FROM eligible")}
+        if actual != set(ids):
+            raise RuntimeError(f"Verwacht {ids}, kreeg {actual}")
+    def denied(sql):
+        try:
+            run(sql)
+        except sqlite3.IntegrityError:
+            return
+        raise RuntimeError("Dubbele of ongeldige invoer geaccepteerd")
+    run("INSERT INTO contact VALUES ('a','a','a@example.invalid',NULL)")
+    run("INSERT INTO contact VALUES ('b','b','b@example.invalid',NULL)")
+    run("INSERT INTO event VALUES ('req','a','form','abc','requested','gids',1)")
+    denied("INSERT INTO event VALUES ('req2','a','form','abc','requested','gids',1)")
+    run("INSERT INTO job(id,contact_id,logical_key,kind,event_id,content_version,due) VALUES('d','a','gids-abc','delivery','req','v1',1)")
+    expect()
+    run("UPDATE job SET state='queued'")
+    expect("d")
+    denied("INSERT INTO job(id,contact_id,logical_key,kind,event_id,content_version,due) VALUES('d2','a','gids-abc','delivery','req','v2',1)")
+    denied("INSERT INTO job(id,contact_id,logical_key,kind,event_id,content_version,due) VALUES('x','b','x','delivery','req','v1',1)")
+    def permission(key, purpose, decision, at):
+        run("INSERT INTO permission VALUES(NULL,?,'a',?,?,'form','v1',?,NULL)", (key,purpose,decision,at))
+    permission("n","news","allow",1)
+    run("INSERT INTO job VALUES('n','a','editie','newsletter',NULL,NULL,'n','news','v1',1,'queued')")
+    expect("d","n")
+    permission("stop","news","deny",3)
+    permission("old","news","allow",2)
+    expect("d")
+    permission("again","news","allow",4)
+    expect("d")
+    permission("s","nurture","allow",2)
+    run("INSERT INTO enrollment VALUES('e','a','serie','v1','active','workshop')")
+    run("INSERT INTO job VALUES('s','a','stap1','series',NULL,'e','s','nurture','v1',1,'queued')")
+    expect("d","s")
+    run("UPDATE enrollment SET state='paused'")
+    expect("d")
+    run("UPDATE enrollment SET state='active'")
+    run("INSERT INTO suppression VALUES('a','marketing','afmelding',5)")
+    expect("d")
+    run("DELETE FROM suppression")
+    run("INSERT INTO event VALUES('p','a','shop','order1','paid','workshop',6)")
+    run("INSERT INTO job VALUES('o','a','order1','order','p',NULL,NULL,NULL,'v1',1,'queued')")
+    expect("d","o")
+    # Dezelfde koopstop geldt voor een losse nieuwsbrief die de workshop promoot.
+    run("UPDATE job SET proof_id='again' WHERE id='n'")
+    expect("d","o","n")
+    run("INSERT INTO job_offer VALUES('n','workshop')")
+    expect("d","o")
+    # Dezelfde claim als in de werkwijzer. Een tweede planner krijgt geen rij.
+    if sqlite3.sqlite_version_info >= (3, 35, 0):
+        claim = "UPDATE job SET state='sending' WHERE id=? AND id IN (SELECT id FROM eligible) RETURNING id"
+        if run(claim, ("d",)).fetchall() != [("d",)] or run(claim, ("d",)).fetchall():
+            raise RuntimeError("Onjuiste claim bij tweede planner")
+        run("UPDATE job SET state='queued' WHERE id='d'")
+    else:
+        print("Claimtest overgeslagen: daarvoor is SQLite 3.35+ nodig.")
+    run("INSERT INTO attempt VALUES('x','d',7,'test',NULL,'unknown')")
+    expect("o")
+    run("INSERT INTO suppression VALUES('a','all','bounce',8)")
+    expect()
+    db.close()
+
+
+def test_marketing():
+    from marketing import tag, plan, group
+    from dashboard import build
+    page="https://winkel.example/koffie"
+    cfg=dict(landing=page,source="studio-mokka",campaign="gids",step="mail-01",variant="b",link="knop")
+    url=tag(page+"?taal=nl#boeking",**cfg)
+    if url!=page+"?taal=nl&utm_source=studio-mokka&utm_medium=email&utm_campaign=gids&utm_content=mail-01_b_knop#boeking" or tag(url,**cfg)!=url:
+        raise RuntimeError("Tagging of ontdubbeling mislukt")
+    for bad in [page+"?token=abc",page+"?utm_medium=ads","https://anders.example/koffie",page+"/afmelden"]:
+        try:
+            tag(bad,**cfg)
+        except ValueError:
+            continue
+        raise RuntimeError("Onveilige of tegenstrijdige link getagd")
+    if plan(199,.30,.40)["voorstellen"] or plan(200,.30,.40)!={"voorstellen":True,"per_variant":356,"totaal":712}:
+        raise RuntimeError("Controleer drempel of steekproef")
+    def groups():
+        return [group(b"fictieve-testsleutel","gids",str(i)) for i in range(500)]
+    if set(groups())!={"a","b"} or groups()!=groups():
+        raise RuntimeError("Toewijzing niet stabiel")
+    data=config(ASSETS/"voorbeeld.json")
+    data["brand"]="</script><script>onveilig()</script>"
+    step=data["reports"][0]["steps"][0]
+    step["variants"]=step["variants"][:1]
+    row=step["variants"][0]
+    row["opens"]=row["open_n"]=None
+    if "<script>onveilig()" in build(data):
+        raise RuntimeError("Onveilige invoer")
+    row["opens"]=5
+    try:
+        build(data)
+    except ValueError:
+        return
+    raise RuntimeError("Ontbrekende noemer geaccepteerd")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("handoff", type=Path, nargs="?")
+    parser.add_argument("--origin")
+    args = parser.parse_args()
+    try:
+        if args.handoff:
+            if not args.origin:
+                parser.error("Geef de bevestigde website op met --origin")
+            state = check(config(args.handoff), args.origin)
+            print(f"Vorm en host akkoord ({state}). Bewijs en vrijgave niet gecontroleerd.")
+        elif args.origin:
+            parser.error("Geef het overdrachtsbestand mee")
+        else:
+            test_contract()
+            test_db()
+            test_marketing()
+            print("Offline proef geslaagd: websitecontract, SQL-selecties, UTM, A/B en dashboard.")
+    except (OSError, ValueError, sqlite3.Error) as exc:
+        parser.error(str(exc))

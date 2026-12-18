@@ -1,0 +1,4 @@
+interface:
+  display_name: "E-mail inrichten"
+  short_description: "Richt e-mail in en verbeter campagnes met A/B-tests en cijfers"
+  default_prompt: "Gebruik $email-setup om mijn huidige e-mailprogramma te beoordelen en een betaalbare overstap voor mijn bedrijf uit te werken en te testen."
