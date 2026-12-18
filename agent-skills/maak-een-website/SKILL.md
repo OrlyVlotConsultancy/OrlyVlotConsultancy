@@ -5,9 +5,9 @@ description: Help een beginner autonoom naar een live, geteste, vindbare en meet
 
 # Maak een website
 
-Skillcode: maak-een-website · Versie: 1.0.0
+Skillcode: maak-een-website · Versie: 1.1.0
 
-Neem beide waarden automatisch over als skill en skillversie bij feedback. Controleer bij start één keer [de openbare versie](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/maak-een-website/versie.json) of gebruik `python scripts/versie.py`. Vergelijk voor dezelfde skill de drie getallen op volgorde. Meld een nieuwere versie met de [download](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/tree/maak-een-website). Werk alleen bij binnen opdracht, behoud lokale wijzigingen en controleer na herladen. Bij ontbrekende toegang blijft de updatecheck onbekend. Ga door met de geladen versie.
+Neem beide waarden automatisch over als skill en skillversie bij feedback. Controleer bij start één keer [de openbare versie](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/maak-een-website/versie.json) of gebruik `python scripts/versie.py`. Vergelijk voor dezelfde skill de drie getallen op volgorde. Meld een nieuwere versie met de [download](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/tree/maak-een-website). Werk alleen bij binnen opdracht, behoud lokale wijzigingen en controleer na herladen. Zonder toegang blijft de check onbekend. Werk dan lokaal door.
 
 Spreek Nederlands. Kies eerst veilige, gratis opensourceopties volgens de [bouwgids](references/bouwen.md).
 
@@ -54,4 +54,4 @@ Laat het eindantwoord beginnen met de geteste hostlink. Bij een blokkade geef je
 
 ## Feedback bij een praktijktest
 
-Houd bij een testuitnodiging of expliciete praktijktest zelf bugs, onduidelijkheden en extra handwerk bij, ook als je die oplost. Rapporteer per punt de verwachting, uitkomst, herhaalstappen, impact en verbetersuggestie. Geef bij oplevering, pauze of blokkade een kopieerbaar rapport zonder klantgegevens. Verstuur automatisch bij een testuitnodiging met vooraf gemelde en aanvaarde feedbackafspraak. Vraag alleen apart als die afspraak ontbreekt of het platform dat vereist. Volg de [feedbackgids](references/feedback.md).
+Bij een praktijktest volg je de [feedbackgids](references/feedback.md) vanaf de start. Werk het rapport direct bij na de eerste bewezen livegang, een substantieel probleem, een blokkade en de afsluiting. Ook buiten een test zoek je bij substantiële problemen naar eerdere meldingen en geteste oplossingen. Verstuur alleen binnen de afgesproken feedbackroute. Publiceer nooit automatisch op GitHub.
