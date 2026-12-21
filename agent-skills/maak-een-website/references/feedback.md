@@ -44,7 +44,7 @@ Gebruik `test` alleen voor een praktijktest, `afspraak` voor toestemming voor de
 
 ## Samen een oplossing bespreken
 
-Gebruik bij een bestaande openbare melding één GitHub-issue per probleem. Geef de gebruiker de link naar de relevante discussie. Is er nog geen vergelijkbare melding, bied dan [een leeg openbaar concept met skill en versie](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bmaak-een-website%5D+&body=Skill%3A+maak-een-website%0AVersie%3A+1.2.0%0A%0ABeschrijf+hieronder+alleen+een+openbaar+technisch+voorbeeld.+Laat+klantgegevens%2C+priv%C3%A9links+en+toegangscodes+weg.%0A%0AProbleemcode+en+stap%3A%0AWat+verwachtte+je%3F%0AWat+gebeurde+er%3F%0AHoe+is+het+met+fictieve+gegevens+te+herhalen%3F%0AWat+heb+je+al+geprobeerd%3F) aan. Een publiek bericht of een reactie vereist een afzonderlijke expliciete publicatieopdracht. Plaats nooit het privérapport of de uitnodiging op GitHub. Laat de gebruiker zelf beslissen of die de openbare thread wil volgen. De privé-inbox stuurt geen antwoord terug naar de tester.
+Gebruik bij een bestaande openbare melding één GitHub-issue per probleem. Geef de gebruiker de link naar de relevante discussie. Is er nog geen vergelijkbare melding, bied dan [een leeg openbaar concept met skill en versie](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bmaak-een-website%5D+&body=Skill%3A+maak-een-website%0AVersie%3A+1.2.1%0A%0ABeschrijf+hieronder+alleen+een+openbaar+technisch+voorbeeld.+Laat+klantgegevens%2C+priv%C3%A9links+en+toegangscodes+weg.%0A%0AProbleemcode+en+stap%3A%0AWat+verwachtte+je%3F%0AWat+gebeurde+er%3F%0AHoe+is+het+met+fictieve+gegevens+te+herhalen%3F%0AWat+heb+je+al+geprobeerd%3F) aan. Een publiek bericht of een reactie vereist een afzonderlijke expliciete publicatieopdracht. Plaats nooit het privérapport of de uitnodiging op GitHub. Laat de gebruiker zelf beslissen of die de openbare thread wil volgen. De privé-inbox stuurt geen antwoord terug naar de tester.
 
 Voor de bevoegde beheerder van de inbox: vergelijk bij evaluatie ook andere eigen tests met dezelfde probleemcode. Tel unieke uitnodigingen per skill en versie en sluit ontvangstproeven uit. Een test is geen bewezen unieke persoon. Controleer open en herstelde gevallen op overeenkomst. Antwoord bij een publieke melding met de relevante versie, korte herstelstappen, hoe iemand kan verifiëren dat het werkt en eventueel de release met de reparatie. Vermeld geen klantcontext. Laat de melder het resultaat bevestigen en sluit af na verificatie.
 
@@ -67,7 +67,7 @@ Gebruik `toestemming: true` wanneer de tester met de gemelde feedbackafspraak st
 ```json
 {
   "skill": "maak-een-website",
-  "skillversie": "1.2.0",
+  "skillversie": "1.2.1",
   "platform": "Claude Code",
   "fase": "publicatie",
   "uitkomst": "afgerond",
