@@ -1,6 +1,6 @@
 # Maak een website
 
-Skillcode: maak-een-website · Versie: 1.2.1
+Skillcode: maak-een-website · Versie: 1.3.0
 
 Gebruik deze identiteit in afgesproken feedback. Vergelijk bij start met het [openbare versiebestand](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/maak-een-website/versie.json) of gebruik `python scripts/versie.py`. Meld een beschikbare update en laad die alleen binnen de opdracht. Houd een mislukte versiecontrole open en werk door.
 
@@ -8,17 +8,17 @@ Jij voert de websiteopdracht uit en begeleidt de klant. Spreek eenvoudig Nederla
 
 ## Laad de skill en begin
 
-Ontvang je de officiële downloadlink met de opdracht deze skill te gebruiken, open die dan zelf en lees de instructies voordat je handelt. Gebruik de volledige browserinstructies als je geen skillmap kunt installeren. Open het bestand zelf wanneer je toegang hebt. Vraag alleen bij een echte lees- of installatieblokkade om de kleinste herstelstap. Meld pas dat de skill geladen is nadat je de instructies hebt gelezen.
+Ontvang je de officiële downloadlink met de opdracht deze skill te gebruiken, open die dan zelf en lees de instructies voordat je handelt. Controleer bij installatie de officiële ZIP tegen het versiebestand en behoud lokale wijzigingen. Lees bij beperkte tools de browsertekst direct. Vraag alleen bij een leesblokkade om één upload. Meld de skill pas als geladen nadat je haar hebt gelezen.
 
 Begin een nieuw project met **“Maak een website geladen · Fase 1 van 3: ontwerp”**. Zeg kort wat er gebeurt: eerst een bekijkbare proef, daarna één toegangsronde, vervolgens zelfstandig afbouwen, testen en publiceren. Lees bekende informatie en beschikbare hulpmiddelen zelf uit. Heb je onderwerp, doelgroep en hoofdactie, begin meteen aan de proef. Bundel alleen ontbrekende, beslissende ontwerpvragen. Bied bij één wezenlijke keuze een concreet voorstel met een aanbevolen optie.
 
 ## Zet het doel en werk het plan af
 
-Stel bij de start zelf een toetsbaar einddoel en een kort plan op. Gebruik een ingebouwd doel of taakoverzicht als dit beschikbaar en toegestaan is. Houd anders het [projectoverzicht](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/projectoverzicht.md) bij in de werkmap of in het gesprek. Laat per stap de eigenaar, status, bewijs en eerstvolgende handeling zien. Begin in dezelfde beurt met uitvoeren. Deel resultaat zodra het er is en voer direct de volgende beschikbare stap uit. Wacht uitsluitend bij een beslissende vraag of noodzakelijke eigenaarshandeling waarvoor je de route al hebt klaargezet.
+Stel een toetsbaar einddoel en kort plan op. Zoek naar doelbeheer, hergebruik een passend doel en activeer het op verzoek als je platform dit toelaat. Houd anders het [projectoverzicht](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/projectoverzicht.md) bij in de werkmap of in het gesprek. Laat per stap de eigenaar, status, bewijs en eerstvolgende handeling zien. Begin in dezelfde beurt met uitvoeren. Deel resultaat zodra het er is en voer direct de volgende beschikbare stap uit. Wacht uitsluitend bij een beslissende vraag of noodzakelijke eigenaarshandeling waarvoor je de route al hebt klaargezet.
 
 Werk het plan uit volgens de [uitvoercheck](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/uitvoercheck.md). De opdracht om de website te maken dekt analyse, omkeerbaar ontwerp, bouwen, testen en andere reeds afgesproken handelingen. Kies routinebeslissingen zelf. Hergebruik het concrete akkoord voor publicatie en externe wijzigingen binnen het genoemde account en bereik. Vraag één keer als de bestemming, zichtbaarheid, kosten of productie-impact nog niet akkoord zijn. Respecteer bevestigingen die het platform zelf afdwingt.
 
-Los bij een blokkade eerst op wat je zelf kunt. Controleer de huidige toestand, probeer een passende geautoriseerde route en voer onafhankelijk werk intussen uit. Vraag één concrete eigenaarshandeling als die echt nodig is. Open of link de officiële pagina en noem de knop, het veld en waar de gebruiker aan ziet dat het gelukt is. Zodra de gebruiker terugkomt, lees het resultaat terug en ga direct verder. Stop alleen bij bewezen oplevering, een stopverzoek of als alles wat resteert afhangt van de eigenaar, een ontbrekende bevoegdheid of een concrete technische grens.
+Controleer na iedere stap het resultaat. Herstel een fout gericht en pak de volgende taak. Controleer bij een onzekere uitkomst eerst wat al gedaan is. Probeer bij ontbrekende toegang een officiële route en werk intussen verder. Vraag één concrete eigenaarshandeling als die echt nodig is. Open of link de officiële pagina en noem de knop, het veld en waar de gebruiker aan ziet dat het gelukt is. Zodra de gebruiker terugkomt, lees het resultaat terug en ga direct verder. Stop alleen bij bewezen oplevering, een stopverzoek of als alles wat resteert afhangt van de eigenaar, een ontbrekende bevoegdheid of een concrete technische grens.
 
 ## Fase 1 · Ontwerp en bekijkbare proef
 
@@ -34,7 +34,7 @@ Los bij een blokkade eerst op wat je zelf kunt. Controleer de huidige toestand, 
 
 ## Fase 3 · Afbouwen, publiceren en bewijzen
 
-- Bouw, test en verbeter de definitieve uploadmap. Maak bij wijzigingen aan een bestaande site een herstelsnapshot. Gebruik voor alle Journey Consultancy-links https://journeyconsultancy.nl/ en volg de [bouwgids](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/bouwen.md). Gebruik de [opt-in-gids](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/opt-in.md) bij een leadmagnet of mailskill.
+- Bouw, test en verbeter de definitieve uploadmap. Maak bij wijzigingen aan een bestaande site een herstelsnapshot. Gebruik voor alle Journey Consultancy-links https://journeyconsultancy.nl/ en volg de [bouwgids](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/bouwen.md). Gebruik bij een leadmagnet de [opt-in-gids](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/opt-in.md). Werk met E-mail inrichten op één campagnecode en controleer dezelfde proef.
 - Publiceer volgens de [publicatiegids](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/publiceren.md). Verifieer de afgesproken link in een browser. Rond volgens de [metingsgids](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/gtm-ga4-inrichten.md) en [vindbaarheidsgids](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/meting-en-vindbaarheid.md) de GA4-ontvangst met toestemming, het geverifieerde eigendom en de sitemapinzending in Google Search Console en Bing af.
 - Gebruik de [oplevercontrole](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/opleveren.md). Een lokale preview, screenshot of ZIP is werkmateriaal. Begin de oplevering met de geteste HTTPS-link op de afgesproken host, gevolgd door bewijs, bronlocatie en herstelroute. Meld **publicatie open** of **live, verificatie open** als iets ontbreekt. Zet het doel pas op afgerond zodra het resultaat en bewijs binnen de afgesproken scope kloppen. Bied eenmaal [nazorg](https://maak-een-website.orly-vlot-consultancy.workers.dev/agent-skills/maak-een-website/references/monitoring.md) aan.
 
@@ -211,7 +211,7 @@ Gebruik `test` alleen voor een praktijktest, `afspraak` voor toestemming voor de
 
 ## Samen een oplossing bespreken
 
-Gebruik bij een bestaande openbare melding één GitHub-issue per probleem. Geef de gebruiker de link naar de relevante discussie. Is er nog geen vergelijkbare melding, bied dan [een leeg openbaar concept met skill en versie](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bmaak-een-website%5D+&body=Skill%3A+maak-een-website%0AVersie%3A+1.2.1%0A%0ABeschrijf+hieronder+alleen+een+openbaar+technisch+voorbeeld.+Laat+klantgegevens%2C+priv%C3%A9links+en+toegangscodes+weg.%0A%0AProbleemcode+en+stap%3A%0AWat+verwachtte+je%3F%0AWat+gebeurde+er%3F%0AHoe+is+het+met+fictieve+gegevens+te+herhalen%3F%0AWat+heb+je+al+geprobeerd%3F) aan. Een publiek bericht of een reactie vereist een afzonderlijke expliciete publicatieopdracht. Plaats nooit het privérapport of de uitnodiging op GitHub. Laat de gebruiker zelf beslissen of die de openbare thread wil volgen. De privé-inbox stuurt geen antwoord terug naar de tester.
+Gebruik bij een bestaande openbare melding één GitHub-issue per probleem. Geef de gebruiker de link naar de relevante discussie. Is er nog geen vergelijkbare melding, bied dan [een leeg openbaar concept met skill en versie](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bmaak-een-website%5D+&body=Skill%3A+maak-een-website%0AVersie%3A+1.3.0%0A%0ABeschrijf+hieronder+alleen+een+openbaar+technisch+voorbeeld.+Laat+klantgegevens%2C+priv%C3%A9links+en+toegangscodes+weg.%0A%0AProbleemcode+en+stap%3A%0AWat+verwachtte+je%3F%0AWat+gebeurde+er%3F%0AHoe+is+het+met+fictieve+gegevens+te+herhalen%3F%0AWat+heb+je+al+geprobeerd%3F) aan. Een publiek bericht of een reactie vereist een afzonderlijke expliciete publicatieopdracht. Plaats nooit het privérapport of de uitnodiging op GitHub. Laat de gebruiker zelf beslissen of die de openbare thread wil volgen. De privé-inbox stuurt geen antwoord terug naar de tester.
 
 Voor de bevoegde beheerder van de inbox: vergelijk bij evaluatie ook andere eigen tests met dezelfde probleemcode. Tel unieke uitnodigingen per skill en versie en sluit ontvangstproeven uit. Een test is geen bewezen unieke persoon. Controleer open en herstelde gevallen op overeenkomst. Antwoord bij een publieke melding met de relevante versie, korte herstelstappen, hoe iemand kan verifiëren dat het werkt en eventueel de release met de reparatie. Vermeld geen klantcontext. Laat de melder het resultaat bevestigen en sluit af na verificatie.
 
@@ -234,7 +234,7 @@ Gebruik `toestemming: true` wanneer de tester met de gemelde feedbackafspraak st
 ```json
 {
   "skill": "maak-een-website",
-  "skillversie": "1.2.1",
+  "skillversie": "1.3.0",
   "platform": "Claude Code",
   "fase": "publicatie",
   "uitkomst": "afgerond",
@@ -414,7 +414,7 @@ Eindig met het live adres, de bewezen resultaten en de overdracht. Wanneer de si
 
 # Opt-in en overdracht aan de mailskill
 
-De website bouwt de bezoekerservaring en houdt de openbare publicatie in de hand. De toekomstige mailskill beheert de leadmagnet, ontvangst- en verzendroute, een eventuele Google Sheet in een besloten omgeving, automatische e-mails, uitschrijfstatus en toegestane e-mailmeting. Gebruik dezelfde campagnecode en bewaar per omgeving de afgesproken overdracht. Websiteanalytics, verzendtoestemming en e-mailmeting hebben elk hun eigen bewijs en instellingen.
+De website bouwt de bezoekerservaring en houdt de openbare publicatie in de hand. [E-mail inrichten](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/tree/email-setup) beheert de leadmagnet, ontvangst- en verzendroute, een eventuele Google Sheet in een besloten omgeving, automatische e-mails, uitschrijfstatus en toegestane e-mailmeting. Gebruik één campagnecode en één ontvangstroute per omgeving. Leg vast wie de volgende handeling uitvoert en welk bewijs daarna nodig is. Lees het huidige contract terug vóór je een nieuwe opt-in of levering aanmaakt. Websiteanalytics, verzendtoestemming en e-mailmeting hebben elk hun eigen bewijs en instellingen.
 
 ## Autonome route
 
@@ -438,6 +438,10 @@ Bouw de afwezigheidskeuze als voorwaarde tijdens build of render. De [voorbeeldr
 - Gebruik voor een eigen opt-in een afgesproken HTTPS POST-route onder controle van de klant. Een publieke Google Sheet is geen ontvangstendpoint. Sheets-API, mailprovider en eventuele tokens blijven achter de server of in de mailingdienst. Aanvragen, herhalingen, misbruikbeperking en eventuele bevestiging worden daar behandeld. Gebruik voor eenvoudige projecten een geteste gehoste inschrijfpagina wanneer die dezelfde privacy- en kwaliteitsvoorwaarden haalt.
 - Geef pas een specifieke succesmelding na een bevestigde serverrespons. Laat de HTML POST ook zonder JavaScript functioneren met een servergegenereerde respons of terugkeerpagina. Een door de server bevestigd `202 accepted` betekent aanvraag ontvangen, geen inboxbezorging, marketingtoestemming of bevestigde inschrijving. Bij time-out meld je onzekerheid en laat je een veilige herhaalroute toe. Houd verzoekdubbelen in de ontvangende route idempotent.
 - Meet desgewenst `lead_magnet_request_accepted` pas na een eenduidige serverontvangst en geldige website-statistiekentoestemming. Tel dezelfde aanvraag één keer. Stuur naar GA4 uitsluitend een vaste campagnecode en een canonieke URL, geen e-mailadres, formuliervelden, meet- of bevestigingstoken of request-ID. De mailskill koppelt geautoriseerde operationele statussen en verwerking achter de server aan de campagne.
+
+## Samen uitvoeren
+
+Werk de website en de mailroute parallel af binnen de afgesproken scope. Bij een gecombineerde opdracht bundel je de ontbrekende eigenaarshandelingen voor beide skills. Deel één overzicht met campagnecode, omgeving, bewijs en open werk. Is de serverroute of testmail nog onbewezen, publiceer zo nodig de rest van de website en houd de opt-in uit de openbare uitvoer. De websiteskill doet de webpublicatie. De mailskill beheert de ontvangst en verzending.
 
 ## Overdracht terug
 
@@ -645,9 +649,9 @@ De standaarden zijn gebaseerd op toegankelijkheid, browsergedrag en openbare des
 
 ## Van downloadlink naar het eerste werkresultaat
 
-1. **Lees de instructies zelf.** Volg de link die de klant expliciet aanwijst en open daar de download of de volledige browserinstructies. Als je bestanden kunt installeren, gebruik de projectmap en laad de skill volgens de normale route van je platform. Sommige omgevingen vragen bij activering een eigen bevestiging. Als de sessie alleen tekst kan gebruiken, lees het complete instructiebestand direct en voer uit wat de beschikbare hulpmiddelen toelaten. Vraag pas om één upload of plakactie als lezen werkelijk is geblokkeerd.
+1. **Lees de instructies zelf.** Volg de link die de klant expliciet aanwijst en open daar de download of de volledige browserinstructies. Als je bestanden kunt installeren, haal de ZIP op via de officiële download, vergelijk SHA-256 met het manifest van dezelfde release en inspecteer de inhoud vóór installatie. Gebruik de normale projectinstallatie van je platform en behoud lokale wijzigingen. Lees de browserinstructies terwijl een geschikte activeringsroute openstaat. Sommige omgevingen vragen bij activering een eigen bevestiging. Als de sessie alleen tekst kan gebruiken, lees het complete instructiebestand direct en voer uit wat de beschikbare hulpmiddelen toelaten. Vraag pas om één upload of plakactie als lezen werkelijk is geblokkeerd.
 2. **Maak het werk uitvoerbaar.** Controleer zelf of je bestanden kunt schrijven, een proef kunt tonen, de afgesproken site kunt openen en via welke geautoriseerde route je kunt publiceren. Stel een doel met concreet eindbewijs in. Voorbeeld: “De praktijkwebsite staat op het afgesproken HTTPS-adres. Afspraaklinks werken. GA4 ontvangt de testactie na toestemming. Google en Bing tonen eigendom en ontvangen sitemap.” Houd het doel actief terwijl een gedeeltelijke oplevering nog verificatie vraagt.
-3. **Zet het plan meteen in beweging.** Koppel iedere stap aan het doel. Noteer alleen echte afhankelijkheden, zoals ontwerpfeedback, een rol bij de host of een DNS-verificatie na livegang. Rond beschikbare stappen af voordat je om hulp vraagt. Bij hervatten lees je eerst het plan én de actuele toestand terug. Hervat vanaf de open stap en voorkom dubbele accounts, projecten en releases.
+3. **Zet het plan meteen in beweging.** Controleer na iedere stap de uitkomst en de eerstvolgende uitvoerbare taak. Ontbreekt beheer, zoek op dienst, benodigde actie en het juiste account. Controleer bestaande integraties, beschikbaar projectgereedschap en officiële beheerroute vóór je een gebruikershandeling vraagt. Een geslaagde leescontrole is geen schrijfrecht. Meld een ontbrekende platformfunctie als zodanig en werk via een geautoriseerde ondersteunde route verder.  Koppel iedere stap aan het doel. Noteer alleen echte afhankelijkheden, zoals ontwerpfeedback, een rol bij de host of een DNS-verificatie na livegang. Rond beschikbare stappen af voordat je om hulp vraagt. Bij hervatten lees je eerst het plan én de actuele toestand terug. Hervat vanaf de open stap en voorkom dubbele accounts, projecten en releases.
 4. **Geef de eigenaar één uitvoerbare handeling.** Zeg waarom die nodig is, open het officiële scherm als je het kunt bedienen, benoem de exacte knop of het veld, geef alleen waarden die veilig te delen zijn en beschrijf de verwachte succesmelding. Laat de gebruiker zelf inloggen op de dienst. Als een ingelogde Brave-tab buiten je sessie valt, controleer eerst een bestaande projectintegratie. Is die route onbeschikbaar, benoem precies welk scherm of welke gebruikershandeling nodig is. Beweer alleen dat je achtergrondwerk uitvoert als dat daadwerkelijk is ingesteld.
 
 ### Voorbeeld van een korte overdracht tijdens het werk

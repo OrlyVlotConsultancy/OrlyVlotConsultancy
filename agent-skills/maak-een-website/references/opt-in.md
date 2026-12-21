@@ -1,6 +1,6 @@
 # Opt-in en overdracht aan de mailskill
 
-De website bouwt de bezoekerservaring en houdt de openbare publicatie in de hand. De toekomstige mailskill beheert de leadmagnet, ontvangst- en verzendroute, een eventuele Google Sheet in een besloten omgeving, automatische e-mails, uitschrijfstatus en toegestane e-mailmeting. Gebruik dezelfde campagnecode en bewaar per omgeving de afgesproken overdracht. Websiteanalytics, verzendtoestemming en e-mailmeting hebben elk hun eigen bewijs en instellingen.
+De website bouwt de bezoekerservaring en houdt de openbare publicatie in de hand. [E-mail inrichten](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/tree/email-setup) beheert de leadmagnet, ontvangst- en verzendroute, een eventuele Google Sheet in een besloten omgeving, automatische e-mails, uitschrijfstatus en toegestane e-mailmeting. Gebruik één campagnecode en één ontvangstroute per omgeving. Leg vast wie de volgende handeling uitvoert en welk bewijs daarna nodig is. Lees het huidige contract terug vóór je een nieuwe opt-in of levering aanmaakt. Websiteanalytics, verzendtoestemming en e-mailmeting hebben elk hun eigen bewijs en instellingen.
 
 ## Autonome route
 
@@ -24,6 +24,10 @@ Bouw de afwezigheidskeuze als voorwaarde tijdens build of render. De [voorbeeldr
 - Gebruik voor een eigen opt-in een afgesproken HTTPS POST-route onder controle van de klant. Een publieke Google Sheet is geen ontvangstendpoint. Sheets-API, mailprovider en eventuele tokens blijven achter de server of in de mailingdienst. Aanvragen, herhalingen, misbruikbeperking en eventuele bevestiging worden daar behandeld. Gebruik voor eenvoudige projecten een geteste gehoste inschrijfpagina wanneer die dezelfde privacy- en kwaliteitsvoorwaarden haalt.
 - Geef pas een specifieke succesmelding na een bevestigde serverrespons. Laat de HTML POST ook zonder JavaScript functioneren met een servergegenereerde respons of terugkeerpagina. Een door de server bevestigd `202 accepted` betekent aanvraag ontvangen, geen inboxbezorging, marketingtoestemming of bevestigde inschrijving. Bij time-out meld je onzekerheid en laat je een veilige herhaalroute toe. Houd verzoekdubbelen in de ontvangende route idempotent.
 - Meet desgewenst `lead_magnet_request_accepted` pas na een eenduidige serverontvangst en geldige website-statistiekentoestemming. Tel dezelfde aanvraag één keer. Stuur naar GA4 uitsluitend een vaste campagnecode en een canonieke URL, geen e-mailadres, formuliervelden, meet- of bevestigingstoken of request-ID. De mailskill koppelt geautoriseerde operationele statussen en verwerking achter de server aan de campagne.
+
+## Samen uitvoeren
+
+Werk de website en de mailroute parallel af binnen de afgesproken scope. Bij een gecombineerde opdracht bundel je de ontbrekende eigenaarshandelingen voor beide skills. Deel één overzicht met campagnecode, omgeving, bewijs en open werk. Is de serverroute of testmail nog onbewezen, publiceer zo nodig de rest van de website en houd de opt-in uit de openbare uitvoer. De websiteskill doet de webpublicatie. De mailskill beheert de ontvangst en verzending.
 
 ## Overdracht terug
 
