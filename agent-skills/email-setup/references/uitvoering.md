@@ -14,10 +14,44 @@ Voer die proef dan uit. Is de bestaande maildienst onbekend en niet te achterhal
 
 ## Houd het doel vast
 
-- Bij een uitdrukkelijk verzoek zoals “stel dit in als doorlopend doel” gebruik je de doelfunctie van de omgeving als die beschikbaar en toegestaan is. Controleer eerst bestaande doelen. Hervat hetzelfde doel, vervang nooit een ander doel op eigen initiatief. Controleer de opgeslagen opdracht. Een plan of een tekst in het gesprek is geen geactiveerd doel.
+- Bij een uitdrukkelijk verzoek zoals “stel dit in als doorlopend doel” gebruik je de doelfunctie van de omgeving als die beschikbaar en toegestaan is. Controleer eerst bestaande doelen. Werk door aan hetzelfde actieve doel. Maak bij een time-out pas een nieuwe poging nadat je hebt gecontroleerd of het al bestaat. Vervang nooit een ander doel en respecteer pauzes. Controleer de opgeslagen opdracht. Een plan of een tekst in het gesprek is geen geactiveerd doel.
 - Beschrijf de beoogde werking, toetsen, kosten en grenzen. Bijvoorbeeld “De gids komt één keer aan, alleen bevestigde lezers krijgen de reeks en afmelden stopt de volgende mail. Bewijs dit met het afgesproken testadres, controleer de planner en draag de pauzeknop over. Geen extra kosten of verzending naar de lijst.” Pas dit toe op alle afgesproken stromen.
-- Geen doelfunctie of geen expliciet verzoek? Gebruik een uitvoerbaar plan en dezelfde controles. Maak geen terugkerende taak aan als vervanging. Beloof alleen achtergrondwerk als een echte uitvoerder aantoonbaar draait. Behandel een externe wachttijd als open werk, met eerstvolgende controle en verantwoordelijke.
-- Bij een harde blokkade leg je vast wat is geprobeerd en wat nodig is. Markeer het doel volgens de mogelijkheden van de omgeving als geblokkeerd of gepauzeerd. Markeer alleen voltooid met bewijs voor de volledige afgesproken uitkomst.
+- Zoek actief naar doelbeheer, ook in de lijst met nog te laden functies. Is een expliciete opdracht vereist en ontbreekt die bij een meerstapstraject, stel één keer een kant-en-klare doelzin voor, zoals “Stel de volledige inrichting en controle van de gidsreeks in als doorlopend doel binnen de afgesproken grenzen.” Laat de lopende uitvoering daarop niet wachten. Gebruik bij afwezigheid van doelbeheer of bij een conflicterend doel het plan en dezelfde controles. Maak geen terugkerende taak aan als vervanging. Beloof alleen achtergrondwerk als een echte uitvoerder aantoonbaar draait. Behandel een externe wachttijd als open werk, met eerstvolgende controle en verantwoordelijke.
+- Bij een harde blokkade leg je vast wat is geprobeerd en wat nodig is. Houd een geblokkeerde stap apart van de status van het hele doel. Volg de voorwaarden van de doelfunctie voor blokkades en hervatten. Pauzeer alleen op uitdrukkelijk verzoek. Markeer alleen voltooid met bewijs voor de volledige afgesproken uitkomst.
+
+## Regel de toegang zelf
+
+Een ontbrekende koppeling is een uit te voeren taak. Begin hiermee zodra je de betreffende dienst kent. Laat een ondernemer geen plugin zoeken of zelf bepalen welke rechten nodig zijn. Werk in deze volgorde en pas de stappen toe op de mogelijkheden van de omgeving.
+
+1. **Bepaal wat je werkelijk moet kunnen.** Noteer per noodzakelijke stap de dienst, juiste organisatie, concrete handeling, minimaal recht en de controle die de uitkomst bewijst. Scheid bijvoorbeeld een afzender bekijken, een concept opslaan, een test sturen en een reeks activeren. Vraag nu alleen wat de eerstvolgende werkzaamheden vrijmaakt. Houd rekening met een lange wachttijd bij een beheerder.
+2. **Zoek zelf naar bestaande toegang.** Inspecteer de beschikbare gereedschappen, inclusief gereedschappen die pas na zoeken zichtbaar zijn, de relevante actieve verbindingen en toegestane projectintegraties. Controleer wélke handeling ze aanbieden. Een plugin die alleen rapporten leest kan geen campagne opslaan. Een ontbrekende werkruimteverbinding sluit een persoonlijke verbinding niet uit. Zoek nooit naar losse sleutels of sessietokens.
+3. **Probeer de kleinste zinvolle controle.** Lees met de bedoelde verbinding de accountidentiteit en bijvoorbeeld de status van de afzender of een concept zonder ontvangers. Controleer de juiste bedrijfsomgeving vóór je schrijft. Vermijd het ophalen van klantlijsten. Leg vast wat bewezen is. Een leesactie bewijst geen schrijfrecht.
+4. **Herstel gericht.** Kies hieronder de passende route. Herstel een veilige, lokale configuratiefout zelf binnen opdracht. Gebruik een officiële verbindings- of herstelactie als die bestaat. Controleer eerst of er al een verzoek loopt. Zodra alleen de eigenaar verder kan, zet je de juiste dialoog of knop klaar. Vraag één concrete handeling met reden, effect en minimale toegang.
+5. **Controleer het herstel en voer de oorspronkelijke taak uit.** Ververs de beschikbare gereedschappen en controleer account, bevoegdheid en de werkelijke handeling opnieuw. Zoek vóór iedere herhaling naar een eerder opgeslagen resultaat. Bij toestemming voor concepten maak je het bedoelde inactieve concept één keer en lees je het terug. Ga direct verder met de volgende taak. Blijf bij een mislukte controle aan onafhankelijke onderdelen werken.
+
+| Bevinding | Wat je zelf doet |
+| --- | --- |
+| Geen geschikte koppeling zichtbaar | Zoek op dienstnaam in de officiële catalogus. Controleer aanbieder, benodigde functies en kosten. Is de koppeling nodig en geschikt, start dan de toegestane installatie of toon direct de officiële installatieknop. Gebruik een aanwezige geschikte verbinding eerst. |
+| Wel geïnstalleerd, geen verbinding of verlopen sessie | Controleer de actieve organisatie, verbindingsstatus en dienstmelding. Start de officiële verbindings- of herautorisatieroute. Laat de eigenaar zelf het juiste bedrijfsaccount kiezen en de tweede factor invullen. Verwijder de bestaande koppeling niet. |
+| Verkeerd account of project | Stop handelingen in die omgeving. Selecteer de aantoonbaar juiste bestaande verbinding binnen opdracht en controleer opnieuw. Is de keuze onzeker, laat de eigenaar alleen de organisatie bevestigen. |
+| Lezen lukt, schrijven geweigerd | Inspecteer de toegekende rechten van precies deze koppeling en wat de dienst voor deze actie vereist. Controleer ook rol, project, abonnement en beleid. Vraag gericht het ontbrekende recht als de koppeling de actie ondersteunt. Een nieuwe login lost een ontbrekende productfunctie niet op. |
+| Alleen beheerder kan dit vrijgeven | Controleer bestaande aanvragen. Bereid één verzoek voor met organisatie, doel, minimale rol, duur en reden. Dien het alleen in als dat is toegestaan en het versturen is opgedragen. Geef anders de eigenaar de exacte goedkeuringsstap of een korte doorstuurtekst. Vermijd dubbele aanvragen. |
+| Storing, limiet of time-out | Controleer status en eerdere poging. Respecteer de aangegeven wachttijd. Herhaal veilige leesacties begrensd. Controleer bij onzekere uitkomst eerst wat al is gebeurd. Vraag geen extra rechten voor een storing. |
+| Plugin mist de functie of kan niet worden gebruikt | Controleer een toegestane officiële beheerinterface, reeds ingerichte API of ondersteunde import. Gebruik binnen de opdracht de eerste werkbare route. Lever zo nodig een importklaar bestand en begeleid de eigenaar op het juiste scherm. Een weigering of beheerdersbeleid geldt ook voor andere routes. |
+
+### Gebruik de beschikbare bediening
+
+In ChatGPT of Codex volg je de aanwezige pluginbeheer-instructies. Gebruik waar beschikbaar de gereedschappen voor werkruimteverbindingen, specifieke apprechten bij diagnose, openstaande aanvragen en het zoeken en aanbieden van plugins. Controleer de functies vóór het aanbieden. Respecteer beperkingen op herhaalde suggesties. Een installatieknop tonen, een aanvraag indienen en werkende toegang verifiëren zijn drie verschillende uitkomsten. Gebruik op andere platforms de gelijkwaardige functies. Verzin geen knoppen of bevoegdheden.
+
+Herstel nooit op eigen initiatief door toegangsbeleid te versoepelen, algemene beheerrechten te vragen, alle toestemmingen aan te zetten, een plugin te verwijderen of sleutels te vervangen. Bij te ruime verplichte rechten leg je de gevolgen uit en zoek je een smallere route. Vraag alleen waar nodig een gerichte beslissing. Respecteer afwijzing en intrekking onmiddellijk.
+
+### Praat alleen over de stap die de klant nodig heeft
+
+Voorbeeld bij een dienst die apart toegang tot concepten biedt, als dit werkelijk zo is:
+
+> Ik kan je afzender bekijken. Om de welkomstmail klaar te zetten heb ik nog toestemming nodig om concepten op te slaan. Kies in het geopende venster ‘Concepten bewerken’ voor je zakelijke account. Je geeft daarmee geen toestemming om te versturen. Ik controleer daarna of je welkomstmail klaarstaat.
+
+Na “gelukt” controleer je de gewijzigde situatie zelf. Bij een nog open aanvraag geef je de stand, verantwoordelijke en eerstvolgende controle. Laat de eigenaar geen foutcodes ontcijferen en vraag geen bewijs dat je zelf kunt ophalen.
 
 ## Bouw en controleer steeds verder
 
@@ -30,6 +64,7 @@ Voer die proef dan uit. Is de bestaande maildienst onbekend en niet te achterhal
 Project en doel | afgesproken bereik | klaar wanneer
 Akkoord en grenzen | bron en datum | nog nodig
 Stroom | status | gecontroleerd bewijs en tijd | herstel
+Doelstatus | dienst en taak | toegang getest | herstel of aanvraag | controle na herstel
 Open stap | blokkade | wie doet wat | controle daarna
 ```
 

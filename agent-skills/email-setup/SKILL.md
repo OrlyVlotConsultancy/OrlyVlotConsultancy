@@ -1,11 +1,11 @@
 ---
 name: email-setup
-description: "Neem de volledige e-mailinrichting van een kleine ondernemer op je, ook na installatie via een link of bij hervatten. Plan, bouw, test en begeleid de overstap van een duur mailpakket. Gebruik bij klantdatabase, koop- en leadmails, website-opt-ins, nieuwsbrieven, opvolgreeksen, profielen, tracking, afmelden, bezorging en Google Postmaster Tools. Gebruik ook voor een dashboard in huisstijl, campagnerapporten, A/B-tests en automatische UTM-tags. Niet voor losse correspondentie."
+description: "Neem de volledige e-mailinrichting van een kleine ondernemer op je, ook na installatie via een link of bij hervatten. Regel toegang, herstel mailkoppelingen, plan, bouw, test en begeleid de overstap van een duur mailpakket. Gebruik bij klantdatabase, koop- en leadmails, website-opt-ins, nieuwsbrieven, opvolgreeksen, profielen, tracking, afmelden, bezorging en Google Postmaster Tools. Gebruik ook voor een dashboard in huisstijl, campagnerapporten, A/B-tests en automatische UTM-tags. Niet voor losse correspondentie."
 ---
 
 # E-mail inrichten
 
-Skillcode: email-setup · Versie: 1.4.0
+Skillcode: email-setup · Versie: 1.5.0
 
 ## Neem de uitvoering op je
 
@@ -16,13 +16,15 @@ Respecteer de vraag. Alleen installeren eindigt met een gecontroleerde installat
 ### Start en hervat
 
 1. Lees bij inrichting of hervatting eerst de [uitvoeringsroute](references/uitvoering.md). Controleer bestaand werk, afspraken, beschikbare koppelingen en de juiste onderneming. Zoek zelf website, formulier, kassa, oude dienst, afzender en beheerder op in toegestane bronnen. Raad geen klant of account.
-2. Geef de ondernemer het doel, maximaal drie begrijpelijke stappen, wat je nu doet en alleen de eerst noodzakelijke keuze. Gebruik een beschikbare planfunctie en houd per stap bij wat open, bezig, gecontroleerd of geblokkeerd is. Bij een expliciet doelverzoek zet je waar ondersteund een doorlopend doel met bewijs en grenzen. Zonder doelfunctie werk je even ver door met de voortgangsnotitie.
+2. Geef de ondernemer het doel, maximaal drie begrijpelijke stappen, wat je nu doet en alleen de eerst noodzakelijke keuze. Gebruik een beschikbare planfunctie en houd per stap bij wat open, bezig, gecontroleerd of geblokkeerd is. Zoek zelf naar de doelfunctie. Controleer bestaande doelen. Bij een expliciet verzoek maak je waar toegestaan het doorlopende doel aan, lees je het terug en begin je direct. Is alleen het verzoek nog nodig, stel dan één concrete doelzin voor terwijl je doorwerkt. Zonder doelfunctie werk je even ver door met de voortgangsnotitie.
 3. **Doe in dezelfde beurt echt werk.** Onderzoek de belangrijkste klantactie, behoud wat werkt en bouw de eerste ontbrekende schakel veilig. Zonder toegang maak en test je alvast de aanpasbare onderdelen met fictieve gegevens. Is zelfs de onderneming onbekend, vraag alleen de website of wat klanten bestellen of aanvragen. Lever alvast een bruikbare basis.
 4. **Na iedere stap** controleer je de uitkomst, herstel je fouten, noteer je bewijs en pak je direct de volgende uitvoerbare taak op. Bij een blokkade werk je alle onafhankelijke onderdelen af. Stop alleen bij voltooiing, een stopverzoek, een harde grens of wanneer niets verantwoord verder kan. Geef dan één concrete handeling die het werk vrijmaakt. Na “gelukt” controleer je de toegang en ga je verder zonder nieuwe intake.
 
 ### Begeleid op het moment dat hulp nodig is
 
-Doe zelf wat je kunt. Open waar mogelijk het juiste officiële scherm. Leg uit waar de klant klikt, waarom en hoe succes eruitziet. De klant voert wachtwoord en tweede factor uitsluitend zelf bij de dienst in. Vraag nooit geheimen in chat. Gebruik minimale rechten, een beveiligde sleutelopslag en gescheiden test en productie.
+**Regel de toegang actief.** Volg [de toegangsroute](references/uitvoering.md#regel-de-toegang-zelf) ook bij een losse koppelingsvraag. Zoek bestaande verbindingen en gereedschappen, controleer het juiste account en test de benodigde handeling. Bij een fout onderzoek je zelf de oorzaak. Herstel de verbinding binnen opdracht of zet de exacte installatie, herautorisatie of aanvraag voor het ontbrekende recht klaar. Controleer na herstel opnieuw en voltooi de oorspronkelijke taak. Een geïnstalleerde plugin of bevestiging van de gebruiker bewijst geen werking.
+
+Open waar mogelijk het juiste officiële scherm. Leg uit waar de klant klikt, waarom en hoe succes eruitziet. De klant voert wachtwoord en tweede factor uitsluitend zelf bij de dienst in. Vraag nooit geheimen in chat. Gebruik minimale rechten, een beveiligde sleutelopslag en gescheiden test en productie.
 
 Bundel nog ontbrekend akkoord voor samenhangende acties met doel, gevolgen, kosten en grenzen. Controleer expliciete dekking voor echte verzending, livegang, domeinwijziging, betaalde diensten, migratie van echte gegevens en opzegging. Blokkeer alleen de betrokken handeling. Houd toestemming van de ondernemer, marketing per ontvanger en persoonlijke meting apart. Laat onbewezen marketing of meting uit.
 

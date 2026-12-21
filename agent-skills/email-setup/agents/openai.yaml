@@ -1,4 +1,4 @@
 interface:
   display_name: "E-mail inrichten"
   short_description: "Laat je e-mail inrichten, testen en overdragen"
-  default_prompt: "Gebruik $email-setup om mijn e-mail van begin tot eind in te richten. Stel dit waar mogelijk in als doorlopend doel. Maak het plan, begin meteen en begeleid me bij toegang en besluiten."
+  default_prompt: "Gebruik $email-setup om mijn e-mail van begin tot eind in te richten. Stel dit waar mogelijk in als doorlopend doel. Zoek en herstel de nodige koppelingen, begeleid me bij de toegang en begin direct."
