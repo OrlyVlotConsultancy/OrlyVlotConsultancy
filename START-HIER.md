@@ -4,7 +4,7 @@ Geef je AI-agent deze opdracht, inclusief de link. Je website invullen is genoeg
 
 > Installeer en gebruik E-mail inrichten via https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/email-setup/START-HIER.md voor [mijn website]. Stel dit waar mogelijk in als doorlopend doel. Regel mijn e-mail van begin tot eind. Zoek en herstel de benodigde koppelingen en begeleid me bij het verlenen van toegang. Je mag mijn instellingen bekijken, concepten maken en zonder extra kosten met fictieve gegevens testen. Begin direct.
 
-Je agent controleert wat al werkt, bouwt de ontbrekende onderdelen en test de uitkomst. Log uitsluitend zelf in bij je eigen diensten. Deel nooit wachtwoorden of codes in de chat.
+Je agent controleert wat al werkt, bouwt de eerste ontbrekende schakel alvast en regelt daarna de benodigde toegang. Bij een formulier of leadmagnet stemt de agent de website en de e-mail op één campagne af. Log uitsluitend zelf in bij je eigen diensten. Deel nooit wachtwoorden of codes in de chat.
 
 ## Voor de agent die deze opdracht krijgt
 

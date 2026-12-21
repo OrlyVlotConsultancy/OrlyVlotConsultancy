@@ -1,7 +1,7 @@
 E-MAIL INRICHTEN | Voor een AI met of zonder bestandstoegang
 
 Voor de ondernemer
-Voeg dit bestand toe aan de chat en geef deze opdracht met je eigen website.
+Geef je agent de openbare link of voeg dit bestand toe aan de chat en noem je website.
 
 Gebruik E-mail inrichten uit dit bestand voor [mijn website]. Stel dit waar mogelijk in als doorlopend doel. Regel mijn e-mail van begin tot eind. Zoek en herstel de benodigde koppelingen en begeleid me bij het verlenen van toegang. Je mag mijn instellingen bekijken, concepten maken en zonder extra kosten met fictieve gegevens testen. Begin direct.
 
@@ -18,7 +18,7 @@ description: "Neem de volledige e-mailinrichting van een kleine ondernemer op je
 
 # E-mail inrichten
 
-Skillcode: email-setup · Versie: 1.5.0
+Skillcode: email-setup · Versie: 1.6.0
 
 ## Neem de uitvoering op je
 
@@ -28,8 +28,10 @@ Respecteer de vraag. Alleen installeren eindigt met een gecontroleerde installat
 
 ### Start en hervat
 
+Bij een officiële link met een uitvoeropdracht lees je de skill zelf. Gebruik de volledige browsertekst als installatie niet kan. Controleer de ZIP tegen het versiebestand als je installeert. Vraag pas bij een echte leesblokkade om één upload. Meld kort wat je nu kunt uitvoeren.
+
 1. Lees bij inrichting of hervatting eerst de [uitvoeringsroute](references/uitvoering.md). Controleer bestaand werk, afspraken, beschikbare koppelingen en de juiste onderneming. Zoek zelf website, formulier, kassa, oude dienst, afzender en beheerder op in toegestane bronnen. Raad geen klant of account.
-2. Geef de ondernemer het doel, maximaal drie begrijpelijke stappen, wat je nu doet en alleen de eerst noodzakelijke keuze. Gebruik een beschikbare planfunctie en houd per stap bij wat open, bezig, gecontroleerd of geblokkeerd is. Zoek zelf naar de doelfunctie. Controleer bestaande doelen. Bij een expliciet verzoek maak je waar toegestaan het doorlopende doel aan, lees je het terug en begin je direct. Is alleen het verzoek nog nodig, stel dan één concrete doelzin voor terwijl je doorwerkt. Zonder doelfunctie werk je even ver door met de voortgangsnotitie.
+2. Geef de ondernemer het doel, maximaal drie begrijpelijke stappen, wat je nu doet en alleen de eerst noodzakelijke keuze. Gebruik een beschikbare planfunctie en houd per stap bij wat open, bezig, gecontroleerd of geblokkeerd is. Zoek zelf naar de doelfunctie. Controleer bestaande doelen. Maak een doorlopend doel op verzoek als het platform dit toelaat. Controleer of het past bij de bestaande opdracht en lees het terug. Blijf doorwerken met je uitvoerplan als het doel nog niet actief is. Zonder doelfunctie werk je even ver door met de voortgangsnotitie.
 3. **Doe in dezelfde beurt echt werk.** Onderzoek de belangrijkste klantactie, behoud wat werkt en bouw de eerste ontbrekende schakel veilig. Zonder toegang maak en test je alvast de aanpasbare onderdelen met fictieve gegevens. Is zelfs de onderneming onbekend, vraag alleen de website of wat klanten bestellen of aanvragen. Lever alvast een bruikbare basis.
 4. **Na iedere stap** controleer je de uitkomst, herstel je fouten, noteer je bewijs en pak je direct de volgende uitvoerbare taak op. Bij een blokkade werk je alle onafhankelijke onderdelen af. Stop alleen bij voltooiing, een stopverzoek, een harde grens of wanneer niets verantwoord verder kan. Geef dan één concrete handeling die het werk vrijmaakt. Na “gelukt” controleer je de toegang en ga je verder zonder nieuwe intake.
 
@@ -47,7 +49,7 @@ Loop bij volledige inrichting alle punten langs. Bouw wat nodig is, controleer b
 
 1. [Keuze en overstap](references/keuze.md). Inventariseer actieve stromen, landen, volumes, piekdag en kosten. Kies zelf de lichtste beheerbare oplossing. Controleer voorwaarden, limieten en toepasselijke regels bij de bron. Bereken maandlasten en onderhoud. Zorg dat opslag, planner en verzending zonder open chat werken.
 2. [Klantgegevens en uitvoering](references/gegevens.md). Richt register, voorkeuren, profielen, uitsluitingen en betrouwbare verwerking in. Bij een eigen backend gebruik je het [SQL-startschema](assets/start.sql).
-3. [Klantreizen en bediening](references/reizen.md). Maak alle benodigde berichten, triggers, wachttijden, instroom en stopregels voor aankoop, lead, opvolging en nieuwsbrief. Koppel bij een formulier of scan de [leadmagnet](references/website.md) met **Maak een website**. Bouw en test de mailkant ook als de website elders wordt gemaakt.
+3. [Klantreizen en bediening](references/reizen.md). Maak alle benodigde berichten, triggers, wachttijden, instroom en stopregels voor aankoop, lead, opvolging en nieuwsbrief. Koppel bij een formulier of scan de [leadmagnet](references/website.md) aan **Maak een website** via één campagnecode. Bouw en test de mailkant alvast wanneer de website wacht.
 4. [Aflevering en meten](references/bezorging.md). Controleer afzender, antwoordmailbox, SPF, DKIM, DMARC, Google Postmaster Tools, klachten, afmelding en tracking vóór livegang.
 5. [Dashboard en optimalisatie](references/optimalisatie.md). Verzorg zelf UTM-tags op geschikte links in elke marketingmail. Controleer bij inrichting, planning en rapportage het volume per campagne of reeksstap. Stel vanaf 200 unieke inzetbare ontvangers een concrete A/B-test voor, zeker bij terugkerend bereik. Richt deze binnen de opdracht in. Verbeter eerst opens, dan klikken, dan verkoop. De grens bewijst geen winnaar. Bij rapportvragen lever je direct een visueel dashboard in huisstijl met bron, peildatum en eerstvolgende verbetering. Label fictieve cijfers als demo.
 6. [Proeven en overstap](references/keuze.md#proeven-en-overstap). Bewijs per stroom registratie, juiste ontvangst, stoppen, herstel en werking na activering. Controleer een onzekere verzending via de bestaande poging. Toon waar de ondernemer een contact vindt, nieuws verstuurt, pauzeert, exporteert en fouten, afmeldingen en antwoorden ziet. Lever de bron, maandlasten, herstelroute en het resterende werk met bewijs.
@@ -58,10 +60,13 @@ Controleer bij start één keer [de openbare versie](https://raw.githubuserconte
 
 Gebruik automatisch de geladen skillcode en versie bij feedback. Volg bij praktijktests vanaf de start de [feedbackgids](references/feedback.md). Werk het rapport bij na eerste bewezen livegang, substantieel probleem, blokkade en afsluiting. Zoek ook buiten tests bij substantiële problemen naar eerdere meldingen en geteste oplossingen. Verstuur alleen binnen de afgesproken feedbackroute. Gewoon gebruik verstuurt geen rapport. Publiceer nooit automatisch op GitHub.
 
-
 ===== references/uitvoering.md =====
 
 # Van eerste opdracht tot werkende e-mail
+
+## Start vanuit de openbare link
+
+Wanneer de ondernemer de officiële link en de opdracht geeft, open je zelf de downloadgids en daarna de volledige instructies. Controleer een installatiepakket tegen het openbare manifest van dezelfde versie. Werk bij een platformbeperking alvast met de gelezen instructies en beschikbare tools. Begin met één klantstroom die nu al veilig getest kan worden en geef het eerste resultaat terug. Voeg bestaande bevestigingen en ontbrekende rechten per dienst samen.
 
 ## Begin bij de klant
 
@@ -164,7 +169,6 @@ Gebruik per relevante stroom afzonderlijke bewijzen. Sla geen stap stilzwijgend 
 
 Een actieve reeks zonder waargenomen uitkomst heet “actief, controle open”. Verzin geen klantactiviteit om die stap af te sluiten. Ontbreekt een echte gebeurtenis, meld wat nog gemeten moet worden en hoe. Eindig met wat de eigenaar nu kan, het bewijs en hooguit de eerstvolgende noodzakelijke handeling. Bij een onderbreking geef je een korte hervatzin zonder gevoelige gegevens.
 
-
 ===== references/bezorging.md =====
 
 # Verzenden, afmelden en meten
@@ -253,7 +257,7 @@ Gebruik `test` alleen voor een praktijktest, `afspraak` voor toestemming voor de
 
 ## Samen een oplossing bespreken
 
-Gebruik bij een bestaande openbare melding één GitHub-issue per probleem. Geef de gebruiker de link naar de relevante discussie. Is er nog geen vergelijkbare melding, bied dan [een leeg openbaar concept met skill en versie](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bemail-setup%5D+&body=Skill%3A+email-setup%0AVersie%3A+1.5.0%0A%0ABeschrijf+hieronder+alleen+een+openbaar+technisch+voorbeeld.+Laat+klantgegevens%2C+priv%C3%A9links+en+toegangscodes+weg.%0A%0AProbleemcode+en+stap%3A%0AWat+verwachtte+je%3F%0AWat+gebeurde+er%3F%0AHoe+is+het+met+fictieve+gegevens+te+herhalen%3F%0AWat+heb+je+al+geprobeerd%3F) aan. Een publiek bericht of een reactie vereist een afzonderlijke expliciete publicatieopdracht. Plaats nooit het privérapport of de uitnodiging op GitHub. Laat de gebruiker zelf beslissen of die de openbare thread wil volgen. De privé-inbox stuurt geen antwoord terug naar de tester.
+Gebruik bij een bestaande openbare melding één GitHub-issue per probleem. Geef de gebruiker de link naar de relevante discussie. Is er nog geen vergelijkbare melding, bied dan [een leeg openbaar concept met skill en versie](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bemail-setup%5D+&body=Skill%3A+email-setup%0AVersie%3A+1.6.0%0A%0ABeschrijf+hieronder+alleen+een+openbaar+technisch+voorbeeld.+Laat+klantgegevens%2C+priv%C3%A9links+en+toegangscodes+weg.%0A%0AProbleemcode+en+stap%3A%0AWat+verwachtte+je%3F%0AWat+gebeurde+er%3F%0AHoe+is+het+met+fictieve+gegevens+te+herhalen%3F%0AWat+heb+je+al+geprobeerd%3F) aan. Een publiek bericht of een reactie vereist een afzonderlijke expliciete publicatieopdracht. Plaats nooit het privérapport of de uitnodiging op GitHub. Laat de gebruiker zelf beslissen of die de openbare thread wil volgen. De privé-inbox stuurt geen antwoord terug naar de tester.
 
 Voor de bevoegde beheerder van de inbox: vergelijk bij evaluatie ook andere eigen tests met dezelfde probleemcode. Tel unieke uitnodigingen per skill en versie en sluit ontvangstproeven uit. Een test is geen bewezen unieke persoon. Controleer open en herstelde gevallen op overeenkomst. Antwoord bij een publieke melding met de relevante versie, korte herstelstappen, hoe iemand kan verifiëren dat het werkt en eventueel de release met de reparatie. Vermeld geen klantcontext. Laat de melder het resultaat bevestigen en sluit af na verificatie.
 
@@ -272,7 +276,7 @@ Begin met revisie 1, in-uitvoering en echte tellingen. Wijzig bij nieuwe inhoud 
 ```json
 {
   "skill": "email-setup",
-  "skillversie": "1.5.0",
+  "skillversie": "1.6.0",
   "platform": "Codex",
   "fase": "proef",
   "uitkomst": "afgerond",
@@ -298,7 +302,6 @@ Begin met revisie 1, in-uitvoering en echte tellingen. Wijzig bij nieuwe inhoud 
 ## Verwerken door de beheerder
 
 Groepeer ontvangen lessen op versie, fase en oorzaak. Geef voorrang aan verkeerde ontvangers, verlies van afmeldingen en dubbele verzending. Reproduceer met fictieve gegevens. Onderscheid incident, ontbrekende instructie en platformbeperking. Maak bij een aantoonbaar terugkerend probleem of ernstig risico een gerichte wijziging met een proef die eerst faalt en daarna slaagt. Verander klantomgevingen nooit vanuit een feedbackrapport.
-
 
 ===== references/gegevens.md =====
 
@@ -489,7 +492,7 @@ Meet per doel. Levering gebruikt ontvangen proeven en gemelde fouten. De reeks g
 
 # Overdracht aan Maak een website
 
-De website verzorgt plaatsing, tekstweergave, toegankelijkheid, formulier, fout- en succesweergave, terugkeerpagina, websiteanalytics en openbare build. E-mail inrichten beheert de toegezegde inhoud en versie, ontvangstroute, validatie, opslag, leveringsmail, eventuele bevestiging, opvolging, afmelden en mailmeting. Spreek één campagnecode en één eigenaar voor de serverroute af. Maak geen tweede formulier of dubbele leveringsmail.
+De website verzorgt plaatsing, tekstweergave, toegankelijkheid, formulier, fout- en succesweergave, terugkeerpagina, websiteanalytics en openbare build. E-mail inrichten beheert de toegezegde inhoud en versie, ontvangstroute, validatie, opslag, leveringsmail, eventuele bevestiging, opvolging, afmelden en mailmeting. Spreek één campagnecode en één eigenaar voor de serverroute af. Lees het huidige contract en het aanwezige formulier terug vóór je iets aanmaakt. Geef de andere skill de eerstvolgende handeling, precieze afhankelijkheid en het bewijs dat al is gecontroleerd. Gebruik bij een gecombineerde opdracht één gebundelde toegangsronde. Wacht bij ontbrekende webtoegang alleen met de koppeling en werk de mailstroom alvast af met fictieve gegevens.
 
 Lees waar beschikbaar de [opt-in-gids van Maak een website](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/blob/maak-een-website/agent-skills/maak-een-website/references/opt-in.md) en vergelijk het actuele schema met de [meegeleverde versie 1](../assets/opt-in.schema.json). Bij verschil stem je beide implementaties af vóór activering. Bij een los draaiende website-AI geef je de overdracht en onderstaande opdracht mee. Werk bij een bestaande site volgens de lokale publicatieafspraken.
 
@@ -501,7 +504,6 @@ Lees waar beschikbaar de [opt-in-gids van Maak een website](https://github.com/O
 6. Start in `draft`. Zet pas op `ready` na gekoppeld serverbewijs en werkelijk ontvangen geautoriseerde proef. Alleen de websitepublicatie zet de overeengekomen versie op `live` met geverifieerde productiehost, testEvidenceRef, publishEvidenceRef en concrete publicatieopdracht. Controleer live formulier en koppeling. Ontbrekend, draft, paused en ready blijven volledig buiten productie, inclusief scripts, ankers en sitemap. Bij pauze sluit je ook de ontvangstroute voor nieuwe aanvragen. Laat oude afmeldlinks werken. Wijzigingen aan doel, host, endpoint, belofte of keuze krijgen een nieuwe conceptproef.
 
 Controleer de vorm offline met `python scripts/proef.py pad/opt-in.json --origin https://voorbeeld.nl`. Dit controleert geen bevoegdheid, werkelijke ontvangst of inhoud van bewijsreferenties.
-
 
 ===== assets/dashboard.html =====
 
