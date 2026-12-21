@@ -1,6 +1,6 @@
 # Projectoverzicht voor overdracht
 
-- **Doel en doelgroep** · eindresultaat en vereiste bewijsstukken
+- **Doel en doelgroep** · toetsbaar eindresultaat, vereiste bewijsstukken en doelstatus. Noteer per planstap de eigenaar, status, bewijs, afhankelijkheid en eerstvolgende handeling.
 - **Huidige fase en mijlpalen** · fase 1 ontwerp gezien en akkoord, fase 2 toegang en publicatieafspraak vastgelegd, fase 3 live en geverifieerd. Leg per overgang het bewijs of de expliciete uitzondering vast.
 - **Toegangsronde** · per dienst account- of projectnaam, beschikbare rechten, handeling voor eigenaar of verificatie na livegang
 - **Eindstatus** · ontwerp, uitvoering, publicatie open, proef bereikbaar, live met verificatie open of afgerond met bewijs

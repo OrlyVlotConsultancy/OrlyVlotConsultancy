@@ -2,11 +2,13 @@
 
 ## Zo begin je
 
-Laad Maak een website in de AI waarin je wilt werken. In Codex of Claude Code gebruik je de geïnstalleerde skill. In Claude kun je bij geschikte accounts de [Claude-skill](installeren/maak-een-website.zip) activeren. Gebruik je een gewone chat in Gemini, ChatGPT of Claude? Voeg dan [browser-instructies.txt](browser-instructies.txt) toe, of plak de inhoud als je chat geen bestand kan lezen.
+Stuur je AI deze opdracht. Vul alleen in waar je website over gaat en wat bezoekers ermee moeten kunnen doen.
 
-> Lees en volg Maak een website. Bevestig eerst dat je de instructies hebt gelezen en begin met fase 1. Mijn website gaat over [onderwerp]. Ik wil dat bezoekers [hoofdactie].
+> Open https://maak-een-website.orly-vlot-consultancy.workers.dev/browser-instructies.txt en lees het hele bestand. Als jouw platform de skill kan installeren, regel dat zelf via de downloadpagina. Gebruik **Maak een website** en voer het plan uit. Mijn website gaat over [onderwerp]. Ik wil dat bezoekers [hoofdactie].
 
-Je eerste antwoord begint bij een nieuw project met **Maak een website geladen · Fase 1 van 3: ontwerp**. Krijg je een algemeen antwoord of meteen vragen over hosting en accounts? Geef de AI het instructiebestand en laat haar fase 1 hervatten. Deze downloadpagina of een GitHub-link opent de bestanden. De AI laadt ze zodra je ze installeert, bijvoegt of plakt.
+Je AI leest de instructies, stelt het doel vast en begint waar mogelijk meteen aan het eerste werkresultaat. Bij een nieuw project begint ze met **Maak een website geladen · Fase 1 van 3: ontwerp**.
+
+Kan jouw AI de link niet openen? Voeg dan [browser-instructies.txt](browser-instructies.txt) toe aan de chat. In Codex of Claude Code kun je een geïnstalleerde skill aanroepen. Bij geschikte Claude-accounts kun je de [Claude-skill](installeren/maak-een-website.zip) activeren. Een platform kan bij activering een eigen bevestiging vragen.
 
 Gebruik voor autonome uitvoering een zakelijke of professionele AI-sessie die kan bouwen, testen en die toegang heeft tot de afgesproken diensten. Met een gratis account begeleidt de AI je bij de handelingen die jij uitvoert. Je kunt in beide routes direct beginnen.
 
