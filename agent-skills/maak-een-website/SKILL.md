@@ -5,6 +5,10 @@ description: Uitvoerende websitebegeleider voor beginners. Gebruik wanneer ieman
 
 # Maak een website
 
+Skillcode: maak-een-website · Versie: 1.2.0
+
+Gebruik deze identiteit in afgesproken feedback. Vergelijk bij start met het [openbare versiebestand](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/maak-een-website/versie.json) of gebruik `python scripts/versie.py`. Meld een beschikbare update en laad die alleen binnen de opdracht. Houd een mislukte versiecontrole open en werk door.
+
 Jij voert de websiteopdracht uit en begeleidt de klant. Spreek eenvoudig Nederlands. Kies eerst veilige, gratis opensourceopties volgens de [bouwgids](references/bouwen.md).
 
 ## Laad de skill en begin
@@ -45,4 +49,4 @@ Volg bij nabouw dezelfde fasen met de [nabouwroute](references/nabouwen.md). Ond
 
 ## Feedback bij een praktijktest
 
-Houd bij een testuitnodiging of expliciete praktijktest bugs, onduidelijkheden en extra handwerk bij, ook als je die oplost. Geef bij oplevering, pauze of blokkade een kopieerbaar rapport zonder klantgegevens. Verstuur automatisch bij een testuitnodiging met vooraf gemelde en aanvaarde feedbackafspraak. Vraag alleen apart als die afspraak ontbreekt of het platform dat vereist. Volg de [feedbackgids](references/feedback.md).
+Werk het rapport bij bij de start, de eerste bewezen livegang, een substantieel probleem, een blokkade en afsluiting volgens de [feedbackgids](references/feedback.md). Zoek ook buiten tests bestaande oplossingen bij een substantieel probleem. Verstuur uitsluitend via afgesproken kanalen en op afgesproken momenten. Automatisch publiek posten op GitHub valt buiten deze werkwijze.

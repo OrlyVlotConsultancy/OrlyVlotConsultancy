@@ -26,7 +26,7 @@ Je mag altijd afwijken van deze route. Kan je AI geen bestand openen, plak dan d
 
 Voeg bij de eerste praktijktest deze zin toe aan je websiteopdracht:
 
-> Dit is een praktijktest van Maak een website. Houd tijdens het bouwen feedback bij voor Orly en geef me bij oplevering of als je vastloopt een kort, kopieerbaar rapport.
+> Dit is een praktijktest van Maak een website. Houd tijdens het bouwen feedback bij voor Orly en geef me bij de eerste livegang, substantiële problemen, blokkades en afsluiting een kort, kopieerbaar rapport.
 
 Je AI verzamelt de bevindingen tijdens het werk en meldt ook problemen die ze zelf heeft opgelost. Heb je een testuitnodiging gekregen, gebruik dan de bijbehorende starttekst. Die vermeldt dat de AI je technische rapport rechtstreeks naar de privé-inbox van Journey Consultancy stuurt. Je kunt in je opdracht aangeven dat je dit wilt overslaan. De AI meldt het rapportnummer zodra de ontvangst bevestigd is.
 
@@ -61,3 +61,17 @@ Kopieer de hele uitgepakte map `agent-skills/maak-een-website` naar de aangegeve
 | Gemini CLI | `.agents/skills/maak-een-website/` of `.gemini/skills/maak-een-website/`. [Gemini CLI Agent Skills](https://geminicli.com/docs/cli/skills/) |
 
 Open de AI vanuit dat project en vraag om ‘Maak een website’ te gebruiken. De mogelijkheden hangen af van je sessie, abonnement en accounttoegang. Zie `TESTSTATUS.md` voor de gemeten uitkomsten van deze versie.
+
+## Versie en updates
+
+Bij een praktijktest voegt de AI de skillcode en de geladen versie toe aan het rapport. Een updatecontrole raadpleegt alleen het openbare [versiebestand](versie.json). Hierbij gaan geen rapportvelden of klantgegevens mee. Voer vanuit de skillmap `python scripts/versie.py` uit om zelf te vergelijken, of gebruik `--lokaal` zonder internet. Bij een update laad je de nieuwe skill of vervang je de instructies en kennisbestanden samen. Bij eerder gedownloade exemplaren zonder deze controle is eerst eenmalig de nieuwe versie nodig.
+
+Wijzig bij een release de versie in SKILL.md, het feedbackvoorbeeld, de instructies en de eventuele pluginmanifesten samen. Bouw de ZIP opnieuw, bereken de SHA-256 van de uiteindelijke ZIP en publiceer die in versie.json in dezelfde commit.
+
+## Is je probleem al opgelost?
+
+[Zoek in open en gesloten meldingen](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues?q=is%3Aissue+%22maak-een-website%22). Bekijk ook de reacties. Zie je hetzelfde probleem, reageer dan bij de bestaande melding met je versie en wat je al hebt geprobeerd. Een beheerder kan daar de oplossing plaatsen. Volg de melding op GitHub om reacties te ontvangen.
+
+[Nieuwe openbare melding voorbereiden](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bmaak-een-website%5D+&body=Skill%3A+maak-een-website%0AVersie%3A+1.2.0%0A%0ABeschrijf+hieronder+alleen+een+openbaar+technisch+voorbeeld.+Laat+klantgegevens%2C+priv%C3%A9links+en+toegangscodes+weg.%0A%0AProbleemcode+en+stap%3A%0AWat+verwachtte+je%3F%0AWat+gebeurde+er%3F%0AHoe+is+het+met+fictieve+gegevens+te+herhalen%3F%0AWat+heb+je+al+geprobeerd%3F). Controleer je tekst vóór je die plaatst. Deel alleen een algemeen voorbeeld. Iedereen kan dit lezen. Houd privérapporten, codes, klantgegevens en interne links buiten GitHub.
+
+Tijdens een afgesproken praktijktest houdt de AI één rapport bij. Bij de start, eerste gecontroleerde livegang, een substantieel probleem, blokkade en afsluiting werkt ze de stand bij. Rechtstreeks verzenden naar de privé-inbox gebeurt alleen met een passende afspraak en eigen uitnodiging. Ook een gemeld privéprobleem verschijnt nooit automatisch op GitHub.
