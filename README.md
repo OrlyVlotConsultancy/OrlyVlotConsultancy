@@ -23,7 +23,7 @@ Eerst het probleem en de mensen begrijpen. Dan een werkbare oplossing bouwen, co
 [Website](https://orlyvlot.nl/) · [LinkedIn](https://www.linkedin.com/in/orlyvlot/) · [GitHub-organisatie](https://github.com/JourneyConsultancy)
 
 <!-- local-coding-usage:start -->
-**Automatische bijwerking niet afgerond op 2026-12-22T06:00:23+00:00. De badge kan een eerdere geregistreerde stand tonen.**
+**Automatische bijwerking niet afgerond op 2026-12-22T07:00:24+00:00. De badge kan een eerdere geregistreerde stand tonen.**
 
 ## AI-gebruik uit lokale codinglogs
 
