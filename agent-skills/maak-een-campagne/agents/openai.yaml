@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maak een campagne"
+  short_description: "Van propositie naar pagina, e-mails en meetplan"
+  default_prompt: "Gebruik $maak-een-campagne voor mijn campagnebrief, salespage en e-mailreeks."
