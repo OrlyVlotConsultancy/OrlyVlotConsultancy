@@ -1,7 +1,7 @@
 {
   "name": "maak-een-campagne",
-  "version": "1.1.0",
-  "sha256": "b200751d38d84552e3d072a48f8ec9244d58981c96ae25b0a5f3140a6794d001",
+  "version": "1.2.0",
+  "sha256": "8bb1b1d0a86ac3fa5515485aa1e165f4978cbb3fb6fab2b776a79d35cc928243",
   "download": "https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/maak-een-campagne/installeren/maak-een-campagne.zip",
   "feedback": "https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues?q=is%3Aissue+%22maak-een-campagne%22"
 }

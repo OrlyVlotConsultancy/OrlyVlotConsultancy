@@ -2,6 +2,18 @@
 
 Gebruik bij voorbeelden van direct-responsecampagnes eerst herkenbare, door de marketeer gedragen aanbiedingen. De persoonsselectie vult de brede benchmark van 100 pagina’s aan met 45 bronnen bij 39 marketeers. Daaronder vallen de vier primaire voorbeelden hieronder, 25 geselecteerde marketing- en merkleiders en aanvullende directe verkopers. Een nieuwsbriefopt-in, profiel, partnerpagina of uitgeverspagina krijgt zijn eigen label. De waargenomen opbouw zegt niets over het conversie-effect.
 
+## Wat de vergelijking van 100 pagina’s oplevert
+
+De analyse van 27 december 2026 omvatte 35 aanbieders. Bij 87 pagina’s was opnieuw uitgelezen paginatekst beschikbaar, bij 12 aanvullende webfragmenten en bij één een eerdere opname. Gebruik de tellingen als aanleiding om iets te onderzoeken. De selectie is doelgericht en bevat herhaalde templates. Een gemist signaal kan buiten de zichtbare tekst zitten.
+
+- **Training.** Bij 21 van 22 trainingen was expertise herkenbaar. Bij 14 stond daarnaast een ervaring of beoordeling. Laat de maker één relevante beslissing voordoen en laat waar beschikbaar een deelnemer de toepassing beschrijven. Een nuttige proef is een lesfragment naast het leerpad. Vergelijk [MiniMBA](https://minimba.com/courses/brand-management) en [IMU](https://imu.nl/online-marketing-cursus/).
+- **Software.** Bij 26 van 29 pagina’s was gebruik of een ervaring zichtbaar. Een platformscore zegt weinig over één functie. Zoek voor die twijfel een voorbeeld van precies die functie, zoals bij [Klaviyo Reviews](https://www.klaviyo.com/products/review-management). Overweeg een tweede toepassing van hetzelfde voorbeeld om herbruikbaarheid te tonen.
+- **Prijskeuze.** Bij 9 van 10 prijspagina’s combineerden aanbieders een concrete koopvraag met voorwaarden voor proberen, opzeggen of terugbetaling. Toon de overgang na de proef en wat verandert bij een andere looptijd. Controleer de uitzonderingen bij [Ubersuggest](https://ubersuggest.com/en/pricing).
+- **Diensten.** Op 3 van 29 dienstenpagina’s waren expertise en een ervaring samen gecodeerd. Denk ook aan de eigen bijdrage van de klant en aan wie beter een andere route kiest. Meet de kwaliteit van aanvragen. Zie [StoryBrand](https://storybrand.com/the-storybrand-messaging-overhaul/).
+- **Koopdruk.** Van de 100 pagina’s hadden 14 een tijdelijke actie en 5 een aantalsgrens. Twee combineerden die signalen. Een terugkerend werkmoment kan relevant zijn voor de koper zonder dat het product schaars is. Verifieer een actie in de actuele bron, ook bij het laatste bericht. Zie [StoryBrand Live](https://storybrand.com/live/).
+
+Bij eigen onderzoek tel je dezelfde pagina en dezelfde klantcase één keer. Houd interpretaties van pijn, behoefte en voordeel apart van wat klanten letterlijk zeggen. Controleer per aanbodtype of herhaling door één aanbieder de bevinding bepaalt. Een vorm die zelden voorkomt kan een bruikbare proef zijn als die precies de belangrijkste twijfel wegneemt.
+
 ## Begin bij het aanbodtype
 
 | Marketeer en bron | Zichtbare verkoopkeuze | Toepassing en grens |
