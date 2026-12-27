@@ -1,6 +1,20 @@
 # Onderzochte keuzes en toepassingsgrenzen
 
-De benchmark bevatte 100 unieke externe verkooppagina’s van 35 aanbieders, naast afzonderlijke eigen campagnes en acht externe e-mailbronnen. Dit zijn geselecteerde voorbeelden, verspreid over software, trainingen, boeken, diensten en pakketten. De waargenomen opbouw is geen openbaar conversie-experiment.
+Gebruik bij voorbeelden van direct-responsecampagnes eerst herkenbare, door de marketeer gedragen aanbiedingen. De persoonsselectie vult de brede benchmark van 100 pagina’s aan met 45 bronnen bij 39 marketeers. Daaronder vallen de vier primaire voorbeelden hieronder, 25 geselecteerde marketing- en merkleiders en aanvullende directe verkopers. Een nieuwsbriefopt-in, profiel, partnerpagina of uitgeverspagina krijgt zijn eigen label. De waargenomen opbouw zegt niets over het conversie-effect.
+
+## Begin bij het aanbodtype
+
+| Marketeer en bron | Zichtbare verkoopkeuze | Toepassing en grens |
+|---|---|---|
+| [Gary Vaynerchuk · Day Trading Attention](https://garyvaynerchuk.com/attention/) | Herkenbare visie op hoe mensen aandacht verdelen, uitgewerkt als boek met kooproutes. | Maak de hoofdgedachte duidelijk genoeg om het aanbod te onthouden. Een kooplink naar een externe winkel vraagt andere microcopy dan een eigen kassa. |
+| [Alex Hormozi · Scaling Workshop](https://www.acquisition.com/workshop-4b) | De ondernemer als knelpunt, systemen als aanpak, workshop als afgebakende route en aanvraag als actie. | Benoem het knelpunt, werkresultaat en de geschiktheid voor een programma. Controleer commerciële cijfers, actuele capaciteit en beschikbaarheid voordat je ze noemt. |
+| [Frank Kern · Marketinguitvoering](https://www.frankkern.com/) | Een omzetdeel als prijsmodel, vooraf zes kwalificatiecriteria, daarna screening en eventueel een gesprek. | Bouw een duidelijke toegangsdrempel voor maatwerk. Behandel resultaatclaims en het prijsmodel afzonderlijk. |
+| [Justin Welsh · Content OS](https://learn.justinwelsh.me/content) | Eén terugkerend contentproces, opgedeeld in herkenbare werkstappen met concrete output. | Laat zien wat iemand na afloop zelfstandig kan produceren. Zet de werkvolgorde om in de opbouw van de cursuspagina en mails. |
+| [Justin Welsh · Creator MBA](https://learn.justinwelsh.me/creator-mba) | Een breder programma met inhoud, testimonials, prijs en FAQ als afzonderlijke beslispunten. | Een langer traject vraagt bewijs bij de relevante twijfel en duidelijke tijdsinvestering. Verifieer de actuele beschikbare editie. |
+
+Vergelijk aanvullend [Mark Ritson](https://minimba.com/courses/brand-management) voor vakopleidingen, [Katelyn Bourgoin](https://www.walletopeningwords.com/) voor op klanttaal gebaseerde copy, [Dorie Clark](https://learn.dorieclark.com/courses/expert) voor expertpositionering, [Russell Brunson](https://www.dotcomsecrets.com/) en [Sabri Suby](https://selllikecrazybook.com/free/) voor een boekfunnel. Leg verzendkosten, voorwaarden, betaalstappen en claims in zo’n boekfunnel zichtbaar uit.
+
+**Platformvergelijking.** [HubSpot Marketing Hub](https://www.hubspot.com/products/marketing) en [Semrush Pricing](https://www.semrush.com/pricing/seo-ai-search/) zijn voorbeelden voor productkeuze, proefroutes en demo’s. Gebruik ze wanneer het aanbod een platform of softwarepakket is of wanneer je specifiek prijzen, suites of verschillende instapacties vergelijkt.
 
 | Keuze | Gebruik in deze skill | Openbare voorbeelden |
 |---|---|---|
