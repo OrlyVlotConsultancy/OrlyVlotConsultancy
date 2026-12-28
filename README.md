@@ -1,23 +1,22 @@
 # Maak een campagne
 
-Een herbruikbare AI-skill van Orly Vlot, Journey Consultancy. Van klantpijn en propositie naar een salespage, opt-in, kassa, e-mailreeks en meetplan. De werkwijze bouwt voort op eigen campagnepraktijk en onderzoek naar 100 externe verkooppagina’s en publieke e-mailvoorbeelden. Versie 1.2 gebruikt acht stappen en twintig verkoopvragen. Kies samen een verkoopstijl, onderbouw claims en koppel elk bericht aan de volgende stap van de koper. [Lees de methodiek](agent-skills/maak-een-campagne/references/methodiek.md).
+**Versie 2.0.0** · [Download de skill](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/maak-een-campagne/installeren/maak-een-campagne.zip) · [Start hier](START-HIER.md) · [Voor een gewone chat](browser-instructies.txt)
 
-**Versie 1.2.0** · [Download de skill](https://raw.githubusercontent.com/OrlyVlotConsultancy/OrlyVlotConsultancy/maak-een-campagne/installeren/maak-een-campagne.zip) · [Start hier](START-HIER.md) · [Instructies voor een gewone chat](browser-instructies.txt)
+Van de eerste klantvraag tot een onderbouwde verbetering. Maak samen met de assistent één keuze per keer of laat hem een volledige campagne uitwerken. Dezelfde campagnebrief verbindt propositie, prijs, salespage, kassa, Figma, Meta-advertenties, e-mails en resultaten.
 
-## Gebruik
+## Wat is nieuw?
 
-| Omgeving | Start |
-|---|---|
-| ChatGPT | Open **Plugins → Skills → Add → Upload from your computer** wanneer jouw werkruimte skilluploads ondersteunt. Upload de ZIP en kies de skill bij een gesprek. |
-| Codex | Pak de ZIP uit en zet de map `maak-een-campagne` in je gebruikersmap voor skills of onder `.agents/skills/` in een project. Open een nieuwe taak en gebruik `$maak-een-campagne`. |
-| Gewone chat | Voeg [de zelfstandige instructies](browser-instructies.txt) toe en geef een website, aanbod of bestaande campagne mee. |
+- [Twaalf onderdelen met twintig verkoopvragen](agent-skills/maak-een-campagne/references/methodiek.md). Begin bij het deel dat je nodig hebt.
+- [Eén werkblad](agent-skills/maak-een-campagne/references/werkblad.md) met bronnen, alternatieven, beslissingen, kanaalkalender en uitsluitingen.
+- [Verkoopprincipes](agent-skills/maak-een-campagne/references/verkoopprincipes.md) voor een pagina met passend bewijs en een duidelijke kooproute.
+- [Advertenties](agent-skills/maak-een-campagne/references/advertenties.md) met een invulbare lokale checklist en rekenhulpen voor prijs, saldo, meetcodes en testopzet.
+- [E-mail en kanaalcontrole](agent-skills/maak-een-campagne/references/complete-campagne.md) met beslisregels voor overslaan, wachten, stoppen en terugkeer.
+- [Diagnose en behoud](agent-skills/maak-een-campagne/references/beslissen-en-meten.md) met controles op datakwaliteit, commerciële uitkomsten en eerste gebruik.
 
-> Gebruik Maak een campagne. Begeleid me stap voor stap. Lees eerst mijn bestaande pagina en stel me de belangrijkste vraag die nog openstaat.
+De skill werkt met je eigen bronnen. Je bepaalt de gewenste eindstatus. Externe handelingen vragen passende toegang en een opdracht. Zonder koppelingen kun je werken met openbare pagina’s, samengevoegde cijfers en een bouwplan. De skill verzamelt geen gebruikersgegevens voor de maker en start geen zelfstandige achtergrondtaak.
 
 ## Feedback
 
-[Zoek vergelijkbare meldingen](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues?q=is%3Aissue+%22maak-een-campagne%22) of [maak een nieuwe melding](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bmaak-een-campagne%5D+&body=Skill%3A+maak-een-campagne%0AVersie%3A+1.2.0%0AOmgeving%3A%0ACampagnestap%3A%0AVerwachting%3A%0AWat+gebeurde+er%3A%0AHoe+is+dit+met+fictieve+of+openbare+gegevens+te+herhalen%3A%0AOptionele+openbare+salespagelink%3A).
-
-Vermeld versie, omgeving, stap, verwacht en werkelijk gedrag, plus een kort reproduceerbaar voorbeeld. Voeg een openbare salespage toe als die nodig is. Laat contactgegevens, private links, klantdata en toegangscodes weg. Een melding is vrijwillig. De skill verzamelt of verstuurt geen feedback uit zichzelf.
+[Zoek eerdere meldingen](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues?q=is%3Aissue+%22maak-een-campagne%22) of [maak een nieuwe melding](https://github.com/OrlyVlotConsultancy/OrlyVlotConsultancy/issues/new?title=%5Bmaak-een-campagne%5D+&body=Skill%3A+maak-een-campagne%0AVersie%3A+2.0.0%0AOmgeving%3A%0ACampagnestap%3A%0AVerwachting%3A%0AWat+gebeurde+er%3A%0AHoe+is+dit+met+fictieve+of+openbare+gegevens+te+herhalen%3A). Vermeld versie, omgeving, stap, verwacht en werkelijk gedrag. Gebruik een fictief voorbeeld of een openbare pagina. Laat contactgegevens, klantdata, privélinks en toegangscodes weg.
 
 [Versie en downloadcontrole](versie.json)

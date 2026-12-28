@@ -11,3 +11,6 @@ Vraag bij evaluatie om:
 - Eventuele verschillen in doelgroep, prijs, verkeersbron, bezorging, meetinstellingen en aanbod.
 
 Werk met ruwe aantallen en zichtbare noemers. Er is een verschil tussen nul gebeurtenissen en ontbrekende data. Baseer de volgende wijziging op de grootste aangetoonde blokkade. Presenteer een losse waarneming als hypothese en geef het kleinste nuttige experiment. Bewaar, deel of verzend rapporten alleen via de route die de gebruiker voor die campagne kiest.
+
+
+Gebruik voor een experiment of prestatievraag [de diagnose en bewijsregels](beslissen-en-meten.md). Geef het besluit met onderbouwing en alternatief. Laat persoonsgegevens, contactlijsten en orderdetails bij de bron.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Maak een campagne"
-  short_description: "Van koopvraag tot campagne en evaluatie in acht stappen"
-  default_prompt: "Gebruik $maak-een-campagne om mijn campagne stap voor stap op te bouwen. Begin bij mijn bestaande bronnen en leg de eerste belangrijke keuze aan me voor."
+  short_description: "Van klantonderzoek tot campagne, uitvoering en evaluatie"
+  default_prompt: "Gebruik $maak-een-campagne voor een complete campagne. Begin bij mijn bronnen en adviseer bij de eerste keuze die gevolgen heeft voor de uitvoering."

@@ -57,6 +57,8 @@ Schik blokken naar bewustzijn, koopcomplexiteit en instroom. Koud verkeer vraagt
 - **Kassa.** Herhaal product, totaal, factuurvoorwaarden, looptijd, betaalwijze en eerstvolgende stap. Gebruik losse, herkenbare opties voor aanvullingen. Een actie of prijs uit de mail moet op de kassa terugkomen. Verifieer de actuele link en het bevestigingspad. Een controleopdracht is geen betaalopdracht.
 - **Advertentie.** Neem per variant één doelgroep en één insteek. Scheid herkenning, productbewijs en actie. Laat aanbod, claim, prijs en taal aansluiten op de landingspagina. Kies een meetbare variantcode en registreer de uiteindelijke URL.
 
+Werk voor Facebook en Instagram de [volledige advertentieroute](advertenties.md) uit tot de gevraagde status. Controleer ook de samenloop met prijswisselingen, e-maildoelgroepen en de landingspaginatest.
+
 ## E-mailreeks
 
 Plan vanuit trigger en actie, bijvoorbeeld introductie, demonstratie, bewijs of bezwaar, aanbod en afronding. Voeg een mail toe als die een eigen taak heeft. Een vollediger gebruiksvoorbeeld of beter bezwaarantwoord is vaak vruchtbaarder dan telkens meer urgentie.
